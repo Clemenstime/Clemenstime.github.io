@@ -32,7 +32,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
   background:var(--stars),var(--glow);transition:background .6s}
 body::after{content:"";position:fixed;inset:-50%;z-index:50;pointer-events:none;opacity:.07;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  animation:grain 1.2s steps(6) infinite}
+}
 @keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-3%)}60%{transform:translate(-2%,-1%)}80%{transform:translate(3%,3%)}}
 a{color:inherit;text-decoration:none}
 :focus-visible{outline:2px solid var(--gold);outline-offset:4px}
@@ -114,7 +114,9 @@ main{padding:clamp(30px,5vw,60px) 0 40px;display:grid;grid-template-columns:minm
 .song span{font-size:15px;color:var(--mist)}
 .play{margin-top:16px;width:100%;display:flex;justify-content:center;align-items:center;gap:10px;padding:13px;border-radius:999px;border:1px solid var(--rose);background:transparent;color:var(--moon);font:500 14px/1 var(--ui);letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:background .3s,color .3s}
 .play:hover,.rec.playing .play{background:var(--rose);color:#191724}
-.embed{margin-top:14px;min-height:80px;border-radius:12px;background:#0000001f}
+.embed{margin-top:12px;display:none}
+.rec.open .embed{display:block}
+#vol .cvol{color:var(--mist);padding:12px 2px 0}
 .embed iframe{display:block;width:100%;height:80px;border:0;border-radius:12px}
 
 footer{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:26px 0 34px;border-top:1px solid var(--line);font-size:13px;color:var(--mist)}
@@ -170,10 +172,11 @@ footer{margin-top:auto;display:flex;justify-content:space-between;align-items:ce
 
     <aside class="rec" id="rec">
       <p class="lbl">Now spinning</p>
-      <div class="sleeve"><button class="disc" id="disc" type="button" aria-label="Play Tonight by PinkPantheress"><span>P</span></button><i class="arm"></i></div>
-      <div class="song"><b>Tonight</b><span>PinkPantheress · from my playlist</span></div>
+      <div class="sleeve"><button class="disc" id="disc" type="button" aria-label="Play Music by underscores"><span>u</span></button><i class="arm"></i></div>
+      <div class="song"><b>Music</b><span>underscores · from my playlist</span></div>
       <button class="play" id="play" type="button">▶ Play</button>
-      <div class="embed"><div id="slot"></div></div>
+      <div id="vol"></div>
+      <div class="embed" id="slot"></div>
     </aside>
   </main>
 </div>
@@ -190,7 +193,7 @@ footer{margin-top:auto;display:flex;justify-content:space-between;align-items:ce
 <script>
 document.getElementById("name").innerHTML = [..."Clemen"].map((c, i) => `<span class="l" style="--i:${i}">${c}</span>`).join("") + `<span class="l dot" style="--i:6">.</span>`;
 
-const bit = `<span><i>Now playing</i> Tonight <b>✦</b> PinkPantheress <b>✦</b> <i>Simurgh</i> trickster cat <b>✦</b> <i>Commission Picks</i> best deals first <b>✦</b></span>`;
+const bit = `<span><i>Now playing</i> Music <b>✦</b> underscores <b>✦</b> <i>Simurgh</i> trickster cat <b>✦</b> <i>Commission Picks</i> best deals first <b>✦</b></span>`;
 document.getElementById("track").innerHTML = bit.repeat(4);
 
 // day / night sky: follows the clock, or your own pick
@@ -229,18 +232,18 @@ fetch("commissions/data.json").then(r => r.json()).then(d => {
   if (pics[0]) { const m = document.getElementById("cpMini"); m.src = pics[0]; m.hidden = false; }
 }).catch(() => {});
 
-// record: Spotify's own player sits in the card; our Play button starts and stops it
-const rec = document.getElementById("rec"), playBtn = document.getElementById("play");
+// record: YouTube's player sits in the card (it lets us set the volume); our Play button starts and stops it
+const rec = document.getElementById("rec"), playBtn = document.getElementById("play"), slot = document.getElementById("slot");
 function show(on) { rec.classList.toggle("playing", on); playBtn.textContent = on ? "❚❚ Pause" : "▶ Play"; }
-addEventListener("DOMContentLoaded", () => {   // site.js (which loads the player) runs just before this
+addEventListener("DOMContentLoaded", () => {   // site.js (which runs the player) runs just before this
   if (!window.cSong) return;
   cSong.onChange(show);
-  cSong.mount(document.getElementById("slot"));
+  document.getElementById("vol").appendChild(cSong.slider());
 });
-const play = () => window.cSong && cSong.toggle();
+const play = () => { if (!window.cSong) return; if (cSong.isPlaying()) cSong.pause(); else { rec.classList.add("open"); cSong.play(slot); } };
 document.getElementById("disc").onclick = play;
 playBtn.onclick = play;
 </script>
-<script src="/site.js?v=e5d2b129" data-page="home" data-track="2s6Jh6GmDhAOsSMII07fVs" data-song="Tonight" data-artist="PinkPantheress" defer></script>
+<script src="/site.js?v=d212092a" data-page="home" data-track="UNYqwpx7Cys" data-song="Music" data-artist="underscores" defer></script>
 </body>
 </html>
