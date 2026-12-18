@@ -46,25 +46,46 @@
     if (same && history.length > 1) history.back(); else location.href = "/";
   };
   if (!P.track) return;
-  // The song: the front page plays it in its own record card; other pages get a small button in the top corner.
-  const embed = () => {
-    const fr = document.createElement("iframe");
-    fr.src = `https://open.spotify.com/embed/track/${P.track}?utm_source=generator&theme=0`;
-    fr.title = `${P.song} by ${P.artist} on Spotify`; fr.loading = "lazy";
-    fr.allow = "autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture";
-    return fr;
-  };
-  window.cSong = {track: P.track, song: P.song, artist: P.artist, embed};
+  // The song, through Spotify's official embed + its iFrame API, so our own buttons can start and stop it.
+  // Front page: plays inside its record card. Other pages: a small button in the top-right corner.
+  const subs = [];
+  let ctl = null, ready = null, paused = true, want = false;
+  function mount(el) {
+    if (ready) return ready;
+    ready = new Promise(res => {
+      const go = API => API.createController(el, {uri: `spotify:track:${P.track}`, width: "100%", height: 80, theme: "dark"}, c => {
+        ctl = c;
+        c.addListener("ready", () => { res(c); if (want) c.play(); });
+        c.addListener("playback_update", e => { paused = e.data.isPaused; subs.forEach(f => f(!paused)); });
+      });
+      if (window.SpotifyIframeApi) go(window.SpotifyIframeApi);
+      else {
+        window.onSpotifyIframeApiReady = API => { window.SpotifyIframeApi = API; go(API); };
+        const sc = document.createElement("script"); sc.src = "https://open.spotify.com/embed/iframe-api/v1"; sc.async = true; document.head.appendChild(sc);
+      }
+    });
+    return ready;
+  }
+  function toggle() {
+    if (!ctl) { want = true; return; }            // still loading: start as soon as it is ready
+    if (paused) ctl.play(); else ctl.pause();
+  }
+  window.cSong = {track: P.track, song: P.song, artist: P.artist, mount, toggle, onChange: f => subs.push(f)};
   if (P.page === "home") return;
   const btn = document.createElement("button"); btn.className = "csong"; btn.type = "button";
   btn.setAttribute("aria-expanded", "false"); btn.title = `${P.song} · ${P.artist}`;
   btn.innerHTML = `<i></i><span>${P.song.replace(/[&<>]/g, "")} · ${P.artist.replace(/[&<>]/g, "")}</span>`;
   const box = document.createElement("div"); box.className = "cmusic"; box.setAttribute("role", "dialog"); box.setAttribute("aria-label", "Now playing");
+  const slot = document.createElement("div"); box.appendChild(slot);
   document.body.append(btn, box);
+  // Load the player once the page is idle, so the first tap can play right away.
+  setTimeout(() => mount(slot), 1200);
+  window.cSong.onChange(on => btn.classList.toggle("on", on));
   btn.onclick = () => {
     const open = !box.classList.contains("open");
-    if (open && !box.firstChild) box.appendChild(embed());
-    box.classList.toggle("open", open); btn.classList.toggle("on", open); btn.setAttribute("aria-expanded", open);
+    box.classList.toggle("open", open); btn.setAttribute("aria-expanded", open);
+    if (open && paused) toggle();
+    else if (!open && !paused) toggle();
   };
   addEventListener("keydown", e => { if (e.key === "Escape" && box.classList.contains("open")) btn.click(); });
 })();

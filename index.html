@@ -16,19 +16,20 @@
 /* Palette "Midnight rose" (built on Rosé Pine, rosepinetheme.com):
    night #191724 · plum #1f1d2e · line #26233a · moon #e0def4 · mist #908caa
    rose #eb6f92 · iris #c4a7e7 · blush #ebbcba · gold #f6c177 */
-:root{--night:#191724;--plum:#1f1d2e;--line:#2c2842;--moon:#e0def4;--mist:#9d99b8;--rose:#f6a5bd;--dot:#eb6f92;--iris:#c4a7e7;--blush:#ebbcba;--gold:#f6c177;
-  --band:#1f1d2e99;--card:linear-gradient(160deg,#2a2640,#1f1d2e);--ring:#3a3654;--soon:#5f5a7a;
-  --glow:radial-gradient(70vw 60vh at 88% -12%,#eb6f9240,#0000 65%),radial-gradient(55vw 55vh at -10% 100%,#c4a7e730,#0000 65%),radial-gradient(60vw 40vh at 50% 60%,#3b1f4a55,#0000 70%),linear-gradient(180deg,#1b1828,#191724 40%,#160f22);
+:root{--night:#120b1e;--plum:#1c1230;--line:#2e2046;--moon:#efe6ff;--mist:#a99bc4;--rose:#f6a5bd;--dot:#ff7eb6;--iris:#b69cff;--blush:#ffc4d8;--gold:#ffd38a;
+  --band:#1c123099;--card:linear-gradient(160deg,#261a40,#1a1130);--ring:#3d2c5c;--soon:#5d4c7c;
+  --glow:radial-gradient(65vw 55vh at 92% -8%,#b0307a50,#0000 65%),radial-gradient(60vw 60vh at -12% 100%,#4b3bb048,#0000 65%),radial-gradient(45vw 35vh at 55% 40%,#7a2d8a26,#0000 70%),linear-gradient(180deg,#160d26,#120b1e 45%,#0e0818);
+  --stars:radial-gradient(1px 1px at 12% 18%,#fff9 50%,#0000),radial-gradient(1px 1px at 68% 9%,#fff8 50%,#0000),radial-gradient(1.5px 1.5px at 84% 32%,#ffd38aaa 50%,#0000),radial-gradient(1px 1px at 33% 41%,#fff6 50%,#0000),radial-gradient(1px 1px at 52% 22%,#fff7 50%,#0000),radial-gradient(1.5px 1.5px at 22% 70%,#ffc4d899 50%,#0000),radial-gradient(1px 1px at 77% 64%,#fff6 50%,#0000),radial-gradient(1px 1px at 92% 85%,#fff5 50%,#0000),radial-gradient(1px 1px at 6% 90%,#fff5 50%,#0000),radial-gradient(1px 1px at 45% 80%,#fff4 50%,#0000);
   --hd:"Bodoni Moda",Didot,Georgia,serif;--ui:"Jost",system-ui,sans-serif}
-/* Daytime: same family, turned up to a pastel sky (sunrise peach, blush, lilac) */
-:root[data-sky="day"]{--night:#fbeef2;--plum:#f6e1ea;--line:#ebcfdc;--moon:#2a1f3d;--mist:#6f5f80;--rose:#e2779c;--dot:#e2779c;--iris:#9a7fd0;--blush:#b85a80;--gold:#c9851c;
-  --band:#ffffff8c;--card:linear-gradient(160deg,#fff6f9,#f9e4ee);--ring:#e3c4d3;--soon:#c4aebe;color-scheme:light;
-  --glow:radial-gradient(70vw 60vh at 90% -10%,#ffd2b4cc,#0000 65%),radial-gradient(60vw 60vh at -10% 100%,#d9c9ffcc,#0000 65%),radial-gradient(50vw 40vh at 55% 45%,#ffc6dbaa,#0000 70%),linear-gradient(180deg,#fff3ee,#fbeef2 45%,#f3e8fb)}
+/* Daytime: soft pastel sky (muted peach, blush, lilac) */
+:root[data-sky="day"]{--night:#f3eaf0;--plum:#ecdfe8;--line:#e0cfdb;--moon:#2d2340;--mist:#6e6080;--rose:#d9779a;--dot:#d9779a;--iris:#8f7cc4;--blush:#a85a7c;--gold:#b37a24;
+  --band:#ffffff66;--card:linear-gradient(160deg,#f8f1f5,#efe2ea);--ring:#dbc6d3;--soon:#bfaebd;color-scheme:light;--stars:none;
+  --glow:radial-gradient(70vw 60vh at 90% -10%,#f6dccd99,#0000 65%),radial-gradient(60vw 60vh at -10% 100%,#ddd3f099,#0000 65%),radial-gradient(50vw 40vh at 55% 45%,#f2d6e266,#0000 70%),linear-gradient(180deg,#f6eeee,#f3eaf0 45%,#ede7f4)}
 *{box-sizing:border-box;min-width:0}
 html{color-scheme:dark}
 body{margin:0;min-height:100svh;background:var(--night);transition:background .6s,color .6s;color:var(--moon);font:300 17px/1.55 var(--ui);overflow-x:clip;display:flex;flex-direction:column}
 body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
-  background:var(--glow);transition:background .6s}
+  background:var(--stars),var(--glow);transition:background .6s}
 body::after{content:"";position:fixed;inset:-50%;z-index:50;pointer-events:none;opacity:.07;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   animation:grain 1.2s steps(6) infinite}
@@ -108,8 +109,7 @@ main{padding:clamp(30px,5vw,60px) 0 40px;display:grid;grid-template-columns:minm
 .song span{font-size:15px;color:var(--mist)}
 .play{margin-top:16px;width:100%;display:flex;justify-content:center;align-items:center;gap:10px;padding:13px;border-radius:999px;border:1px solid var(--rose);background:transparent;color:var(--moon);font:500 14px/1 var(--ui);letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:background .3s,color .3s}
 .play:hover,.rec.playing .play{background:var(--rose);color:#191724}
-.embed{margin-top:14px;display:none}
-.rec.playing .embed{display:block}
+.embed{margin-top:14px;min-height:80px;border-radius:12px;background:#0000001f}
 .embed iframe{display:block;width:100%;height:80px;border:0;border-radius:12px}
 
 footer{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:26px 0 34px;border-top:1px solid var(--line);font-size:13px;color:var(--mist)}
@@ -168,7 +168,7 @@ footer{margin-top:auto;display:flex;justify-content:space-between;align-items:ce
       <div class="sleeve"><button class="disc" id="disc" type="button" aria-label="Play Tonight by PinkPantheress"><span>P</span></button><i class="arm"></i></div>
       <div class="song"><b>Tonight</b><span>PinkPantheress · from my playlist</span></div>
       <button class="play" id="play" type="button">▶ Play</button>
-      <div class="embed" id="embed"></div>
+      <div class="embed"><div id="slot"></div></div>
     </aside>
   </main>
 </div>
@@ -225,17 +225,18 @@ fetch("commissions/data.json").then(r => r.json()).then(d => {
   if (pics[0]) { const m = document.getElementById("cpMini"); m.src = pics[0]; m.hidden = false; }
 }).catch(() => {});
 
-// record: opens Spotify's own player inside the card
-const rec = document.getElementById("rec");
-function play() {
-  const box = document.getElementById("embed");
-  if (!box.firstChild && window.cSong) box.appendChild(window.cSong.embed());
-  rec.classList.toggle("playing");
-  document.getElementById("play").textContent = rec.classList.contains("playing") ? "❚❚ Playing" : "▶ Play";
-}
+// record: Spotify's own player sits in the card; our Play button starts and stops it
+const rec = document.getElementById("rec"), playBtn = document.getElementById("play");
+function show(on) { rec.classList.toggle("playing", on); playBtn.textContent = on ? "❚❚ Pause" : "▶ Play"; }
+addEventListener("DOMContentLoaded", () => {   // site.js (which loads the player) runs just before this
+  if (!window.cSong) return;
+  cSong.onChange(show);
+  cSong.mount(document.getElementById("slot"));
+});
+const play = () => window.cSong && cSong.toggle();
 document.getElementById("disc").onclick = play;
-document.getElementById("play").onclick = play;
+playBtn.onclick = play;
 </script>
-<script src="/site.js" data-page="home" data-track="2s6Jh6GmDhAOsSMII07fVs" data-song="Tonight" data-artist="PinkPantheress" defer></script>
+<script src="/site.js?v=e5d2b129" data-page="home" data-track="2s6Jh6GmDhAOsSMII07fVs" data-song="Tonight" data-artist="PinkPantheress" defer></script>
 </body>
 </html>
