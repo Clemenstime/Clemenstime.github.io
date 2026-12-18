@@ -185,6 +185,8 @@ html{scroll-padding-top:70px}
 .csteps span{font-size:12px;background:#ffe4ec;border-radius:8px;padding:3px 7px}
 .cmeta{margin-top:auto;padding-top:6px;font-size:12.5px;color:var(--soft);display:flex;gap:8px;flex-wrap:wrap}
 .cst{font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:11px}
+.cst.ord{color:#fff;background:linear-gradient(90deg,var(--acc),var(--vio));padding:3px 10px;border-radius:99px}
+.cc.mine{border-color:var(--acc);box-shadow:0 0 0 3px #ff2d8733}
 .cst.OPEN{color:#1f8a5b}.cst.WAITLIST{color:#b7791f}.cst.CLOSED{color:var(--soft)}
 
 
@@ -490,8 +492,12 @@ function chibiOffers() {
   const seen = new Set();
   return out.sort((x, y) => x.usd - y.usd).filter(c => c.named || (!seen.has(c.a.user) && seen.add(c.a.user)));
 }
+// chibis Clemen has already ordered: shown in their own group, just above the waitlist/closed ones
+const ORDERED = [{user: "hishiheto", svc: /chibi/i, what: "Full-body Simurgh chibi", when: "Ordered Dec 18 · waiting to start"}];
+const orderOf = c => ORDERED.find(o => o.user === c.a.user && o.svc.test(c.m.name));
 function chibiHTML() {
-  const all = chibiOffers(), open = all.filter(c => c.open), later = all.filter(c => !c.open);
+  const all0 = chibiOffers(), mine = all0.filter(orderOf), all = all0.filter(c => !orderOf(c));
+  const open = all.filter(c => c.open), later = all.filter(c => !c.open);
   const cheapest = open.filter(c => c.named)[0];
   const hot = [...open].sort((x, y) => (y.m.orders + y.m.reviews) - (x.m.orders + x.m.reviews))[0];
   const cc = c => {
@@ -508,6 +514,12 @@ function chibiHTML() {
     const was = c.m.sale ? `<s>${money(c.base, c.m.cur)}</s>` : "";
     const steps = c.steps.length > 1 ? `<div class="csteps">${c.steps.map(([l, p]) => `<span>${esc(l)} <b>${money(p * (1 - c.m.sale / 100), c.m.cur)}</b></span>`).join("")}</div>` : "";
     const num = c.m.orders ? `${c.m.orders} orders` : c.m.reviews ? `${c.m.reviews} reviews` : "";
+    const o = orderOf(c);
+    if (o) return `<article class="cc mine">${pic}<div class="cbody">
+      <div class="cwho"><b>${esc(c.a.name)}</b><a href="${esc(c.a.url)}" target="_blank" rel="noopener">VGen ↗</a></div>
+      <div class="cname">${esc(o.what)}</div>
+      <div class="cmeta"><span class="cst ord">${esc(o.when)}</span></div>
+    </div></article>`;
     return `<article class="cc${c.open ? "" : " later"}">${pic}<div class="cbody">
       <div class="cwho"><b>${esc(c.a.name)}</b><a href="${esc(c.a.url)}" target="_blank" rel="noopener">VGen ↗</a></div>
       <div class="cname">${esc(clean(c.m.name))}</div>
@@ -523,6 +535,7 @@ function chibiHTML() {
     <div class="chibi-stats"><div><b>${open.length}</b><span>open now</span></div><div><b>${later.length}</b><span>coming later</span></div>${from != null ? `<div><b>$${from}</b><span>cheapest open</span></div>` : ""}<div><b>${all.filter(c => c.m.sale).length}</b><span>on sale</span></div></div>
     <div id="cmore" class="cmore">
     <h3>Open now <small>${open.length} offers</small></h3><div class="cgrid">${open.map(cc).join("")}</div>
+    ${mine.length ? `<h3>My orders <small>already ordered</small></h3><div class="cgrid">${mine.map(cc).join("")}</div>` : ""}
     <h3>Coming later <small>waitlist or closed for now</small></h3><div class="cgrid">${later.map(cc).join("")}</div></div>`;
   const tog = $("#ctog"), sec = $("#chibis");
   const set = open => { sec.classList.toggle("shut", !open); tog.setAttribute("aria-expanded", open); tog.querySelector("span").textContent = open ? "Hide" : "Show all"; localStorage.setItem("chibiOpen", open ? "1" : "0"); };
