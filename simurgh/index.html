@@ -11,7 +11,7 @@
 :root{color-scheme:dark;--bg:#0b1026;--bg2:#121a3a;--card:#18214a;--ink:#f7ece6;--soft:#c3c4d0;--acc:#ee7fa5;--rose:#f6a5bd;--moon:#f6a5bd;--line:#2a3366;--hd:"Fraunces",Georgia,serif;--ease:cubic-bezier(.2,.7,.2,1);--gap:clamp(10px,1.4vw,16px)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Manrope",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Manrope",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;
   background:radial-gradient(1px 1px at 12% 18%,#fff9 50%,#0000),radial-gradient(1px 1px at 33% 72%,#fff7 50%,#0000),radial-gradient(1.5px 1.5px at 58% 26%,#fffb 50%,#0000),radial-gradient(1px 1px at 77% 64%,#fff8 50%,#0000),radial-gradient(1.5px 1.5px at 90% 12%,#fffa 50%,#0000),radial-gradient(1px 1px at 46% 90%,#fff6 50%,#0000),radial-gradient(1px 1px at 5% 55%,#fff7 50%,#0000),
   radial-gradient(60vw 50vh at 85% -10%,#2a3f8a55,#0000),radial-gradient(50vw 40vh at 0% 100%,#3b2a7a40,#0000);
@@ -26,11 +26,11 @@ h2 em{font-style:italic;font-weight:450;color:var(--rose);letter-spacing:-.01em;
 p,li,span{text-wrap:pretty}
 .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
 section{padding:clamp(64px,9vw,120px) 0}
-.eyebrow{display:flex;align-items:center;gap:12px;margin:0 0 18px;font:800 11.5px/1.4 "Manrope";letter-spacing:.24em;text-transform:uppercase;color:var(--acc)}
+.eyebrow{display:flex;align-items:center;gap:12px;margin:0 0 18px;font:800 12px/1.4 "Manrope";letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
 .eyebrow::before{content:"";width:26px;height:1px;background:currentColor;opacity:.7;flex:none}
-.eyebrow i{font-style:normal;color:var(--soft);opacity:.75;letter-spacing:.12em}
+.eyebrow i{font-style:normal;color:var(--soft);opacity:.75;letter-spacing:.06em}
 .head{margin-bottom:clamp(26px,3.4vw,44px)}
-.lede{max-width:52ch;margin:16px 0 0;color:var(--soft);font-size:15.5px}
+.lede{max-width:min(60ch,100%);margin:16px 0 0;color:var(--soft);font-size:16px}
 
 /* scroll-in: only when the script is on, never in lite mode */
 html.rv .rv{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease) var(--d,0s),transform .9s var(--ease) var(--d,0s)}
@@ -52,7 +52,7 @@ html.lite .rv{opacity:1!important;transform:none!important;transition:none!impor
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 .chip{font-size:12.5px;font-weight:800;letter-spacing:.04em;padding:6px 14px;border-radius:999px;background:#0b10264d;border:1px solid #ffffff2e;backdrop-filter:blur(6px)}
 .credit{position:absolute;right:clamp(18px,4vw,40px);bottom:18px;font-size:12.5px;color:var(--soft);letter-spacing:.02em}
-.scroll{display:inline-flex;margin-top:30px;color:var(--soft);text-decoration:none;font-weight:700;font-size:14px;gap:8px;align-items:center}
+.scroll{display:inline-flex;margin-top:24px;padding:6px 0;color:var(--soft);text-decoration:none;font-weight:700;font-size:14px;gap:8px;align-items:center}
 .scroll:hover{color:var(--ink)}
 .scroll::after{content:"↓";animation:bob 2s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(4px)}}
@@ -66,18 +66,19 @@ blockquote::before{content:"“";display:block;font:italic 700 2.6em/.55 var(--h
 .facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
 .fact{background:linear-gradient(160deg,#16295c,#0f1d45);border:1px solid var(--line);border-radius:18px;padding:18px 20px 17px}
 .fact b{display:block;font:600 21px/1.1 var(--hd);font-variation-settings:'SOFT' 100;color:var(--rose);margin-bottom:6px}
-.fact span{font-size:15px;line-height:1.55;color:#d6dcf2}
+.fact span{font-size:15px;line-height:1.45;color:#d6dcf2}
 .fact.wide{grid-column:1/-1}
+.fact.use{background:none;border-color:#ee7fa566;border-style:dashed}
 
 /* ===== look ===== */
 .lookband{background:linear-gradient(180deg,#0000,#0d1a3e 18%,#0d1a3e 82%,#0000)}
 .look{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,4.5vw,64px);align-items:start}
 .refwrap{background:#f4f1ff;border-radius:24px;padding:10px;box-shadow:0 30px 80px #0007}
 .refwrap button{border:0;padding:0;background:none;cursor:zoom-in;display:block;width:100%}
-.refwrap img{border-radius:16px;width:100%;margin:0 auto}
-.refcap{font-size:13.5px;color:var(--soft);margin-top:12px}
-.orbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(80px,1fr));gap:16px 8px;margin:0 0 30px}
-.orb{display:grid;justify-items:center;gap:7px;text-align:center;border:0;background:none;padding:0;color:inherit;font:inherit;cursor:copy}
+.refwrap img{border-radius:16px;width:100%;height:auto;margin:0 auto}
+.refcap{max-width:60ch;font-size:14px;color:var(--soft);margin-top:12px}
+.orbs{display:flex;flex-wrap:wrap;justify-content:center;gap:16px 6px;margin:0 0 30px}
+.orb{display:grid;justify-items:center;gap:7px;width:80px;text-align:center;border:0;background:none;padding:0;color:inherit;font:inherit;cursor:copy}
 .orb i{width:56px;height:56px;border-radius:50%;box-shadow:0 0 0 3px #ffffff1c,0 8px 22px #0006;transition:transform .3s var(--ease)}
 .orb:hover i{transform:translateY(-3px)}
 .orb span{font-size:12px;line-height:1.25;color:var(--soft)}
@@ -87,14 +88,14 @@ blockquote::before{content:"“";display:block;font:italic 700 2.6em/.55 var(--h
 .traits{list-style:none;margin:0;padding:0;display:grid;gap:18px}
 .traits li{border-left:2px solid var(--acc);padding-left:16px}
 .traits b{display:block;font:600 21px/1.15 var(--hd);font-variation-settings:'SOFT' 100;margin-bottom:3px}
-.traits span{color:#d6dcf2;font-size:15px}
+.traits span{color:#d6dcf2;font-size:15px;line-height:1.45}
 
 /* ===== gallery: spotlight + masonry ===== */
 .spot{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gap)}
 .tile{position:relative;display:block;border:0;padding:0;background:var(--card);border-radius:20px;overflow:hidden;cursor:zoom-in;text-align:left;box-shadow:0 18px 40px #0006}
 .tile .bk{position:absolute;inset:-30px;background:center/cover no-repeat;filter:blur(24px) saturate(1.2) brightness(.62)}
 .tile img{position:relative;width:100%;height:auto;transition:transform .7s var(--ease)}
-.spot .tile img{position:absolute;inset:0;height:100%;object-fit:contain;object-position:center}
+.spot .tile img,.rest .tile img{position:absolute;inset:0;height:100%;object-fit:contain;object-position:center}
 .tile:hover img{transform:scale(1.035)}
 .tile .cap{position:absolute;inset:auto 0 0 0;padding:44px 16px 14px;background:linear-gradient(#0000,#060c20d9 70%);color:#fff;text-align:center}
 .tile .cap b{display:block;font:600 20px/1.1 var(--hd);font-variation-settings:'SOFT' 100;text-shadow:0 1px 10px #000a}
@@ -103,25 +104,25 @@ blockquote::before{content:"“";display:block;font:italic 700 2.6em/.55 var(--h
 .s1{grid-column:span 8;aspect-ratio:1.29}.s2{grid-column:span 4}
 .s3{grid-column:span 3}.s4{grid-column:span 6;aspect-ratio:1.54}.s5{grid-column:span 3}
 .s6{grid-column:span 12;aspect-ratio:2.5}
-.rest{columns:4 220px;column-gap:var(--gap);margin-top:var(--gap)}
-.rest .tile{width:100%;margin:0 0 var(--gap);break-inside:avoid}
-.rest .tile .bk{display:none}
-.tile.px img{image-rendering:pixelated;padding:28%;background:var(--bg2);aspect-ratio:1}
+.rest{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--gap);margin-top:var(--gap)}
+.rest .tile{aspect-ratio:1}
+.tile.px img{image-rendering:pixelated;padding:22%}
+.tile.px .bk{display:none}
 
 /* ===== artists ===== */
-.artists{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:var(--gap)}
+.artists{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:var(--gap)}
 .artist{display:flex;gap:18px;align-items:center;background:linear-gradient(160deg,#172352,#0f183d);border:1px solid var(--line);border-radius:20px;padding:16px 18px}
-.fan{display:flex;flex:none;padding:4px 0 4px 20px}
-.fan button{position:relative;width:62px;height:62px;margin-left:-20px;border:2px solid #0e1638;border-radius:15px;overflow:hidden;padding:0;background:var(--bg2);cursor:zoom-in;transform:rotate(var(--r,0deg));transition:transform .4s var(--ease);box-shadow:0 6px 16px #0008}
+.fan{display:flex;justify-content:center;flex:none;width:118px;padding:4px 0 4px 30px}
+.fan button{position:relative;width:58px;height:58px;margin-left:-30px;border:2px solid #0e1638;border-radius:15px;overflow:hidden;padding:0;background:var(--bg2);cursor:zoom-in;transform:rotate(var(--r,0deg));transition:transform .4s var(--ease);box-shadow:0 6px 16px #0008}
 .fan button:nth-child(1){--r:-6deg}.fan button:nth-child(2){--r:4deg}.fan button:nth-child(3){--r:10deg}
 .fan button:only-child{--r:-4deg}
 .artist:hover .fan button{transform:rotate(0deg) translateY(-2px)}
 .fan button:hover{z-index:1}
 .fan img{width:100%;height:100%;object-fit:cover}
 .fan img.px{image-rendering:pixelated;object-fit:contain;padding:8px}
-.am b{display:block;font:600 21px/1.1 var(--hd);font-variation-settings:'SOFT' 100;overflow-wrap:anywhere}
-.am span{display:block;margin-top:4px;font-size:13px;color:var(--soft)}
-.am a,.am em{display:inline-block;margin-top:8px;font-size:13px;font-weight:700;font-style:normal;text-decoration:none}
+.am b{display:block;font:600 19.5px/1.15 var(--hd);font-variation-settings:'SOFT' 100;overflow-wrap:anywhere}
+.am span{display:block;margin-top:4px;font-size:14px;color:var(--soft)}
+.am a,.am em{display:inline-block;margin-top:4px;padding:4px 0;font-size:13px;font-weight:700;font-style:normal;text-decoration:none}
 .am a:hover{text-decoration:underline}
 .am em{color:var(--soft);font-weight:500}
 footer{color:var(--soft);font-size:13px;padding:34px 0 54px;text-align:center;line-height:1.7}
@@ -135,14 +136,17 @@ footer b{font:italic 600 18px/1 var(--hd);color:var(--ink);display:block;margin-
 }
 @media (max-width:560px){
   .facts{grid-template-columns:minmax(0,1fr)}
-  .rest{columns:2}
+  .rest{grid-template-columns:repeat(2,minmax(0,1fr))}
   .tile{border-radius:16px}
   .tile .cap{padding:34px 10px 10px}
   .tile .cap b{font-size:16px}
   .tile .cap span{font-size:11.5px}
-  .credit{left:18px;right:auto;bottom:14px}
-  .heroA .wrap{padding-bottom:56px}
-  .artist{padding:14px;gap:14px}
+  .credit{left:18px;right:auto;bottom:auto;top:max(18px,env(safe-area-inset-top))}
+  .heroA .wrap{padding-bottom:92px}
+  .artist{padding:12px 14px;gap:12px}
+  .fan{width:96px;padding-left:26px}
+  .fan button{width:48px;height:48px;margin-left:-26px;border-radius:12px}
+  .am b{font-size:17.5px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
@@ -169,7 +173,7 @@ dialog figcaption a.who:focus-visible{outline:3px solid var(--acc);outline-offse
 <body>
 
 <header class="heroA">
-  <img class="bgimg" src="art/15-night-meadow.webp" alt="Simurgh in a night meadow under a full moon, by zenyillust">
+  <img class="bgimg" src="art/15-night-meadow.webp" width="1738" height="1345" fetchpriority="high" alt="Simurgh in a night meadow under a full moon, by zenyillust">
   <div class="wrap">
     <div class="eyebrow">Original character · bakeneko</div>
     <h1 class="name">Simur<span>gh</span></h1>
@@ -182,27 +186,30 @@ dialog figcaption a.who:focus-visible{outline:3px solid var(--acc);outline-offse
 
 
 <section id="who"><div class="wrap who">
-  <div>
-    <div class="eyebrow">The story so far</div>
+  <div class="rv">
+    <div class="eyebrow"><i>01</i> The story so far</div>
     <blockquote>Simurgh is a Bakeneko. He's a playful trickster cat, with big ambitions. He goes on adventures traveling, meeting new people, new places, new things.</blockquote>
-    <div class="cite">From your commission briefs</div>
+    <div class="cite">From Clemen's commission briefs</div>
   </div>
   <div class="facts">
-    <div class="fact"><b>Origin</b><span>Was a pet cat. After the owner died of a long illness, Simurgh ate them and now looks like them.</span></div>
-    <div class="fact"><b>Humour</b><span>Runs on online lingo and memes.</span></div>
-    <div class="fact"><b>Goal</b><span>Travel and adventure: new people, places and things.</span></div>
-    <div class="fact"><b>Bakeneko</b><span>A cat spirit from Japanese folklore that can take human form.</span></div>
-    <div class="fact wide"><b>Design</b><span>Kimi! and Zeny!! · design "bludnem" · <a href="https://vsona.vgen.co/simurgh-" target="_blank" rel="noopener">VSONA page ↗</a></span></div>
+    <div class="fact rv"><b>Origin</b><span>Was a pet cat. After the owner died of a long illness, Simurgh ate them and now looks like them.</span></div>
+    <div class="fact rv" style="--d:.06s"><b>Humour</b><span>Runs on online lingo and memes.</span></div>
+    <div class="fact rv" style="--d:.12s"><b>Goal</b><span>Travel and adventure: new people, places and things.</span></div>
+    <div class="fact rv" style="--d:.18s"><b>Bakeneko</b><span>A cat spirit from Japanese folklore that can take human form.</span></div>
+    <div class="fact wide rv" style="--d:.24s"><b>Design</b><span>Kimi! and Zeny!! · design "bludnem" · <a href="https://vsona.vgen.co/simurgh-" target="_blank" rel="noopener">VSONA page ↗</a></span></div>
+    <div class="fact wide use rv" style="--d:.3s"><b>Using the art</b><span>Ask Clemen first. Please don't repost, edit, trace or feed the art or the character into AI. Each picture belongs to its artist.</span></div>
   </div>
 </div></section>
 
-<section style="background:linear-gradient(180deg,#0000,#0d1a3e 20%,#0d1a3e 80%,#0000)"><div class="wrap">
-  <div class="eyebrow">The look</div>
-  <h2>Ears, chains and a pink tee</h2>
+<section class="lookband"><div class="wrap">
+  <div class="head rv">
+    <div class="eyebrow"><i>02</i> The look</div>
+    <h2>Ears, chains and a <em>pink tee</em></h2>
+  </div>
   <div class="look">
-    <div><div class="refwrap"><button data-src="art/05-reference-sheet.webp"><img src="art/05-reference-sheet.webp" alt="Simurgh reference sheet: front, side and back, by zenyillust" loading="lazy"></button></div>
+    <div class="rv"><div class="refwrap"><button type="button" id="refBtn"><img src="art/05-reference-sheet.webp" width="2000" height="1255" alt="Simurgh reference sheet: front, side and back, by zenyillust" loading="lazy" decoding="async"></button></div>
       <div class="refcap">Reference sheet by zenyillust: front, side and back.</div></div>
-    <div>
+    <div class="rv" style="--d:.1s">
       <div class="orbs" id="orbs"></div>
       <ul class="traits" id="traits"></ul>
     </div>
@@ -210,19 +217,24 @@ dialog figcaption a.who:focus-visible{outline:3px solid var(--acc);outline-offse
 </div></section>
 
 <section id="gallery"><div class="wrap">
-  <div class="eyebrow" id="galCount"></div>
-  <h2>Gallery</h2>
+  <div class="head rv">
+    <div class="eyebrow"><i>03</i> <span id="galCount">Gallery</span></div>
+    <h2>The <em>gallery</em></h2>
+  </div>
   <div class="spot" id="spot"></div>
   <div class="rest" id="rest"></div>
 </div></section>
 
 <section style="padding-top:0"><div class="wrap">
-  <div class="eyebrow">Drawn by</div>
-  <h2>Artists</h2>
+  <div class="head rv">
+    <div class="eyebrow"><i>04</i> Drawn by</div>
+    <h2>The <em>artists</em></h2>
+    <p class="lede">Each artist owns their picture. Tap a picture to see it big, or a link to visit that artist.</p>
+  </div>
   <div class="artists" id="artists"></div>
 </div></section>
 
-<footer>Simurgh · Clemen's OC</footer>
+<footer><b>Simurgh</b>Clemen's OC · art © each artist · please don't reuse or repost</footer>
 
 <dialog id="lbx" aria-label="Picture">
   <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
@@ -235,15 +247,15 @@ dialog figcaption a.who:focus-visible{outline:3px solid var(--acc);outline-offse
 {
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-// file, title, artist, vgen user, order, date, paid
+// file, title, artist, vgen user, order, date, paid. The first six are the big tiles, sized to fit their shape.
 const ART = [
  ["15-night-meadow.webp","Night meadow","zenyillust","zenyillust","Anime Style Character Illustration","Jun 2026","$45"],
  ["04-trickster-cat-card.webp","Trickster Cat card","zenyillust","zenyillust","YCH #2","Apr 2026","$46"],
  ["08-tianxin12-commission.webp","Painted portrait","Tianxin12_","Tianxin12_","Bust up commission","Aug 2026","$20"],
  ["09-koi-fish-blue.webp","Goldfish pond","chasikuu","chasikuu","Digital illustration","Aug 2026","CA$140.97"],
- ["07-manga-halftone.png","Manga halftone","bluedinolly","bluedinolly","Surprise Commission","Aug 2026","£12"],
  ["11-sparkles-teal.webp","Teal halftone, gold sparkles","Treeqwq","Treeqwq","smt","Sep 2026","CA$33"],
  ["10-bleeh-banner.webp","Bleeh","MortadelaVencida","Mortt","Mouth Banner","Aug 2026","$56"],
+ ["07-manga-halftone.png","Manga halftone","bluedinolly","bluedinolly","Surprise Commission","Aug 2026","£12"],
  ["01-waving-pink-outline.webp","Waving, claws up","Kiiko","Kiiko","Surprise Me Sketches","Sep 2026","€17.50"],
  ["14-head-down-dusky.png","Head down, dusky pink","Miss_purpleevergreen","Miss_purpleevergreen","Blind Box","Sep 2026","$44.90"],
  ["02-kimpai-pink-stripes.jpg","Sleepy, pink stripes","Kimi! (KIMPAI)","","Outside VGen","",""],
@@ -257,28 +269,35 @@ const PAL = [["#3a221d","Skin","dark brown"],["#8b5a43","Patches","face to tail"
 const LOOK = [["Ears and tail","Cat ears with silver hoops, a long patched tail."],["Face","Dots under one eye, lip ring, studs under the lip, fangs."],["Outfit","Pink tee with flower line art on the back, two silver chains with a flower charm, chain bracelet, black belt, baggy pants, white sneakers."],["Mood","Winks, “bleeh” tongue out, claws up."]];
 
 $("#orbs").innerHTML = PAL.map(([c,n,s]) => `<button class="orb" type="button" data-hex="${c}" aria-label="${n}, ${s}, ${c}. Copy hex"><i style="background:${c}"></i><span><b>${n}</b>${s}<code>${c.toUpperCase()}</code></span></button>`).join("");
-document.querySelectorAll(".orb").forEach(o => o.onclick = () => { navigator.clipboard?.writeText(o.dataset.hex.toUpperCase()); const c = o.querySelector("code"), t = c.textContent; o.classList.add("ok"); c.textContent = "Copied"; setTimeout(() => { o.classList.remove("ok"); c.textContent = t; }, 1200); });
+document.querySelectorAll(".orb").forEach(o => o.onclick = () => { navigator.clipboard?.writeText(o.dataset.hex.toUpperCase()).catch(() => {}); const c = o.querySelector("code"), t = c.dataset.t ??= c.textContent; o.classList.add("ok"); c.textContent = "Copied"; clearTimeout(o.tm); o.tm = setTimeout(() => { o.classList.remove("ok"); c.textContent = t; }, 1200); });
 $("#traits").innerHTML = LOOK.map(([a,b]) => `<li><b>${a}</b><span>${b}</span></li>`).join("");
 
 let list = [], pi = 0;
+const add = x => (x.i = list.push(x) - 1);
 const sub = x => [x.o, x.d, x.p].filter(Boolean).map(esc).join(" · ");
 const who = x => x.u ? `<a class="who" href="https://vgen.co/${esc(x.u)}" target="_blank" rel="noopener">Art by ${esc(x.a)} ↗</a>` : `<span>Art by ${esc(x.a)}</span>`;
-const tile = (x, cls = "") => { const i = list.push(x) - 1; return `<button class="tile ${cls}${x.px ? " px" : ""}" data-i="${i}"><span class="bk" style="background-image:url('${x.src}')"></span><img src="${x.src}" alt="${esc(x.t)} by ${esc(x.a)}" loading="lazy"><span class="cap"><b>${esc(x.t)}</b><span>${esc(x.a)}</span></span></button>`; };
+const tile = (x, cls, d) => `<button type="button" class="tile rv ${cls}${x.px ? " px" : ""}" style="--d:${d}s" data-i="${add(x)}"><span class="bk"></span><img src="${x.src}" alt="${esc(x.t)} by ${esc(x.a)}" loading="lazy" decoding="async"><span class="cap"><b>${esc(x.t)}</b><span>${esc(x.a)}</span></span></button>`;
+
+// the blurred backdrop behind a tile uses the same picture, but only once the tile's own (lazy) picture has loaded,
+// so off-screen art doesn't download before the hero
+document.addEventListener("load", e => { const b = e.target.previousElementSibling; if (e.target.tagName === "IMG" && b?.classList.contains("bk")) b.style.backgroundImage = `url("${e.target.getAttribute("src")}")`; }, true);
 
 function render() {
   list = [];
-  const g = ART.filter(x => !x.src.includes("05-"));
-  // A: spotlight the strongest six, the rest in a masonry
-  $("#spot").innerHTML = g.slice(0, 6).map((x, k) => tile(x, "s" + (k + 1))).join("");
-  $("#rest").innerHTML = g.slice(6).map(x => tile(x)).join("");
-  // group by artist for the credits
+  const ref = ART.find(x => x.src.includes("05-")), g = ART.filter(x => x !== ref);
+  $("#spot").innerHTML = g.slice(0, 6).map((x, k) => tile(x, "s" + (k + 1), [0, .08, 0, .08, .16, 0][k])).join("");
+  $("#rest").innerHTML = g.slice(6).map((x, k) => tile(x, "", (k % 4) * .06)).join("");
+  $("#refBtn").dataset.i = add(ref);   // the reference sheet opens in the same viewer
+  // group by artist (reference sheet included), most pieces first
   const by = new Map();
-  for (const x of g) { if (!by.has(x.a)) by.set(x.a, []); by.get(x.a).push(x); }
-  $("#galCount").textContent = `${g.length} pieces, drawn by ${by.size} artists`;
-  // artist credits with a thumbnail of their work
-  $("#artists").innerHTML = [...by].filter(([a]) => !/unknown/i.test(a)).map(([a, xs]) => {
-    const inner = `<img src="${xs[0].src}" alt="" loading="lazy"><div><b>${esc(a)}</b><span>${xs.length + (a === "zenyillust" ? 1 : 0)} piece${xs.length > 1 || a === "zenyillust" ? "s" : ""}${a === "zenyillust" ? " · co-designer" : ""}</span></div>`;
-    return xs[0].u ? `<a class="artist" href="https://vgen.co/${esc(xs[0].u)}" target="_blank" rel="noopener">${inner}</a>` : `<div class="artist">${inner}</div>`;
+  for (const x of ART) { if (!by.has(x.a)) by.set(x.a, []); by.get(x.a).push(x); }
+  const named = [...by].filter(([a]) => !/unknown/i.test(a)).sort((p, q) => q[1].length - p[1].length);
+  $("#galCount").textContent = `${g.length} pieces · ${named.length} named artists`;
+  $("#artists").innerHTML = named.map(([a, xs], k) => {
+    const u = xs[0].u, n = xs.length;
+    const fan = xs.slice(0, 3).map(x => `<button type="button" data-i="${x.i}" aria-label="See ${esc(x.t)}"><img src="${x.src}" alt="" loading="lazy"${x.px ? ' class="px"' : ""}></button>`).join("");
+    const link = u ? `<a href="https://vgen.co/${esc(u)}" target="_blank" rel="noopener">@${esc(u)} on VGen ↗</a>` : `<em>Not a VGen order</em>`;
+    return `<article class="artist rv" style="--d:${(k % 3) * .06}s"><div class="fan">${fan}</div><div class="am"><b>${esc(a).replace(/_(?=.)/g, "_<wbr>")}</b><span>${n} piece${n > 1 ? "s" : ""}${a === "zenyillust" ? " · co-designer" : ""}</span>${link}</div></article>`;
   }).join("");
 }
 
@@ -287,13 +306,13 @@ function show(i) {
   const x = list[pi];
   $("#lbImg").src = x.src; $("#lbImg").alt = `${x.t} by ${x.a}`; $("#lbImg").className = x.px ? "px" : "";
   $("#lbCap").innerHTML = `<b>${esc(x.t)}</b><span>${sub(x)}</span>${who(x)}`;
-  if (!$("#lbx").open) $("#lbx").showModal();
+  if (!$("#lbx").open) { $("#lbx").showModal(); history.pushState({lb: 1}, ""); }
 }
-document.addEventListener("click", e => {
-  const t = e.target.closest("[data-i]"); if (t) return show(+t.dataset.i);
-  const r = e.target.closest("[data-src]"); if (r) { const k = ART.findIndex(x => x.src === r.dataset.src); list.push(ART[k]); return show(list.length - 1); }
-});
+document.addEventListener("click", e => { const t = e.target.closest("[data-i]"); if (t) show(+t.dataset.i); });
 $("#lbX").onclick = () => $("#lbx").close();
+// the browser's Back button closes the viewer instead of leaving the page
+$("#lbx").addEventListener("close", () => { if (history.state?.lb) history.back(); });
+addEventListener("popstate", () => { if ($("#lbx").open) $("#lbx").close(); });
 $("#lbP").onclick = () => show(pi - 1);
 $("#lbN").onclick = () => show(pi + 1);
 $("#lbx").addEventListener("click", e => { if (e.target.tagName === "FIGURE" || e.target === $("#lbx")) $("#lbx").close(); });
@@ -302,6 +321,19 @@ let tx = 0;
 $("#lbx").addEventListener("touchstart", e => tx = e.touches[0].clientX, {passive: true});
 $("#lbx").addEventListener("touchend", e => { const d = e.changedTouches[0].clientX - tx; if (Math.abs(d) > 50) show(pi + (d < 0 ? 1 : -1)); });
 render();
+
+// scroll-in: fade things up as they come into view (skipped for reduced motion; lite mode shows them at once)
+if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  document.documentElement.classList.add("rv");
+  const left = new Set(document.querySelectorAll(".rv"));
+  const done = el => { el.classList.add("in"); left.delete(el); io.unobserve(el); };
+  const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && done(e.target)), {rootMargin: "0px 0px -8% 0px"});
+  left.forEach(el => io.observe(el));
+  // backup if the observer is slow (background tab, old phone): show anything that is already on screen or above it
+  let tm; const check = () => left.forEach(el => el.getBoundingClientRect().top < innerHeight && done(el));
+  addEventListener("scroll", () => { clearTimeout(tm); tm = setTimeout(check, 150); }, {passive: true});
+  addEventListener("load", check);
+}
 }
 </script>
 <script src="/site.js?v=d212092a" data-page="simurgh" data-track="DXuNJ267Vss" data-song="dreamy night" data-artist="LilyPichu" defer></script>
