@@ -45,7 +45,7 @@ h1 em{font-style:normal;color:var(--acc)}
 .size span{font-size:14px;opacity:.9}
 
 /* controls */
-.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);padding:10px 0;margin:0 0 6px;border-bottom:2px solid var(--line)}
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 96%,transparent);padding:10px 0;margin:0 0 6px;border-bottom:2px solid var(--line)}
 .bar .wrap{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .bar .wrap{padding-right:max(clamp(18px,4vw,40px),64px)} /* room for the music button in the top-right corner */
 .chip{border:2px solid var(--line);background:var(--card);border-radius:999px;min-height:40px;padding:0 14px;font-weight:700;font-size:14px;cursor:pointer}
@@ -56,7 +56,7 @@ h1 em{font-style:normal;color:var(--acc)}
 
 /* artist */
 .list{display:grid;gap:22px;padding-bottom:60px}
-.art{background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(6px);box-shadow:0 20px 50px #e3407a1f;border:2px solid var(--line);border-radius:30px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.art{background:color-mix(in srgb,var(--card) 97%,transparent);box-shadow:0 20px 50px #e3407a1f;border:2px solid var(--line);border-radius:30px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
 .art:nth-child(even) .show{order:2}
 .show{background:#2b1611;display:grid;grid-template-rows:minmax(0,1fr) auto;min-height:420px}
 .hero{position:relative;cursor:zoom-in;border:0;padding:0;background:#0000;overflow:hidden;min-height:300px}
@@ -604,6 +604,6 @@ fetch("data.json").then(r => r.json()).then(d => {
   deals(); sizes(); render(); ticker(); D.ready = 1; reveal();
 });
 </script>
-<script src="/site.js?v=f1b956bb" data-page="commissions" data-track="0VVjgdY-Fw8" data-song="A Dream With a Baseball Player" data-artist="Faye Webster" defer></script>
+<script src="/site.js?v=c919ece8" data-page="commissions" data-track="0VVjgdY-Fw8" data-song="A Dream With a Baseball Player" data-artist="Faye Webster" defer></script>
 </body>
 </html>

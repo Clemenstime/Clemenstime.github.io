@@ -49,6 +49,7 @@ header{padding:clamp(36px,7vw,90px) 0 clamp(18px,3vw,30px)}
 h1{margin:0;font:italic 500 clamp(96px,21vw,330px)/.8 var(--hd);font-variation-settings:"opsz" 96;letter-spacing:-.045em;color:var(--moon);white-space:nowrap}
 h1 .l{display:inline-block;animation:up 1.1s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*55ms)}
 h1 .dot{color:var(--dot);font-style:normal}
+h1 a.hid{color:inherit;text-decoration:none;cursor:text;outline:none;-webkit-tap-highlight-color:transparent}
 @keyframes up{from{opacity:0;transform:translateY(.35em) rotate(4deg)}to{opacity:1;transform:none}}
 .sub{margin-top:clamp(18px,2.5vw,28px);animation:fade 1s .5s both}
 .twinkle{display:flex;gap:16px;align-items:center;font:400 22px/1 var(--hd);color:var(--gold)}
@@ -139,7 +140,7 @@ footer{margin-top:auto;display:flex;justify-content:space-between;align-items:ce
 <div class="wrap">
   <div class="top"><span><span class="star">✦</span>Clemen's place</span><button class="sky" id="sky" type="button"><i id="skyI">☾</i><span id="skyT">Night</span></button></div>
   <header>
-    <h1 aria-label="Clemen"><span aria-hidden="true" id="name">Clemen</span></h1>
+    <h1 aria-label="Clemen"><a class="hid" href="https://guns.lol/Clemen" target="_blank" rel="noopener"><span aria-hidden="true" id="name">Clemen</span></a></h1>
     <div class="sub twinkle" aria-hidden="true"><i>✦</i><i>·</i><i>✧</i><i>·</i><i>✦</i><i>·</i><i>✧</i></div>
   </header>
 </div>
@@ -245,6 +246,6 @@ const play = () => { if (!window.cSong) return; if (cSong.isPlaying()) cSong.pau
 document.getElementById("disc").onclick = play;
 playBtn.onclick = play;
 </script>
-<script src="/site.js?v=f1b956bb" data-page="home" data-track="UNYqwpx7Cys" data-song="Music" data-artist="underscores" defer></script>
+<script src="/site.js?v=c919ece8" data-page="home" data-track="UNYqwpx7Cys" data-song="Music" data-artist="underscores" defer></script>
 </body>
 </html>
