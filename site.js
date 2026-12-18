@@ -7,33 +7,33 @@
   if (P.page === "fics") pages.push(["fics", "/fics/", "My fics"]);
   const css = `
   .cdock{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:9999;display:flex;align-items:center;gap:4px;padding:6px;
-    border-radius:999px;background:rgba(13,11,26,.78);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);
+    border-radius:999px;background:rgba(11,16,38,.84);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);
     border:1px solid rgba(255,255,255,.16);box-shadow:0 18px 50px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.12);
-    font:600 14px/1 "Space Grotesk",system-ui,sans-serif;color:#fff4e8;max-width:calc(100vw - 20px)}
-  .cdock a,.cdock button{all:unset;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:6px;height:42px;padding:0 14px;border-radius:999px;cursor:pointer;white-space:nowrap;color:#fff4e8;transition:background .2s,color .2s}
+    font:700 14px/1 "Manrope",system-ui,sans-serif;color:#f7ece6;max-width:calc(100vw - 20px)}
+  .cdock a,.cdock button{all:unset;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:6px;height:42px;padding:0 14px;border-radius:999px;cursor:pointer;white-space:nowrap;color:#f7ece6;transition:background .2s,color .2s}
   .cdock a:hover,.cdock button:hover{background:rgba(255,255,255,.12)}
-  .cdock a:focus-visible,.cdock button:focus-visible{outline:2px solid #7fe3c8;outline-offset:2px}
-  .cdock a[aria-current]{background:linear-gradient(135deg,#ff4f8b,#b69cff);color:#0d0b1a}
+  .cdock a:focus-visible,.cdock button:focus-visible{outline:2px solid #f6a5bd;outline-offset:2px}
+  .cdock a[aria-current]{background:#ee7fa5;color:#0b1026}
   .cdock .back{width:42px;padding:0;font-size:18px}
   .cdock .sep{width:1px;height:22px;background:rgba(255,255,255,.18);margin:0 2px}
   .cdock .disc{width:42px;padding:0}
-  .cdock .disc i{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle,#ff4f8b 0 18%,#0d0b1a 19% 24%,#2a2540 25% 100%);
-    box-shadow:inset 0 0 0 2px rgba(255,255,255,.25),0 0 0 2px rgba(255,79,139,.35);display:block}
-  .cdock .disc.on i{animation:cspin 2.4s linear infinite;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35),0 0 16px #ff4f8b}
+  .cdock .disc i{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle,#ee7fa5 0 18%,#0b1026 19% 24%,#2a3366 25% 100%);
+    box-shadow:inset 0 0 0 2px rgba(255,255,255,.25),0 0 0 2px rgba(238,127,165,.35);display:block}
+  .cdock .disc.on i{animation:cspin 2.4s linear infinite;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35),0 0 16px #ee7fa5}
   @keyframes cspin{to{transform:rotate(360deg)}}
   .cmusic{position:fixed;left:50%;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 64px);transform:translate(-50%,12px);z-index:9999;width:min(380px,calc(100vw - 20px));
-    padding:12px;border-radius:20px;background:rgba(13,11,26,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.16);
-    box-shadow:0 24px 60px rgba(0,0,0,.5);color:#fff4e8;font:500 13px/1.35 "Space Grotesk",system-ui,sans-serif;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
+    padding:12px;border-radius:20px;background:rgba(11,16,38,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.16);
+    box-shadow:0 24px 60px rgba(0,0,0,.5);color:#f7ece6;font:500 13px/1.35 "Manrope",system-ui,sans-serif;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
   .cmusic.open{opacity:1;transform:translate(-50%,0);pointer-events:auto}
-  .cmusic b{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#7fe3c8;margin:0 0 8px 4px}
-  .cmusic iframe{display:block;width:100%;height:80px;border:0;border-radius:12px;background:#1a1730}
+  .cmusic b{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#f6a5bd;margin:0 0 8px 4px}
+  .cmusic iframe{display:block;width:100%;height:80px;border:0;border-radius:12px;background:#121a3a}
   @media (max-width:420px){.cdock a:not(.back){padding:0 10px;font-size:13px}.cdock .hide-s{display:none}}
   @media (prefers-reduced-motion:reduce){.cdock .disc.on i{animation:none}}
   body{padding-bottom:84px}`;
   const st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
-  if (!document.querySelector('link[href*="Space+Grotesk"]')) {
+  if (!document.querySelector('link[href*="Manrope"]')) {
     const f = document.createElement("link"); f.rel = "stylesheet";
-    f.href = "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap"; document.head.appendChild(f);
+    f.href = "https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap"; document.head.appendChild(f);
   }
   const dock = document.createElement("nav"); dock.className = "cdock"; dock.setAttribute("aria-label", "Site");
   const back = P.page === "home" ? "" : `<button class="back" aria-label="Back" title="Back">←</button><span class="sep"></span>`;
