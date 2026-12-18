@@ -6,7 +6,7 @@
 <title>Simurgh</title>
 <meta name="claude:search" content="Character page for the original character Simurgh, a trickster cat bakeneko: night-themed hero, lore, look and palette, reference sheet and a gallery of commissioned art with artist credits.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..800,100,1;1,9..144,400..800,100,1&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..800,100,1;1,9..144,400..800,100,1&family=Literata:opsz,wght@7..72,400;7..72,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#0b1026;--bg2:#121a3a;--card:#18214a;--ink:#f7ece6;--soft:#c3c4d0;--acc:#ee7fa5;--rose:#f6a5bd;--moon:#f6a5bd;--line:#2a3366;--hd:"Fraunces",Georgia,serif;--ease:cubic-bezier(.2,.7,.2,1);--gap:clamp(10px,1.4vw,16px)}
 *{box-sizing:border-box;min-width:0}
@@ -45,7 +45,7 @@ html.lite .rv{opacity:1!important;transform:none!important;transition:none!impor
 .heroA .wrap{width:100%;padding-bottom:clamp(40px,6vw,84px)}
 .name{font-size:clamp(84px,16vw,220px);letter-spacing:-.04em;line-height:.9;padding-bottom:.12em;font-weight:800;text-shadow:0 6px 40px #0b1026cc}
 .name span{color:var(--moon);font-style:italic;font-weight:600;letter-spacing:-.03em}
-.tagline{font:italic 400 clamp(22px,3vw,36px)/1.2 var(--hd);margin:clamp(6px,1.2vw,14px) 0 0;color:#f4f7ff;text-shadow:0 2px 18px #081028;max-width:22ch}
+.tagline{font:600 clamp(19px,2.3vw,27px)/1.35 "Manrope",system-ui,sans-serif;letter-spacing:-.005em;margin:clamp(8px,1.4vw,16px) 0 0;color:#fff;text-shadow:0 1px 3px #081028,0 2px 22px #081028;max-width:28ch}
 .heroA .eyebrow,.heroA .name,.heroA .tagline,.heroA .chips,.heroA .scroll{animation:rise 1.1s var(--ease) both}
 .heroA .name{animation-delay:.08s}.heroA .tagline{animation-delay:.2s}.heroA .chips{animation-delay:.3s}.heroA .scroll{animation-delay:.4s}
 @keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
@@ -59,7 +59,8 @@ html.lite .rv{opacity:1!important;transform:none!important;transition:none!impor
 
 /* ===== who ===== */
 .who{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
-blockquote{margin:0;font:italic 400 clamp(26px,3.1vw,40px)/1.22 var(--hd);color:#f3f6ff;max-width:24ch;text-wrap:balance}
+/* the quote is the description, so it gets a calm, upright reading font (Literata) instead of the fancy italic headings */
+blockquote{margin:0;font:400 clamp(21px,2.3vw,28px)/1.5 "Literata",Georgia,serif;color:var(--ink);max-width:32ch;text-wrap:pretty}
 blockquote::before{content:"“";display:block;font:italic 700 2.6em/.55 var(--hd);color:var(--acc);margin-bottom:8px}
 .cite{display:flex;align-items:center;gap:10px;color:var(--soft);font-size:14px;margin-top:18px}
 .cite::before{content:"";width:18px;height:1px;background:var(--soft);opacity:.6}
@@ -336,6 +337,6 @@ if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: re
 }
 }
 </script>
-<script src="/site.js?v=d212092a" data-page="simurgh" data-track="DXuNJ267Vss" data-song="dreamy night" data-artist="LilyPichu" defer></script>
+<script src="/site.js?v=2113d287" data-page="simurgh" data-track="DXuNJ267Vss" data-song="dreamy night" data-artist="LilyPichu" defer></script>
 </body>
 </html>

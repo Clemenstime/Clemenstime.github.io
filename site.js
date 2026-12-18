@@ -51,7 +51,12 @@
   .cvol span{flex:none;width:18px;text-align:center;font-size:15px}
   .cvol b{flex:none;width:38px;text-align:right;font-weight:500;font-variant-numeric:tabular-nums}
   .cvol input{flex:1;accent-color:#f6a5bd;height:28px;margin:0;cursor:pointer}
-  @media (max-width:420px){.cdock a:not(.back){padding:0 11px;font-size:14px}.cdock .hide-s{display:none}.csong span{display:none}.csong{padding:0 8px}}
+  .cdock .home svg{width:19px;height:19px;flex:none}
+  .cdock .home em{font-style:normal}
+  .cvol .mute{all:unset;box-sizing:border-box;flex:none;height:36px;padding:0 14px;border-radius:999px;background:rgba(255,255,255,.12);cursor:pointer;font:500 13px/1 "Jost",system-ui,sans-serif}
+  .cvol .mute[aria-pressed=true]{background:#f6a5bd;color:#191724}
+  .cvol small{font-size:12px;opacity:.75;line-height:1.3}
+  @media (max-width:420px){.cdock a:not(.back){padding:0 11px;font-size:14px}.cdock .home{padding:0 12px}.cdock .home em{display:none}.csong span{display:none}.csong{padding:0 8px}}
   @media (prefers-reduced-motion:reduce){.csong.on i{animation:none}}
   body{padding-bottom:84px}
 
@@ -89,7 +94,11 @@
   // ---------- 1. dock ----------
   const dock = document.createElement("nav"); dock.className = "cdock"; dock.setAttribute("aria-label", "Site");
   const back = P.page === "home" ? "" : `<button class="back" aria-label="Back" title="Back">←</button><span class="sep"></span>`;
-  dock.innerHTML = back + pages.map(([id, href, name]) => `<a href="${href}"${id === P.page ? ' aria-current="page"' : ""}${id === "home" ? ' class="hide-s"' : ""}>${name}</a>`).join("");
+  // Home is always there; on small phones it shrinks to a house icon so it still fits
+  const house = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg>`;
+  dock.innerHTML = back + pages.map(([id, href, name]) => id === "home"
+    ? `<a class="home" href="${href}" aria-label="Home"${id === P.page ? ' aria-current="page"' : ""}>${house}<em>${name}</em></a>`
+    : `<a href="${href}"${id === P.page ? ' aria-current="page"' : ""}>${name}</a>`).join("");
   document.body.appendChild(dock);
   const b = dock.querySelector(".back");
   if (b) b.onclick = () => {
@@ -229,7 +238,7 @@
       videoId: P.track, width: "100%", height: "200", host: "https://www.youtube-nocookie.com",
       playerVars: {playsinline: 1, rel: 0},
       events: {
-        onReady: e => { ready = true; e.target.setVolume(vol); if (want) e.target.playVideo(); },
+        onReady: e => { ready = true; e.target.setVolume(vol); if (muted) e.target.mute(); if (want) e.target.playVideo(); },
         onStateChange: e => { playing = e.data === 1; if (playing) e.target.setVolume(vol); subs.forEach(f => f(playing)); }
       }
     });
@@ -241,7 +250,21 @@
     if (ready) player.setVolume(vol);
     document.querySelectorAll(".cvol").forEach(r => { r.querySelector("input").value = vol; r.querySelector("b").textContent = vol + "%"; });
   }
+  // iPhone and iPad don't let any web page change the volume (Apple's rule), so the slider did nothing there.
+  // Test it: set an audio element's volume and see if it sticks. If not, show Mute + a hint about the side buttons.
+  const fixedVol = (() => { try { const a = new Audio(); a.volume = 0.5; return a.volume !== 0.5; } catch { return false; } })();
+  let muted = false;
+  function setMute(m) {
+    muted = m; if (ready) m ? player.mute() : player.unMute();
+    document.querySelectorAll(".cvol .mute").forEach(b => { b.setAttribute("aria-pressed", m); b.textContent = m ? "🔇 Muted" : "🔊 Mute"; });
+  }
   function slider() {
+    if (fixedVol) {
+      const row = document.createElement("div"); row.className = "cvol";
+      row.innerHTML = `<button type="button" class="mute" aria-pressed="${muted}">${muted ? "🔇 Muted" : "🔊 Mute"}</button><small>Use your phone's volume buttons. iPhones don't let websites set the volume.</small>`;
+      row.querySelector(".mute").addEventListener("click", () => setMute(!muted));
+      return row;
+    }
     const row = document.createElement("label"); row.className = "cvol";
     row.innerHTML = `<span aria-hidden="true">🔈</span><input type="range" min="0" max="100" step="1" value="${vol}" aria-label="Volume"><b>${vol}%</b>`;
     row.querySelector("input").addEventListener("input", e => setVol(e.target.value));
