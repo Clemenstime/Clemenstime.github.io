@@ -24,7 +24,8 @@ h1,h2,h3{font-family:var(--hd);font-style:normal;font-weight:700;line-height:.95
 h2{font-size:clamp(38px,5vw,64px)}
 .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
 section{padding:clamp(56px,8vw,110px) 0}
-.eyebrow{font:700 12px/1 "Manrope";letter-spacing:.22em;text-transform:uppercase;color:var(--acc)}
+.eyebrow{display:block;margin:0 0 18px;font:700 12px/1.4 "Manrope";letter-spacing:.22em;text-transform:uppercase;color:var(--acc)}
+section h2{margin-bottom:30px}
 
 /* ===== hero A: full-bleed moonlit ===== */
 .heroA{position:relative;min-height:100svh;display:grid;align-items:end;overflow:hidden;isolation:isolate}
@@ -34,7 +35,7 @@ section{padding:clamp(56px,8vw,110px) 0}
 .heroA .wrap{width:100%;padding-bottom:clamp(36px,6vw,80px)}
 .name{font-size:clamp(80px,16vw,220px);letter-spacing:-.035em;line-height:.85;font-weight:800;text-shadow:0 6px 40px #0b1026cc}
 .name span{color:var(--moon)}
-.tagline{font:italic 500 clamp(24px,3.2vw,38px)/1.15 var(--hd);margin:14px 0 0;color:#f4f7ff;text-shadow:0 2px 18px #081028}
+.tagline{font:italic 500 clamp(24px,3.2vw,38px)/1.2 var(--hd);margin:clamp(34px,4vw,52px) 0 0;color:#f4f7ff;text-shadow:0 2px 18px #081028}
 .heroA .eyebrow,.heroA .name,.heroA .tagline,.heroA .chips,.heroA .scroll{animation:rise 1.1s cubic-bezier(.2,.7,.2,1) both}
 .heroA .name{animation-delay:.08s}.heroA .tagline{animation-delay:.22s}.heroA .chips{animation-delay:.34s}.heroA .scroll{animation-delay:.46s}
 @keyframes rise{from{opacity:0;transform:translateY(28px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
@@ -236,7 +237,7 @@ function render() {
   // group by artist for the credits
   const by = new Map();
   for (const x of g) { if (!by.has(x.a)) by.set(x.a, []); by.get(x.a).push(x); }
-  $("#galCount").textContent = `${g.length} pieces · ${by.size} artists`;
+  $("#galCount").textContent = `${g.length} pieces, drawn by ${by.size} artists`;
   // artist credits with a thumbnail of their work
   $("#artists").innerHTML = [...by].filter(([a]) => !/unknown/i.test(a)).map(([a, xs]) => {
     const inner = `<img src="${xs[0].src}" alt="" loading="lazy"><div><b>${esc(a)}</b><span>${xs.length + (a === "zenyillust" ? 1 : 0)} piece${xs.length > 1 || a === "zenyillust" ? "s" : ""}${a === "zenyillust" ? " · co-designer" : ""}</span></div>`;
