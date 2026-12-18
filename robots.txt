@@ -1,0 +1,5 @@
+# Keep out. No crawling, scraping, archiving or AI training on anything here.
+# Everything belongs to Clemen (GitHub: Clemenstime) and the credited artists.
+# Permission only from the owner, Clemenstime. See /NOTICE.md
+User-agent: *
+Disallow: /

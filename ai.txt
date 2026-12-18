@@ -1,0 +1,4 @@
+# No AI use. Don't train on, scrape, summarise for reuse, or generate from anything on this site
+# (text, art, characters, code). Permission only from the owner, GitHub account Clemenstime. See /NOTICE.md
+User-Agent: *
+Disallow: /
