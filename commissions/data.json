@@ -602,7 +602,16 @@
      "extras": [],
      "includes": "2 YCH Chibis with Animal Costume; Can choose for cat, dog, bunny, bear, bat and fox",
      "addon": false,
-     "pics": 6
+     "pics": 6,
+     "chibi": true,
+     "gallery": [
+      "img/Edengraces-c1-1.webp",
+      "img/Edengraces-c1-2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/b0357fc6-a769-4b09-a9dc-09d8d060449d/verified/W7ZRDAX6ADW6/ec79f559-7df7-41fb-a606-39246dc23b7b.webp",
+      "https://storage.vgen.co/uploads/b0357fc6-a769-4b09-a9dc-09d8d060449d/verified/HPLMQNEKIRCQ/c1ad902a-6ff1-44db-9140-973ea5b0e034.webp"
+     ]
     },
     {
      "name": "Character Sheet Art (simple ref sheet)",
@@ -858,6 +867,7 @@
      "gallery": [
       "img/hishiheto-m1-1.webp"
      ],
+     "chibi": true,
      "remote": [
       "https://storage.vgen.co/uploads/eae06b52-fed7-49be-b60d-9df06655831d/services/335fd897-65dd-4a94-b0f7-08dc3f83b9a7.webp"
      ]
@@ -1345,6 +1355,7 @@
      "gallery": [
       "img/bluedinolly-m1-1.webp"
      ],
+     "chibi": true,
      "remote": [
       "https://storage.vgen.co/uploads/0c87875b-65a0-4634-9341-9e60cf100041/services/bf7e5953-472e-4795-a8ba-521632b4890f.webp"
      ]
@@ -1371,6 +1382,7 @@
      "gallery": [
       "img/bluedinolly-m2-1.webp"
      ],
+     "chibi": true,
      "remote": [
       "https://storage.vgen.co/uploads/0c87875b-65a0-4634-9341-9e60cf100041/services/88cb4999-152e-4e93-8a92-110885c31504.webp"
      ]
@@ -1533,7 +1545,16 @@
      ],
      "includes": "one full body and mini chibi sketchpage with a simple background; ill send to you the final work via vgen",
      "addon": false,
-     "pics": 4
+     "pics": 4,
+     "chibi": true,
+     "gallery": [
+      "img/nochuuru-c1-1.webp",
+      "img/nochuuru-c1-2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/b1b80edb-a6e8-4e70-b5c0-0280fe701d59/services/55095649-cbc4-4888-9b2b-2e9aae44e067.webp",
+      "https://storage.vgen.co/uploads/b1b80edb-a6e8-4e70-b5c0-0280fe701d59/services/44f44228-1eb1-49c2-a041-6057bc7f2954.webp"
+     ]
     },
     {
      "name": "Ych couple illust",
@@ -1681,7 +1702,16 @@
      ],
      "includes": "A Chibi simple; It will be delivered as PNG",
      "addon": false,
-     "pics": 2
+     "pics": 2,
+     "chibi": true,
+     "gallery": [
+      "img/nochuuru-c2-1.webp",
+      "img/nochuuru-c2-2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/b1b80edb-a6e8-4e70-b5c0-0280fe701d59/services/87788bb4-53dc-420c-8e87-de05b7aa736f.webp",
+      "https://storage.vgen.co/uploads/b1b80edb-a6e8-4e70-b5c0-0280fe701d59/services/08610a7c-6dbd-441e-9480-d6f1efa0a327.webp"
+     ]
     },
     {
      "name": "SURPRISE ME! mini chibi",
@@ -1701,7 +1731,16 @@
      ],
      "includes": "one mini chibi full body illust; ill send to you the final work via vgen",
      "addon": false,
-     "pics": 2
+     "pics": 2,
+     "chibi": true,
+     "gallery": [
+      "img/nochuuru-c3-1.webp",
+      "img/nochuuru-c3-2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/b1b80edb-a6e8-4e70-b5c0-0280fe701d59/services/4e2fbef2-41cb-403b-b979-29f97cff3ddb.webp",
+      "https://storage.vgen.co/uploads/b1b80edb-a6e8-4e70-b5c0-0280fe701d59/services/18869470-a7a6-468f-ac99-ed6752ab7c64.webp"
+     ]
     },
     {
      "name": "chibi illust full body",
@@ -1722,7 +1761,16 @@
      ],
      "includes": "one full body illust chibi, with or whitout background; ill send to you the final work via vgen",
      "addon": false,
-     "pics": 4
+     "pics": 4,
+     "chibi": true,
+     "gallery": [
+      "img/nochuuru-c4-1.webp",
+      "img/nochuuru-c4-2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/b1b80edb-a6e8-4e70-b5c0-0280fe701d59/services/05a1893f-a9c8-4afa-85f8-6461ef47798d.webp",
+      "https://storage.vgen.co/uploads/b1b80edb-a6e8-4e70-b5c0-0280fe701d59/services/7dc9e1c3-6d3f-4e8a-a370-dfbf3b4083c9.webp"
+     ]
     },
     {
      "name": "Custom Inquiry",
@@ -1807,6 +1855,7 @@
      "gallery": [
       "img/RynzZZ-m1-1.webp"
      ],
+     "chibi": true,
      "remote": [
       "https://storage.vgen.co/uploads/d61958b4-abf9-4afe-9876-794f04a21c24/services/1cd97651-6b89-470b-9e2e-607d4e6d23a0.webp"
      ]
@@ -2008,6 +2057,7 @@
       "img/SnowElk_-b3.webp",
       "img/SnowElk_-b4.webp"
      ],
+     "chibi": true,
      "remote": [
       "https://storage.vgen.co/uploads/1e129338-d677-4579-9ad3-37f108b0e03a/verified/SSBKV08929AB/fc29968e-8b82-44ca-b613-8766df799dbe.webp",
       "https://storage.vgen.co/uploads/1e129338-d677-4579-9ad3-37f108b0e03a/verified/YB672L4VHCPR/9ae06ff6-3f9d-4ffd-a6bc-9d5a81315055.webp",
@@ -2050,6 +2100,7 @@
      "gallery": [
       "img/SnowElk_-m2-1.webp"
      ],
+     "chibi": true,
      "remote": [
       "https://storage.vgen.co/uploads/1e129338-d677-4579-9ad3-37f108b0e03a/services/fa8793c0-2f5d-40bf-acc7-b289beb35853.webp"
      ]
@@ -2103,7 +2154,16 @@
      ],
      "includes": "Resolution 3000-4000px; JPEG/PNG/PSD; Process",
      "addon": false,
-     "pics": 3
+     "pics": 3,
+     "chibi": true,
+     "gallery": [
+      "img/SnowElk_-c1-1.webp",
+      "img/SnowElk_-c1-2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/1e129338-d677-4579-9ad3-37f108b0e03a/verified/T3XGJ9KIELA7/064c75d3-0859-462b-a718-b9b4c7ce3b3d.webp",
+      "https://storage.vgen.co/uploads/1e129338-d677-4579-9ad3-37f108b0e03a/verified/BMWHIS9INJUS/10bdcd8f-2082-490c-a503-04d14bb08e80.webp"
+     ]
     },
     {
      "name": "Illustration with full background/scenery (Concept Art)",
@@ -2175,7 +2235,16 @@
      ],
      "includes": "Resolution 3000-4000px; JPEG/PNG/PSD; Process",
      "addon": false,
-     "pics": 10
+     "pics": 10,
+     "chibi": true,
+     "gallery": [
+      "img/SnowElk_-c2-1.webp",
+      "img/SnowElk_-c2-3.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/1e129338-d677-4579-9ad3-37f108b0e03a/verified/7MMV6ZY9XW3S/e6eecfe7-2b12-4a4c-b619-d6c196f9dd73.webp",
+      "https://storage.vgen.co/uploads/1e129338-d677-4579-9ad3-37f108b0e03a/verified/T5AJP7Y02AP9/84532abe-6562-4843-8d49-6b75ce204af1.webp"
+     ]
     },
     {
      "name": "Custom Inquiry",
@@ -2403,6 +2472,7 @@
       "img/yuzuyukihira-b3.webp",
       "img/yuzuyukihira-b4.webp"
      ],
+     "chibi": true,
      "remote": [
       "https://storage.vgen.co/uploads/0bc0cde9-fc32-478b-a0bf-4bd6f491efbd/services/b43f4ca2-8046-43cb-bd97-24dd64dbd293.webp",
       "https://storage.vgen.co/uploads/0bc0cde9-fc32-478b-a0bf-4bd6f491efbd/verified/M7I32ZSC2WMZ/d7d903bd-3703-46ab-9d6b-0667209595f4.webp",
@@ -2434,6 +2504,7 @@
      "gallery": [
       "img/yuzuyukihira-m1-1.webp"
      ],
+     "chibi": true,
      "remote": [
       "https://storage.vgen.co/uploads/0bc0cde9-fc32-478b-a0bf-4bd6f491efbd/services/51318f5e-03dd-4685-96f7-a36ead72e3c1.webp"
      ]
@@ -2472,6 +2543,7 @@
      "gallery": [
       "img/yuzuyukihira-m2-1.webp"
      ],
+     "chibi": true,
      "remote": [
       "https://storage.vgen.co/uploads/0bc0cde9-fc32-478b-a0bf-4bd6f491efbd/verified/1K638HRU7ESQ/c37ce66a-26c7-49d3-aafa-26330cabac19.webp"
      ]
@@ -2494,7 +2566,16 @@
      ],
      "includes": "1000 x 1000 px 300dpi illustration; 1-2 chibi (can be a couple); 10-15 second looping animation",
      "addon": false,
-     "pics": 5
+     "pics": 5,
+     "chibi": true,
+     "gallery": [
+      "img/yuzuyukihira-c1-1.webp",
+      "img/yuzuyukihira-c1-2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/0bc0cde9-fc32-478b-a0bf-4bd6f491efbd/verified/G5XSIDGC9CXK/8741ecdb-bf44-4648-af7f-62aba860426a.webp",
+      "https://storage.vgen.co/uploads/0bc0cde9-fc32-478b-a0bf-4bd6f491efbd/verified/QP116H818UQI/7e49d4d3-8ed2-4e30-a758-bd481ce90780.webp"
+     ]
     },
     {
      "name": "Vtuber Room Design",
@@ -2739,7 +2820,16 @@
      "extras": [],
      "includes": "1 chibi illustration; png file (transparent and white background)",
      "addon": false,
-     "pics": 17
+     "pics": 17,
+     "chibi": true,
+     "gallery": [
+      "img/beehox-c1-1.webp",
+      "img/beehox-c1-2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/c8b05f0f-b89c-47ae-89fd-c151d1532b9a/verified/VY5AT4XJJX3J/38621c83-b691-46a1-8f2b-c5f02e1f43a1.webp",
+      "https://storage.vgen.co/uploads/c8b05f0f-b89c-47ae-89fd-c151d1532b9a/verified/991COHAUW8ZY/f7499e03-8a6d-475e-82e8-d37566fc467a.webp"
+     ]
     },
     {
      "name": "Surprise Me! Portrait Sketch",
@@ -2775,7 +2865,16 @@
      "extras": [],
      "includes": "1 chibi; 1 png with white background",
      "addon": false,
-     "pics": 6
+     "pics": 6,
+     "chibi": true,
+     "gallery": [
+      "img/beehox-c2-1.webp",
+      "img/beehox-c2-2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/c8b05f0f-b89c-47ae-89fd-c151d1532b9a/services/83ba23f5-887c-4928-bcb7-6a1f790913fd.webp",
+      "https://storage.vgen.co/uploads/c8b05f0f-b89c-47ae-89fd-c151d1532b9a/verified/J4K5TUMP8QMM/21619375-9789-4d29-ac90-b710570885af.webp"
+     ]
     },
     {
      "name": "Twitch Panel Art",
@@ -2818,7 +2917,14 @@
      ],
      "includes": "1 chibi pngtuber (animated talking); commercial streaming rights",
      "addon": false,
-     "pics": 1
+     "pics": 1,
+     "chibi": true,
+     "gallery": [
+      "img/beehox-c3-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/c8b05f0f-b89c-47ae-89fd-c151d1532b9a/verified/7ATYXHXIH85L/de63162a-aa4a-47d7-aaff-5bec00b24c32.webp"
+     ]
     },
     {
      "name": "Icon/PFP Sketch Illustration",
@@ -3083,6 +3189,7 @@
       "img/Creak-p1.webp",
       "img/Creak-p2.webp"
      ],
+     "chibi": true,
      "remote": [
       "https://storage.vgen.co/uploads/8a2723a8-0346-4007-9229-2d9b2c8496bd/services/bd5cc8db-202d-4492-9ce7-04057b7d62c8.webp",
       "https://storage.vgen.co/uploads/8a2723a8-0346-4007-9229-2d9b2c8496bd/services/a3159b86-e8c3-44e4-8f94-40f7a8491323.webp"
@@ -3196,7 +3303,16 @@
      ],
      "includes": "🫐 ⋅ʚ What Will You Get? ɞ⋅ 🫐",
      "addon": false,
-     "pics": 3
+     "pics": 3,
+     "chibi": true,
+     "gallery": [
+      "img/zenyillust-c1-1.webp",
+      "img/zenyillust-c1-2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/80363553-119a-410e-a3ea-651d33332a76/services/2289eb81-cec1-4fe2-8a8d-3256bde6bc27.webp",
+      "https://storage.vgen.co/uploads/80363553-119a-410e-a3ea-651d33332a76/verified/QG0FF1BA0IRS/c69243a7-c0c0-4d30-a1af-c40359e949cd.webp"
+     ]
     },
     {
      "name": "YCH #1",
@@ -3932,6 +4048,7 @@
      "gallery": [
       "img/Lavender_artist1-p1.webp"
      ],
+     "chibi": true,
      "remote": [
       "https://storage.vgen.co/uploads/63b4fb6c-6af6-455c-bf1b-27ac0dff4e5c/verified/M3WFNYSRBOU4/93b99149-7250-4676-bdaa-759bb308e38a.webp"
      ]
@@ -4230,7 +4347,16 @@
      ],
      "includes": "— Fullbody chibi art of your character on a transparent background with small decorations fitting of the theme of your character. ( different decor may be requested ); — Done on a ",
      "addon": false,
-     "pics": 10
+     "pics": 10,
+     "chibi": true,
+     "gallery": [
+      "img/keuyww-c1-1.webp",
+      "img/keuyww-c1-2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/c8a44123-f196-4b34-bf38-722ddbc30e3e/services/627ac50a-d1b2-47ba-b210-5b170d4b9f64.webp",
+      "https://storage.vgen.co/uploads/c8a44123-f196-4b34-bf38-722ddbc30e3e/verified/Z1DKLQNXG4YP/ea1d9fe4-74ff-4b53-aa50-480e1907e30c.webp"
+     ]
     },
     {
      "name": "Halfbody",
@@ -4288,7 +4414,16 @@
      "extras": [],
      "includes": "— An on-base custom design on a transparent background.; — Done on a 2500 x 2500 canvas, however, a specific size may be requested.",
      "addon": false,
-     "pics": 5
+     "pics": 5,
+     "chibi": true,
+     "gallery": [
+      "img/keuyww-c2-1.webp",
+      "img/keuyww-c2-2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/c8a44123-f196-4b34-bf38-722ddbc30e3e/services/b9a8f1f3-95be-44a0-83fc-f3d0fb85dea3.webp",
+      "https://storage.vgen.co/uploads/c8a44123-f196-4b34-bf38-722ddbc30e3e/services/d43430ea-f9ff-42c1-ab81-6f6cc549f6b1.webp"
+     ]
     },
     {
      "name": "Custom Design",
@@ -4360,7 +4495,8 @@
      "extras": [],
      "includes": "— Animated fullbody box chibi of your character on a base with a simple animated pattern background and small decorations fitting of the theme of your character.; — Finished produc",
      "addon": false,
-     "pics": 0
+     "pics": 0,
+     "chibi": true
     }
    ]
   },
@@ -4458,8 +4594,12 @@
      "stars": 0,
      "ladder": [
       [
-       "Simple Background",
-       5
+       "Chibi",
+       15
+      ],
+      [
+       "Chibi + simple background",
+       20
       ]
      ],
      "extras": [
@@ -4468,7 +4608,16 @@
      ],
      "includes": "ᰔ x1 un-watermarked file, with choice of Chibi style [JPEG file]",
      "addon": false,
-     "pics": 4
+     "pics": 4,
+     "chibi": true,
+     "gallery": [
+      "img/luvcat-c1-1.webp",
+      "img/luvcat-c1-2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/e9643cae-ea7b-4e2d-8ac8-985f96bded44/services/7889a189-caf6-4415-bffe-2b75f27dfcf7.webp",
+      "https://storage.vgen.co/uploads/e9643cae-ea7b-4e2d-8ac8-985f96bded44/services/bf0bd844-7d75-4376-aec6-67fc59c5b95d.webp"
+     ]
     },
     {
      "name": "Eye Banner",
@@ -4649,7 +4798,16 @@
      ],
      "includes": "White simple sfx background; Canvas px size is 2000x2000, and 300 dpi; Character Chibi illustration.",
      "addon": false,
-     "pics": 4
+     "pics": 4,
+     "chibi": true,
+     "gallery": [
+      "img/dviinq_-c1-1.webp",
+      "img/dviinq_-c1-2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/ed41fda0-ab8c-48bf-bb88-8f334a2df7ca/services/8a3cef1e-9209-4c53-a3c8-c03f87d4278f.webp",
+      "https://storage.vgen.co/uploads/ed41fda0-ab8c-48bf-bb88-8f334a2df7ca/services/c86c0e01-41ef-4a94-aa86-d0a43365fe85.webp"
+     ]
     },
     {
      "name": "Chonk Chibi | Style A .✦ ݁˖",
@@ -4671,7 +4829,16 @@
      ],
      "includes": "Simple Background; Canvas px size is 2000x2000, and 300 dpi; Character Chibi illustration.",
      "addon": false,
-     "pics": 2
+     "pics": 2,
+     "chibi": true,
+     "gallery": [
+      "img/dviinq_-c2-1.webp",
+      "img/dviinq_-c2-2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/ed41fda0-ab8c-48bf-bb88-8f334a2df7ca/services/f98f0d3d-e471-472d-8737-b1a600231d32.webp",
+      "https://storage.vgen.co/uploads/ed41fda0-ab8c-48bf-bb88-8f334a2df7ca/services/0fd98f0c-1192-4f40-8597-8c96ba196b15.webp"
+     ]
     },
     {
      "name": "[SKEB] RENDERED SKETCH",
@@ -4732,7 +4899,16 @@
      ],
      "includes": "Duo Full Body and Colored Chibi PNG",
      "addon": false,
-     "pics": 7
+     "pics": 7,
+     "chibi": true,
+     "gallery": [
+      "img/dviinq_-c3-1.webp",
+      "img/dviinq_-c3-2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/ed41fda0-ab8c-48bf-bb88-8f334a2df7ca/verified/V2UPWFC7NFBI/4065e218-87de-4d4a-93f8-ac38a02b3f85.webp",
+      "https://storage.vgen.co/uploads/ed41fda0-ab8c-48bf-bb88-8f334a2df7ca/verified/P6M3YPD7URIW/a89b7d4d-64dd-4ea2-a57b-81002bf61687.webp"
+     ]
     },
     {
      "name": "RENDERED SKETCH",

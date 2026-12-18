@@ -6,23 +6,22 @@
 <title>Commission Picks</title>
 <meta name="claude:search" content="VGen commission artists, best offers, prices, sales, examples">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#ffe4ec;--bg2:#ffd0de;--card:#fff7f9;--ink:#2b1611;--soft:#6e4a42;--acc:#e3407a;--acc2:#ff8fb3;--sup:#4a2a22;--on:#fff;--line:#f3b6c9;--ok:#1f8a5b;--wait:#b7791f;--hd:"Fredoka",system-ui,sans-serif}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cg fill='%23e3407a' fill-opacity='.13'%3E%3Cpath d='M20 8l2.2 6.8L29 17l-6.8 2.2L20 26l-2.2-6.8L11 17l6.8-2.2z'/%3E%3Ccircle cx='80' cy='70' r='2.4'/%3E%3Cpath d='M92 92c-3-4-9-2-8 3 1 4 8 8 8 8s7-4 8-8c1-5-5-7-8-3z'/%3E%3Ccircle cx='50' cy='105' r='1.6'/%3E%3C/g%3E%3C/svg%3E"),radial-gradient(70vw 60vh at 0% 0%,#ffc2d6 0,#0000 70%),radial-gradient(60vw 60vh at 100% 30%,#ffd9c7 0,#0000 70%),radial-gradient(70vw 70vh at 30% 100%,#f3d0ff 0,#0000 70%);background-attachment:fixed;color:var(--ink);font:16px/1.5 "Nunito",system-ui,sans-serif;overflow-x:clip}
+:root{color-scheme:light;--bg:#ffe4ec;--bg2:#ffd0de;--card:#fff7f9;--ink:#2b1611;--soft:#6e4a42;--acc:#e3407a;--acc2:#ff8fb3;--sup:#4a2a22;--on:#fff;--line:#f3b6c9;--ok:#1f8a5b;--wait:#b7791f;--hd:"Bricolage Grotesque",system-ui,sans-serif;background:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cg fill='%23e3407a' fill-opacity='.13'%3E%3Cpath d='M20 8l2.2 6.8L29 17l-6.8 2.2L20 26l-2.2-6.8L11 17l6.8-2.2z'/%3E%3Ccircle cx='80' cy='70' r='2.4'/%3E%3Cpath d='M92 92c-3-4-9-2-8 3 1 4 8 8 8 8s7-4 8-8c1-5-5-7-8-3z'/%3E%3Ccircle cx='50' cy='105' r='1.6'/%3E%3C/g%3E%3C/svg%3E"),radial-gradient(70vw 60vh at 0% 0%,#ffc2d6 0,#0000 70%),radial-gradient(60vw 60vh at 100% 30%,#ffd9c7 0,#0000 70%),radial-gradient(70vw 70vh at 30% 100%,#f3d0ff 0,#0000 70%);background-attachment:fixed;color:var(--ink);font:16px/1.5 "DM Sans",system-ui,sans-serif;overflow-x:clip}
 img{display:block;max-width:100%}
 a{color:inherit}
 button{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(14px,3vw,32px)}
-h1,h2,h3{font-family:var(--hd);font-weight:700;line-height:1.02;margin:0}
+h1,h2,h3{font-family:var(--hd);font-weight:800;line-height:.98;margin:0;letter-spacing:-.025em}
 
 /* top */
 header{padding:clamp(26px,5vw,56px) 0 10px;position:relative}
-.kicker{font:700 13px/1 "Nunito";letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
-h1{font-size:clamp(44px,8vw,96px);letter-spacing:-.01em;margin-top:8px}
+.kicker{font:700 13px/1 "DM Sans";letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h1{font-size:clamp(52px,10vw,128px);letter-spacing:-.04em;margin-top:10px;font-variation-settings:'opsz' 96}
+h1 em{position:relative;display:inline-block}
+h1 em::after{content:"";position:absolute;left:2%;right:2%;bottom:.06em;height:.12em;border-radius:99px;background:var(--acc);opacity:.25;z-index:-1}
 h1 em{font-style:normal;color:var(--acc)}
 .lede{color:var(--soft);font-size:clamp(16px,1.6vw,19px);margin:10px 0 0;max-width:46ch}
 
@@ -31,10 +30,10 @@ h1 em{font-style:normal;color:var(--acc)}
 .deal{position:relative;display:flex;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:20px;padding:10px;text-decoration:none;min-height:96px;transition:transform .15s,border-color .15s}
 .deal:hover{transform:translateY(-2px);border-color:var(--acc)}
 .deal img{width:72px;height:72px;object-fit:cover;object-position:center;border-radius:14px;flex:none;background:var(--bg2)}
-.deal b{display:block;font:700 22px/1 var(--hd);color:var(--acc)}
+.deal b{display:block;font:800 22px/1 var(--hd);color:var(--acc)}
 .deal span{display:block;font-size:14px;color:var(--soft);line-height:1.3}
 .deal strong{display:block;font-size:15px;line-height:1.25}
-.deal .tag{position:absolute;top:-9px;right:12px;background:var(--acc);color:var(--on);font:800 12px/1 "Nunito";padding:5px 9px;border-radius:999px}
+.deal .tag{position:absolute;top:-9px;right:12px;background:var(--acc);color:var(--on);font:800 12px/1 "DM Sans";padding:5px 9px;border-radius:999px}
 .sec{display:flex;align-items:end;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:44px 0 14px}
 .sec h2{font-size:clamp(28px,3.6vw,42px)}
 
@@ -42,7 +41,7 @@ h1 em{font-style:normal;color:var(--acc)}
 .sizes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px}
 .size{background:var(--ink);color:var(--bg);border-radius:18px;padding:14px 16px;text-decoration:none}
 .size small{display:block;font-size:13px;opacity:.75;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
-.size b{display:block;font:700 34px/1.05 var(--hd);color:var(--acc2)}
+.size b{display:block;font:800 34px/1.05 var(--hd);color:var(--acc2)}
 .size span{font-size:14px;opacity:.9}
 
 /* controls */
@@ -50,7 +49,7 @@ h1 em{font-style:normal;color:var(--acc)}
 .bar .wrap{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .chip{border:2px solid var(--line);background:var(--card);border-radius:999px;min-height:40px;padding:0 14px;font-weight:700;font-size:14px;cursor:pointer}
 .chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--on)}
-.bar select{border:2px solid var(--line);background:var(--card);border-radius:999px;min-height:40px;padding:0 12px;font:700 14px "Nunito";color:var(--ink)}
+.bar select{border:2px solid var(--line);background:var(--card);border-radius:999px;min-height:40px;padding:0 12px;font:700 14px "DM Sans";color:var(--ink)}
 .bar .grow{flex:1}
 .count{color:var(--soft);font-size:14px;font-weight:700}
 
@@ -81,11 +80,11 @@ h1 em{font-style:normal;color:var(--acc)}
 .bd.sale{background:var(--acc);color:var(--on)}
 .bd.used{background:var(--sup);color:var(--bg)}
 .best{border-radius:20px;background:var(--bg);padding:16px 18px;position:relative}
-.lbl{font:800 12px/1 "Nunito";letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
-.best h4{margin:6px 0 2px;font:700 22px/1.15 var(--hd);overflow-wrap:anywhere}
-.price{font:700 clamp(36px,4.4vw,52px)/1 var(--hd);color:var(--acc);margin:8px 0 4px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.lbl{font:800 12px/1 "DM Sans";letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.best h4{margin:6px 0 2px;font:800 22px/1.15 var(--hd);overflow-wrap:anywhere}
+.price{font:800 clamp(36px,4.4vw,52px)/1 var(--hd);color:var(--acc);margin:8px 0 4px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
 .price s{font-size:.45em;color:var(--soft);font-weight:600}
-.price small{font:700 15px "Nunito";color:var(--soft)}
+.price small{font:700 15px "DM Sans";color:var(--soft)}
 .why{margin:0;font-size:16px}
 .ladder{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .ladder span{background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:3px 9px;font-size:13px}
@@ -99,7 +98,7 @@ h1 em{font-style:normal;color:var(--acc)}
 details.menu{border-top:2px dashed var(--line);padding-top:12px}
 details.menu summary{cursor:pointer;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:36px}
 details.menu summary::-webkit-details-marker{display:none}
-details.menu summary::after{content:"+";font:700 24px/1 var(--hd);color:var(--acc)}
+details.menu summary::after{content:"+";font:800 24px/1 var(--hd);color:var(--acc)}
 details.menu[open] summary::after{content:"–"}
 table{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px;table-layout:fixed}
 td{padding:9px 4px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
@@ -110,7 +109,7 @@ td .st{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.0
 .st.OPEN{color:var(--ok)}.st.WAITLIST{color:var(--wait)}.st.CLOSED{color:var(--soft)}
 tr.closed td{opacity:.55}
 tr.addon td{font-style:italic;color:var(--soft)}
-tr.grp td{font:800 11px "Nunito";letter-spacing:.12em;text-transform:uppercase;color:var(--acc);border-bottom:0;padding-top:16px}
+tr.grp td{font:800 11px "DM Sans";letter-spacing:.12em;text-transform:uppercase;color:var(--acc);border-bottom:0;padding-top:16px}
 .tiny{font-size:12.5px;color:var(--soft)}
 
 
@@ -128,10 +127,54 @@ dialog figure{margin:0;height:100%;display:grid;grid-template-rows:minmax(0,1fr)
 dialog img{max-width:100%;max-height:100%;object-fit:contain;border-radius:10px}
 dialog figcaption{padding:10px 64px 4px;text-align:center;font-weight:700}
 dialog figcaption span{display:block;font-weight:400;opacity:.75;font-size:14px}
+dialog figcaption a.who{display:inline-flex;align-items:center;gap:6px;margin-top:8px;padding:8px 14px;border-radius:999px;background:#fff;color:#0d0b1a;font:700 14px/1 "DM Sans",system-ui,sans-serif;text-decoration:none}
+dialog figcaption a.who:hover{background:var(--acc)}
+dialog figcaption a.who:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+
 .lb{position:fixed;width:48px;height:48px;border-radius:50%;border:0;background:#fff2;color:#fff;font-size:24px;cursor:pointer}
 .lb:hover{background:#fff4}
 .lb.x{top:12px;right:12px}.lb.p{left:12px;top:50%}.lb.n{right:12px;top:50%}
 footer{color:var(--soft);font-size:14px;padding:10px 0 40px}
+/* ---------- Chibis (future project) ---------- */
+.chibi{margin-top:48px;border-radius:34px;padding:clamp(20px,3vw,36px);background:#2b1611;color:#fff4f7;position:relative;overflow:hidden;isolation:isolate}
+.chibi::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 80% at 100% 0%,#e3407a55,#0000 70%),radial-gradient(50% 70% at 0% 100%,#b69cff40,#0000 70%)}
+.chibi-top{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.chibi h2{font-size:clamp(48px,7vw,92px);letter-spacing:-.045em;color:#fff4f7}
+.chibi h2 span{display:inline-block;color:#ff8fb3;transform:rotate(-4deg)}
+.sticker{display:inline-block;background:#7fe3c8;color:#123a30;font:800 13px/1 "DM Sans",sans-serif;padding:8px 12px;border-radius:999px;transform:rotate(3deg);box-shadow:0 6px 0 #0003}
+.chibi-lede{margin:10px 0 0;max-width:52ch;color:#f3dbe3}
+.chibi-stats{display:flex;gap:26px;flex-wrap:wrap;margin:22px 0 4px}
+.chibi-stats b{display:block;font:800 40px/1 var(--hd);letter-spacing:-.03em;color:#fff}
+.chibi-stats span{font-size:13px;color:#e8c6d2}
+.chibi h3{margin:30px 0 14px;font-size:24px;color:#fff;display:flex;align-items:center;gap:10px}
+.chibi h3 small{font:500 14px "DM Sans",sans-serif;color:#e8c6d2;letter-spacing:0}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:14px}
+.cc{background:#fff7f9;color:var(--ink);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 14px 30px #0004}
+.cc.later{background:#f7eef1}
+.cpic{position:relative;border:0;padding:0;aspect-ratio:1;background:#fff;cursor:zoom-in;display:block;width:100%;overflow:hidden}
+.cpic img{width:100%;height:100%;object-fit:contain;object-position:center;transition:transform .5s}
+.cpic:hover img{transform:scale(1.04)}
+.cpic .more{position:absolute;right:10px;bottom:10px;background:#2b1611d9;color:#fff;font:700 12px/1 "DM Sans",sans-serif;padding:6px 9px;border-radius:999px}
+.cpic.none{display:grid;place-items:center;cursor:default;background:repeating-linear-gradient(45deg,#ffe4ec 0 12px,#fff7f9 12px 24px);color:var(--soft);font-weight:700;font-size:14px}
+.cflags{position:absolute;left:10px;top:10px;display:flex;flex-direction:column;align-items:flex-start;gap:5px}
+.cflags i{font:800 11px/1 "DM Sans",sans-serif;font-style:normal;padding:6px 9px;border-radius:999px;background:#2b1611;color:#fff}
+.cflags i.sale{background:var(--acc)}
+.cflags i.cheap{background:#1f8a5b}
+.cflags i.hot{background:#b7791f}
+.cbody{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cwho{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.cwho b{font:800 18px/1.1 var(--hd);letter-spacing:-.02em;overflow-wrap:anywhere}
+.cwho a{font-size:13px;font-weight:700;color:var(--acc);text-decoration:none;white-space:nowrap}
+.cname{font-size:14px;color:var(--soft);line-height:1.3}
+.cprice{font:800 32px/1 var(--hd);letter-spacing:-.03em;color:var(--acc);display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-top:2px}
+.cprice small{font:700 13px "DM Sans",sans-serif;color:var(--soft)}
+.cprice s{font-size:.5em;color:var(--soft)}
+.csteps{display:flex;flex-wrap:wrap;gap:5px}
+.csteps span{font-size:12px;background:#ffe4ec;border-radius:8px;padding:3px 7px}
+.cmeta{margin-top:auto;padding-top:6px;font-size:12.5px;color:var(--soft);display:flex;gap:8px;flex-wrap:wrap}
+.cst{font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:11px}
+.cst.OPEN{color:#1f8a5b}.cst.WAITLIST{color:#b7791f}.cst.CLOSED{color:var(--soft)}
+
 </style>
 </head>
 <body>
@@ -143,6 +186,7 @@ footer{color:var(--soft);font-size:14px;padding:10px 0 40px}
   <div class="deals" id="deals"></div>
   <div class="sec"><h2>Cheapest open, by size</h2></div>
   <div class="sizes" id="sizes"></div>
+  <section class="chibi" id="chibis" aria-labelledby="chibiH"></section>
   <div class="sec"><h2>Artists</h2></div>
 </header>
 </div>
@@ -217,7 +261,7 @@ function priceHTML(m, big) {
 function allPics(a) {
   const best = a.menu.find(m => m.name === a.best);
   const out = [];
-  const add = (m, tag) => (m?.remote || m?.gallery || []).forEach(src => out.push({src, svc: clean(m.name), who: a.name, tag}));
+  const add = (m, tag) => (m?.remote || m?.gallery || []).forEach(src => out.push({src, svc: clean(m.name), who: a.name, url: a.url, tag}));
   add(best, "best");
   a.menu.filter(m => m !== best && m.name === a.popular).forEach(m => add(m, "pop"));
   a.menu.filter(m => m !== best && m.name !== a.popular).forEach(m => add(m, "more"));
@@ -304,6 +348,60 @@ function card(a, i) {
     </div></article>`;
 }
 
+
+// ---------- Chibis: every chibi offer, for Clemen's future chibi project ----------
+const CHIBI = /chibi|chonk/i;
+function chibiOffers() {
+  const out = [];
+  for (const a of D.artists) for (const m of a.menu) {
+    if (!m.chibi || m.addon) continue;
+    const step = m.ladder.find(([l]) => CHIBI.test(l));
+    const named = CHIBI.test(m.name);
+    const base = step ? step[1] : lowest(m);
+    const k = rate(m), off = 1 - m.sale / 100;
+    const open = a.status === "OPEN" && m.status === "OPEN";
+    out.push({a, m, open, named, base, now: base * off, usd: base * off * k,
+      steps: named ? m.ladder : (step ? [step] : []), pics: named ? (m.remote || m.gallery || []) : []});
+  }
+  // a chibi that is only one size of a bigger service: one card per artist is enough
+  const seen = new Set();
+  return out.sort((x, y) => x.usd - y.usd).filter(c => c.named || (!seen.has(c.a.user) && seen.add(c.a.user)));
+}
+function chibiHTML() {
+  const all = chibiOffers(), open = all.filter(c => c.open), later = all.filter(c => !c.open);
+  const cheapest = open.filter(c => c.named)[0];
+  const hot = [...open].sort((x, y) => (y.m.orders + y.m.reviews) - (x.m.orders + x.m.reviews))[0];
+  const cc = c => {
+    const start = pics.length;
+    c.pics.forEach(src => pics.push({src, svc: clean(c.m.name), who: c.a.name, url: c.a.url, tag: "chibi"}));
+    const flags = [];
+    if (c === cheapest) flags.push('<i class="cheap">Cheapest open</i>');
+    if (c.m.sale) flags.push(`<i class="sale">${c.m.sale}% off</i>`);
+    if (c === hot) flags.push('<i class="hot">Most ordered</i>');
+    const pic = c.pics.length
+      ? `<button class="cpic" data-i="${start}" aria-label="${esc(clean(c.m.name))} by ${esc(c.a.name)}"><img src="${esc(c.pics[0])}" alt="" loading="lazy">${c.pics.length > 1 ? `<span class="more">+${c.pics.length - 1}</span>` : ""}<span class="cflags">${flags.join("")}</span></button>`
+      : `<div class="cpic none">${c.named ? "No sample yet" : "Chibi size of a bigger piece"}<span class="cflags">${flags.join("")}</span></div>`;
+    const conv = c.m.cur !== "USD" ? `<small>≈ $${Math.round(c.usd)}</small>` : "";
+    const was = c.m.sale ? `<s>${money(c.base, c.m.cur)}</s>` : "";
+    const steps = c.steps.length > 1 ? `<div class="csteps">${c.steps.map(([l, p]) => `<span>${esc(l)} <b>${money(p * (1 - c.m.sale / 100), c.m.cur)}</b></span>`).join("")}</div>` : "";
+    const num = c.m.orders ? `${c.m.orders} orders` : c.m.reviews ? `${c.m.reviews} reviews` : "";
+    return `<article class="cc${c.open ? "" : " later"}">${pic}<div class="cbody">
+      <div class="cwho"><b>${esc(c.a.name)}</b><a href="${esc(c.a.url)}" target="_blank" rel="noopener">VGen ↗</a></div>
+      <div class="cname">${esc(clean(c.m.name))}</div>
+      <div class="cprice">${c.steps.length > 1 ? "<small>from</small>" : ""}${money(c.now, c.m.cur)}${was}${conv}</div>
+      ${steps}
+      <div class="cmeta"><span class="cst ${c.open ? "OPEN" : c.m.status === "WAITLIST" || c.a.status === "WAITLIST" ? "WAITLIST" : "CLOSED"}">${c.open ? "Open now" : c.m.status === "WAITLIST" || c.a.status === "WAITLIST" ? "Waitlist" : "Closed for now"}</span>${num ? `<span>${num}</span>` : ""}</div>
+    </div></article>`;
+  };
+  const from = open.length ? Math.round(Math.min(...open.map(c => c.usd))) : null;
+  $("#chibis").innerHTML = `<div class="chibi-top"><div><span class="sticker">Future project</span>
+      <h2 id="chibiH">Chibi <span>stash</span></h2></div></div>
+    <p class="chibi-lede">Every chibi offer from my artists, saved up for a chibi project. Open ones first, cheapest first. Waitlist and closed ones below, to grab when they open.</p>
+    <div class="chibi-stats"><div><b>${open.length}</b><span>open now</span></div><div><b>${later.length}</b><span>coming later</span></div>${from != null ? `<div><b>$${from}</b><span>cheapest open</span></div>` : ""}<div><b>${all.filter(c => c.m.sale).length}</b><span>on sale</span></div></div>
+    <h3>Open now <small>${open.length} offers</small></h3><div class="cgrid">${open.map(cc).join("")}</div>
+    <h3>Coming later <small>waitlist or closed for now</small></h3><div class="cgrid">${later.map(cc).join("")}</div>`;
+}
+
 function render() {
   let A = D.artists.filter(a =>
     filt === "all" || (filt === "open" && a.status === "OPEN") || (filt === "sale" && a.sale) || (filt === "used" && a.used));
@@ -316,6 +414,7 @@ function render() {
   if (sortF === "cheap") A = [...A].sort((x, y) => (sizeF ? sizeUsd(x) - sizeUsd(y) : (x.from ?? 1e9) - (y.from ?? 1e9)));
   if (sortF === "pop") A = [...A].sort((x, y) => y.reviews - x.reviews);
   pics = [];
+  chibiHTML();
   $("#list").innerHTML = A.map(card).join("");
   $("#count").textContent = `${A.length} artist${A.length === 1 ? "" : "s"}`;
 }
@@ -325,7 +424,7 @@ function show(i) {
   const p = pics[pi];
   $("#lbImg").src = p.src;
   $("#lbImg").alt = `Example of ${p.svc} by ${p.who}`;
-  $("#lbCap").innerHTML = `${esc(p.who)}<span>${esc(p.svc)}${p.tag === "best" ? " · best offer" : p.tag === "pop" ? " · most popular" : ""}</span>`;
+  $("#lbCap").innerHTML = `<a class="who" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.who)} on VGen ↗</a><span>${esc(p.svc)}${p.tag === "best" ? " · best offer" : p.tag === "pop" ? " · most popular" : ""}</span>`;
   if (!$("#lbx").open) $("#lbx").showModal();
 }
 
@@ -355,5 +454,6 @@ fetch("data.json").then(r => r.json()).then(d => {
   deals(); sizes(); render();
 });
 </script>
+<script src="/site.js" data-page="commissions" data-track="5sdEtRTeXm2ZmkCKYsfD2x" data-song="Online shopping" data-artist="Tooly?" defer></script>
 </body>
 </html>
