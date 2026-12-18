@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simurgh</title>
+<meta name="claude:search" content="Character page for the original character Simurgh, a trickster cat bakeneko: night-themed hero, lore, look and palette, reference sheet and a gallery of commissioned art with artist credits.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600;1,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#081028;--bg2:#0e1c42;--card:#122450;--ink:#eaf1ff;--soft:#a9b8dc;--acc:#7fe3c8;--sup:#c9a2ff;--rose:#f6a5bd;--moon:#ffe7a8;--line:#24407c;--hd:"Cormorant Garamond",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Nunito",system-ui,sans-serif;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;
+  background:radial-gradient(1px 1px at 12% 18%,#fff9 50%,#0000),radial-gradient(1px 1px at 33% 72%,#fff7 50%,#0000),radial-gradient(1.5px 1.5px at 58% 26%,#fffb 50%,#0000),radial-gradient(1px 1px at 77% 64%,#fff8 50%,#0000),radial-gradient(1.5px 1.5px at 90% 12%,#fffa 50%,#0000),radial-gradient(1px 1px at 46% 90%,#fff6 50%,#0000),radial-gradient(1px 1px at 5% 55%,#fff7 50%,#0000),
+  radial-gradient(60vw 50vh at 85% -10%,#2a3f8a55,#0000),radial-gradient(50vw 40vh at 0% 100%,#3b2a7a40,#0000);
+  background-size:380px 380px,420px 420px,520px 520px,360px 360px,600px 600px,450px 450px,300px 300px,auto,auto}
+img{display:block;max-width:100%}
+a{color:var(--acc)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+h1,h2,h3{font-family:var(--hd);font-style:italic;font-weight:700;line-height:1;margin:0}
+h2{font-size:clamp(38px,5vw,64px)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(56px,8vw,110px) 0}
+.eyebrow{font:800 12px/1 "Nunito";letter-spacing:.22em;text-transform:uppercase;color:var(--acc)}
+
+/* ===== hero A: full-bleed moonlit ===== */
+.heroA{position:relative;min-height:100svh;display:grid;align-items:end;overflow:hidden;isolation:isolate}
+.heroA .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 35%;z-index:-2;transform:scale(1.04);animation:drift 30s ease-in-out infinite alternate}
+@keyframes drift{to{transform:scale(1.1) translate(-1.5%,-1%)}}
+.heroA::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#08102800 30%,#081028cc 72%,var(--bg) 100%),linear-gradient(90deg,#081028aa,#08102800 60%)}
+.heroA .wrap{width:100%;padding-bottom:clamp(36px,6vw,80px)}
+.name{font-size:clamp(84px,17vw,230px);letter-spacing:-.02em;line-height:.82;text-shadow:0 0 40px #7fe3c855,0 0 2px #fff4}
+.name span{color:var(--moon)}
+.tagline{font:italic 600 clamp(22px,3vw,34px)/1.2 var(--hd);margin:14px 0 0;color:#dfe8ff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chip{font-size:13px;font-weight:800;padding:6px 14px;border-radius:999px;background:#ffffff14;border:1px solid #ffffff2a;backdrop-filter:blur(6px)}
+.credit{position:absolute;right:clamp(16px,4vw,40px);bottom:18px;font-size:13px;color:var(--soft)}
+.scroll{display:inline-flex;margin-top:28px;color:var(--soft);text-decoration:none;font-weight:700;font-size:14px;gap:8px;align-items:center}
+.scroll::after{content:"↓";animation:bob 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(4px)}}
+
+
+/* ===== who ===== */
+.who{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+blockquote{margin:18px 0 0;font:italic 500 clamp(26px,3.2vw,40px)/1.25 var(--hd);color:#f3f6ff}
+blockquote::before{content:"“";display:block;font-size:2.4em;line-height:.6;color:var(--acc);margin-bottom:6px}
+.cite{color:var(--soft);font-size:15px;margin-top:14px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.fact{background:linear-gradient(160deg,#16295c,#0f1d45);border:1px solid var(--line);border-radius:20px;padding:16px 18px}
+.fact b{display:block;font:italic 700 22px/1.1 var(--hd);color:var(--acc);margin-bottom:4px}
+.fact span{font-size:15px;color:#d6e0fb}
+.fact.wide{grid-column:1/-1}
+
+/* ===== look ===== */
+.look{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start;margin-top:30px}
+.refwrap{background:#f4f1ff;border-radius:26px;padding:10px;box-shadow:0 30px 80px #0007}
+.refwrap button{border:0;padding:0;background:none;cursor:zoom-in;display:block;width:100%}
+.refwrap img{border-radius:18px;width:100%;margin:0 auto}
+.refcap{font-size:14px;color:var(--soft);margin-top:10px}
+.orbs{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 10px;margin:4px 0 26px}
+.orb{display:grid;justify-items:center;gap:6px;width:76px;text-align:center}
+.orb i{width:58px;height:58px;border-radius:50%;box-shadow:0 0 0 3px #ffffff1c,0 8px 24px #0006}
+.orb span{font-size:12.5px;line-height:1.2;color:var(--soft)}
+.orb b{display:block;color:var(--ink);font-size:13px}
+.traits{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.traits li{border-left:2px solid var(--acc);padding-left:14px}
+.traits b{display:block;font:italic 700 22px/1.1 var(--hd)}
+.traits span{color:#d6e0fb;font-size:15px}
+
+/* ===== gallery A: spotlight + masonry ===== */
+.spot{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px;margin-top:30px}
+.tile{position:relative;border:0;padding:0;background:var(--card);border-radius:22px;overflow:hidden;cursor:zoom-in;text-align:left;box-shadow:0 18px 40px #0006}
+.tile .bk{position:absolute;inset:-30px;background:center/cover no-repeat;filter:blur(24px) saturate(1.2) brightness(.7)}
+.tile img{position:relative;width:100%;height:100%;object-fit:contain;object-position:center;transition:transform .6s}
+.tile:hover img{transform:scale(1.04)}
+.tile .cap{position:absolute;inset:auto 0 0 0;padding:40px 16px 14px;background:linear-gradient(#0000,#060c20e6);color:#fff;text-align:center}
+.tile .cap b{display:block;font:italic 700 21px/1.1 var(--hd)}
+.tile .cap span{font-size:13px;color:#c9d5f5}
+.s1{grid-column:span 7;aspect-ratio:4/3.3}.s2{grid-column:span 5;aspect-ratio:4/5.3}
+.s3{grid-column:span 4;aspect-ratio:4/5}.s4{grid-column:span 4;aspect-ratio:4/5}.s5{grid-column:span 4;aspect-ratio:4/5}
+.s6{grid-column:span 12;aspect-ratio:2/1}
+.rest{columns:4 220px;column-gap:14px;margin-top:14px}
+.rest .tile{display:block;width:100%;margin:0 0 14px;break-inside:avoid}
+.rest .tile img{height:auto}
+.rest .tile .bk{display:none}
+.tile.px img{image-rendering:pixelated;padding:30px;background:var(--bg2);aspect-ratio:1}
+
+
+/* ===== artists ===== */
+.artists{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;margin-top:26px}
+.artist{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:10px;text-decoration:none;color:var(--ink)}
+.artist img{width:54px;height:54px;border-radius:14px;object-fit:cover;flex:none}
+.artist b{display:block;font-size:15px}
+.artist span{font-size:13px;color:var(--soft)}
+footer{color:var(--soft);font-size:13px;padding:30px 0 50px;text-align:center}
+
+@media (max-width:820px){
+  .who,.look{grid-template-columns:minmax(0,1fr)}
+  .facts{grid-template-columns:minmax(0,1fr)}
+  .s1,.s2,.s6{grid-column:span 12}.s3,.s4,.s5{grid-column:span 6}
+  .s5{grid-column:span 12;aspect-ratio:4/3}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* lightbox */
+dialog{border:0;padding:0;background:#050a1cf2;max-width:100vw;max-height:100vh;width:100vw;height:100dvh;color:#fff}
+dialog::backdrop{background:#0000}
+dialog figure{margin:0;height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto;place-items:center;padding:16px 16px 8px}
+dialog img{max-width:100%;max-height:100%;object-fit:contain;border-radius:10px}
+dialog img.px{image-rendering:pixelated;width:min(80vw,60vh);height:auto}
+dialog figcaption{padding:10px 64px 6px;text-align:center}
+dialog figcaption b{font:italic 700 24px/1.1 var(--hd);display:block}
+dialog figcaption span{font-size:14px;color:var(--soft)}
+.lb{position:fixed;width:48px;height:48px;border-radius:50%;border:0;background:#ffffff1c;color:#fff;font-size:24px;cursor:pointer}
+.lb:hover{background:#ffffff36}
+.lb.x{top:12px;right:12px}.lb.p{left:12px;top:50%}.lb.n{right:12px;top:50%}
+</style>
+</head>
+<body>
+
+<header class="heroA">
+  <img class="bgimg" src="art/15-night-meadow.webp" alt="Simurgh in a night meadow under a full moon, by zenyillust">
+  <div class="wrap">
+    <div class="eyebrow">Original character · bakeneko</div>
+    <h1 class="name">Simur<span>gh</span></h1>
+    <p class="tagline">A playful trickster cat with big ambitions.</p>
+    <div class="chips"><span class="chip">oc</span><span class="chip">furry</span><span class="chip">mascot</span><span class="chip">tuff</span></div>
+    <a class="scroll" href="#who">Meet them</a>
+  </div>
+  <span class="credit">Night meadow · zenyillust</span>
+</header>
+
+
+<section id="who"><div class="wrap who">
+  <div>
+    <div class="eyebrow">The story so far</div>
+    <blockquote>Simurgh is a Bakeneko. He's a playful trickster cat, with big ambitions. He goes on adventures traveling, meeting new people, new places, new things.</blockquote>
+    <div class="cite">From your commission briefs</div>
+  </div>
+  <div class="facts">
+    <div class="fact"><b>Origin</b><span>Was a pet cat. After the owner died of a long illness, Simurgh ate them and now looks like them.</span></div>
+    <div class="fact"><b>Humour</b><span>Runs on online lingo and memes.</span></div>
+    <div class="fact"><b>Goal</b><span>Travel and adventure: new people, places and things.</span></div>
+    <div class="fact"><b>Bakeneko</b><span>A cat spirit from Japanese folklore that can take human form.</span></div>
+    <div class="fact wide"><b>Design</b><span>Kimi! and Zeny!! · design "bludnem" · <a href="https://vsona.vgen.co/simurgh-" target="_blank" rel="noopener">VSONA page ↗</a></span></div>
+  </div>
+</div></section>
+
+<section style="background:linear-gradient(180deg,#0000,#0d1a3e 20%,#0d1a3e 80%,#0000)"><div class="wrap">
+  <div class="eyebrow">The look</div>
+  <h2>Ears, chains and a pink tee</h2>
+  <div class="look">
+    <div><div class="refwrap"><button data-src="art/05-reference-sheet.webp"><img src="art/05-reference-sheet.webp" alt="Simurgh reference sheet: front, side and back, by zenyillust" loading="lazy"></button></div>
+      <div class="refcap">Reference sheet by zenyillust: front, side and back.</div></div>
+    <div>
+      <div class="orbs" id="orbs"></div>
+      <ul class="traits" id="traits"></ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+  <div class="eyebrow" id="galCount"></div>
+  <h2>Gallery</h2>
+  <div class="spot" id="spot"></div>
+  <div class="rest" id="rest"></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="eyebrow">Drawn by</div>
+  <h2>Artists</h2>
+  <div class="artists" id="artists"></div>
+</div></section>
+
+<footer>Simurgh · Clemen's OC</footer>
+
+<dialog id="lbx" aria-label="Picture">
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb x" id="lbX" aria-label="Close">✕</button>
+  <button class="lb p" id="lbP" aria-label="Previous">‹</button>
+  <button class="lb n" id="lbN" aria-label="Next">›</button>
+</dialog>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+// file, title, artist, vgen user, order, date, paid
+const ART = [
+ ["15-night-meadow.webp","Night meadow","zenyillust","zenyillust","Anime Style Character Illustration","Jun 2026","$45"],
+ ["04-trickster-cat-card.webp","Trickster Cat card","zenyillust","zenyillust","YCH #2","Apr 2026","$46"],
+ ["08-tianxin12-commission.webp","Painted portrait","Tianxin12_","Tianxin12_","Bust up commission","Aug 2026","$20"],
+ ["09-koi-fish-blue.webp","Goldfish pond","chasikuu","chasikuu","Digital illustration","Aug 2026","CA$140.97"],
+ ["07-manga-halftone.png","Manga halftone","bluedinolly","bluedinolly","Surprise Commission","Aug 2026","£12"],
+ ["11-sparkles-teal.webp","Teal halftone, gold sparkles","Treeqwq","Treeqwq","smt","Sep 2026","CA$33"],
+ ["10-bleeh-banner.webp","Bleeh","MortadelaVencida","Mortt","Mouth Banner","Aug 2026","$56"],
+ ["01-waving-pink-outline.webp","Waving, claws up","Kiiko","Kiiko","Surprise Me Sketches","Sep 2026","€17.50"],
+ ["14-head-down-dusky.png","Head down, dusky pink","Miss_purpleevergreen","Miss_purpleevergreen","Blind Box","Sep 2026","$44.90"],
+ ["02-kimpai-pink-stripes.jpg","Sleepy, pink stripes","Kimi! (KIMPAI)","","Outside VGen","",""],
+ ["03-chibi-sparkles-icon.png","Chibi icon, green sparkles","chamy","poolbranch","Chibi Icon · first commission","Nov 2025","$23.25"],
+ ["12-teeth-hearts-icon.png","Fangs and hearts","Unknown artist","","Outside VGen","",""],
+ ["06-minecraft-skin-showcase.webp","Minecraft skin","DonTinkyWinky","DonTinkyWinky","Custom Minecraft Skin","Aug 2026","$10"],
+ ["13-minecraft-skin-file.png","Minecraft skin file (64×64)","DonTinkyWinky","DonTinkyWinky","Custom Minecraft Skin","Aug 2026",""],
+ ["05-reference-sheet.webp","Reference sheet","zenyillust","zenyillust","Anime Style Character Sheet","Apr 2026","$42"],
+].map(([f,t,a,u,o,d,p]) => ({src: "art/" + f, t, a, u, o, d, p, px: f.startsWith("13-")}));
+const PAL = [["#3a221d","Skin","dark brown"],["#8b5a43","Patches","face to tail"],["#2b1a16","Hair","curly"],["#ee7fa5","Tee","pink"],["#6f6070","Pants","grey-purple"],["#c9c9cf","Metal","silver"],["#f6a5bd","Rose","wild rose"]];
+const LOOK = [["Ears and tail","Cat ears with silver hoops, a long patched tail."],["Face","Dots under one eye, lip ring, studs under the lip, fangs."],["Outfit","Pink tee with flower line art on the back, two silver chains with a flower charm, chain bracelet, black belt, baggy pants, white sneakers."],["Mood","Winks, “bleeh” tongue out, claws up."]];
+
+$("#orbs").innerHTML = PAL.map(([c,n,s]) => `<div class="orb"><i style="background:${c}"></i><span><b>${n}</b>${s}</span></div>`).join("");
+$("#traits").innerHTML = LOOK.map(([a,b]) => `<li><b>${a}</b><span>${b}</span></li>`).join("");
+
+let list = [], pi = 0;
+const sub = x => [x.a, x.o, x.d, x.p].filter(Boolean).map(esc).join(" · ");
+const tile = (x, cls = "") => { const i = list.push(x) - 1; return `<button class="tile ${cls}${x.px ? " px" : ""}" data-i="${i}"><span class="bk" style="background-image:url('${x.src}')"></span><img src="${x.src}" alt="${esc(x.t)} by ${esc(x.a)}" loading="lazy"><span class="cap"><b>${esc(x.t)}</b><span>${esc(x.a)}</span></span></button>`; };
+
+function render() {
+  list = [];
+  const g = ART.filter(x => !x.src.includes("05-"));
+  // A: spotlight the strongest six, the rest in a masonry
+  $("#spot").innerHTML = g.slice(0, 6).map((x, k) => tile(x, "s" + (k + 1))).join("");
+  $("#rest").innerHTML = g.slice(6).map(x => tile(x)).join("");
+  // group by artist for the credits
+  const by = new Map();
+  for (const x of g) { if (!by.has(x.a)) by.set(x.a, []); by.get(x.a).push(x); }
+  $("#galCount").textContent = `${g.length} pieces · ${by.size} artists`;
+  // artist credits with a thumbnail of their work
+  $("#artists").innerHTML = [...by].filter(([a]) => !/unknown/i.test(a)).map(([a, xs]) => {
+    const inner = `<img src="${xs[0].src}" alt="" loading="lazy"><div><b>${esc(a)}</b><span>${xs.length + (a === "zenyillust" ? 1 : 0)} piece${xs.length > 1 || a === "zenyillust" ? "s" : ""}${a === "zenyillust" ? " · co-designer" : ""}</span></div>`;
+    return xs[0].u ? `<a class="artist" href="https://vgen.co/${esc(xs[0].u)}" target="_blank" rel="noopener">${inner}</a>` : `<div class="artist">${inner}</div>`;
+  }).join("");
+}
+
+function show(i) {
+  pi = (i + list.length) % list.length;
+  const x = list[pi];
+  $("#lbImg").src = x.src; $("#lbImg").alt = `${x.t} by ${x.a}`; $("#lbImg").className = x.px ? "px" : "";
+  $("#lbCap").innerHTML = `<b>${esc(x.t)}</b><span>${sub(x)}</span>`;
+  if (!$("#lbx").open) $("#lbx").showModal();
+}
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-i]"); if (t) return show(+t.dataset.i);
+  const r = e.target.closest("[data-src]"); if (r) { const k = ART.findIndex(x => x.src === r.dataset.src); list.push(ART[k]); return show(list.length - 1); }
+});
+$("#lbX").onclick = () => $("#lbx").close();
+$("#lbP").onclick = () => show(pi - 1);
+$("#lbN").onclick = () => show(pi + 1);
+$("#lbx").addEventListener("click", e => { if (e.target.tagName === "FIGURE" || e.target === $("#lbx")) $("#lbx").close(); });
+document.addEventListener("keydown", e => { if (!$("#lbx").open) return; if (e.key === "ArrowLeft") show(pi - 1); if (e.key === "ArrowRight") show(pi + 1); });
+let tx = 0;
+$("#lbx").addEventListener("touchstart", e => tx = e.touches[0].clientX, {passive: true});
+$("#lbx").addEventListener("touchend", e => { const d = e.changedTouches[0].clientX - tx; if (Math.abs(d) > 50) show(pi + (d < 0 ? 1 : -1)); });
+render();
+}
+</script>
+</body>
+</html>

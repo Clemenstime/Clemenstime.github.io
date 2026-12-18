@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commission Picks</title>
+<meta name="claude:search" content="VGen commission artists, best offers, prices, sales, examples">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ffe4ec;--bg2:#ffd0de;--card:#fff7f9;--ink:#2b1611;--soft:#6e4a42;--acc:#e3407a;--acc2:#ff8fb3;--sup:#4a2a22;--on:#fff;--line:#f3b6c9;--ok:#1f8a5b;--wait:#b7791f;--hd:"Fredoka",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cg fill='%23e3407a' fill-opacity='.13'%3E%3Cpath d='M20 8l2.2 6.8L29 17l-6.8 2.2L20 26l-2.2-6.8L11 17l6.8-2.2z'/%3E%3Ccircle cx='80' cy='70' r='2.4'/%3E%3Cpath d='M92 92c-3-4-9-2-8 3 1 4 8 8 8 8s7-4 8-8c1-5-5-7-8-3z'/%3E%3Ccircle cx='50' cy='105' r='1.6'/%3E%3C/g%3E%3C/svg%3E"),radial-gradient(70vw 60vh at 0% 0%,#ffc2d6 0,#0000 70%),radial-gradient(60vw 60vh at 100% 30%,#ffd9c7 0,#0000 70%),radial-gradient(70vw 70vh at 30% 100%,#f3d0ff 0,#0000 70%);background-attachment:fixed;color:var(--ink);font:16px/1.5 "Nunito",system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(14px,3vw,32px)}
+h1,h2,h3{font-family:var(--hd);font-weight:700;line-height:1.02;margin:0}
+
+/* top */
+header{padding:clamp(26px,5vw,56px) 0 10px;position:relative}
+.kicker{font:700 13px/1 "Nunito";letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h1{font-size:clamp(44px,8vw,96px);letter-spacing:-.01em;margin-top:8px}
+h1 em{font-style:normal;color:var(--acc)}
+.lede{color:var(--soft);font-size:clamp(16px,1.6vw,19px);margin:10px 0 0;max-width:46ch}
+
+/* deals */
+.deals{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin-top:26px}
+.deal{position:relative;display:flex;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:20px;padding:10px;text-decoration:none;min-height:96px;transition:transform .15s,border-color .15s}
+.deal:hover{transform:translateY(-2px);border-color:var(--acc)}
+.deal img{width:72px;height:72px;object-fit:cover;object-position:center;border-radius:14px;flex:none;background:var(--bg2)}
+.deal b{display:block;font:700 22px/1 var(--hd);color:var(--acc)}
+.deal span{display:block;font-size:14px;color:var(--soft);line-height:1.3}
+.deal strong{display:block;font-size:15px;line-height:1.25}
+.deal .tag{position:absolute;top:-9px;right:12px;background:var(--acc);color:var(--on);font:800 12px/1 "Nunito";padding:5px 9px;border-radius:999px}
+.sec{display:flex;align-items:end;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:44px 0 14px}
+.sec h2{font-size:clamp(28px,3.6vw,42px)}
+
+/* cheapest by size */
+.sizes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px}
+.size{background:var(--ink);color:var(--bg);border-radius:18px;padding:14px 16px;text-decoration:none}
+.size small{display:block;font-size:13px;opacity:.75;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.size b{display:block;font:700 34px/1.05 var(--hd);color:var(--acc2)}
+.size span{font-size:14px;opacity:.9}
+
+/* controls */
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);padding:10px 0;margin:0 0 6px;border-bottom:2px solid var(--line)}
+.bar .wrap{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.chip{border:2px solid var(--line);background:var(--card);border-radius:999px;min-height:40px;padding:0 14px;font-weight:700;font-size:14px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--on)}
+.bar select{border:2px solid var(--line);background:var(--card);border-radius:999px;min-height:40px;padding:0 12px;font:700 14px "Nunito";color:var(--ink)}
+.bar .grow{flex:1}
+.count{color:var(--soft);font-size:14px;font-weight:700}
+
+/* artist */
+.list{display:grid;gap:22px;padding-bottom:60px}
+.art{background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(6px);box-shadow:0 20px 50px #e3407a1f;border:2px solid var(--line);border-radius:30px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.art:nth-child(even) .show{order:2}
+.show{background:#2b1611;display:grid;grid-template-rows:minmax(0,1fr) auto;min-height:420px}
+.hero{position:relative;cursor:zoom-in;border:0;padding:0;background:#0000;overflow:hidden;min-height:300px}
+.hero .bk{position:absolute;inset:-30px;background:center/cover no-repeat;filter:blur(26px) saturate(1.25) brightness(.8)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;transition:transform .5s;filter:drop-shadow(0 10px 30px #0006)}
+.hero:hover img{transform:scale(1.02)}
+.hero .cap{position:absolute;left:12px;bottom:12px;right:12px;color:#fff;font-weight:700;font-size:14px;text-shadow:0 1px 8px #000c;text-align:center}
+.thumbs{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:8px}
+.thumbs button{border:0;padding:0;width:76px;height:76px;flex:none;box-shadow:0 0 0 2px #fff3;overflow:hidden;cursor:zoom-in;background:var(--bg);position:relative;border-radius:8px}
+.thumbs img{width:100%;height:100%;object-fit:cover;object-position:center}
+.thumbs .pop::after{content:"★";position:absolute;top:3px;right:5px;color:#fff;font-size:13px;text-shadow:0 1px 4px #000a}
+.info{padding:clamp(18px,2.6vw,32px);display:flex;flex-direction:column;gap:14px;min-width:0}
+.who{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.who h3{font-size:clamp(30px,3.4vw,44px);overflow-wrap:anywhere}
+.who a{font-size:14px;font-weight:800;color:var(--acc);text-decoration:none;white-space:nowrap}
+.who a:hover{text-decoration:underline}
+.badges{display:flex;gap:6px;flex-wrap:wrap}
+.bd{font-size:13px;font-weight:800;padding:4px 10px;border-radius:999px;background:var(--bg2)}
+.bd.open{background:var(--ok);color:var(--on)}
+.bd.wait{background:var(--wait);color:var(--on)}
+.bd.closed{background:#0000;border:1.5px solid var(--soft);color:var(--soft)}
+.bd.sale{background:var(--acc);color:var(--on)}
+.bd.used{background:var(--sup);color:var(--bg)}
+.best{border-radius:20px;background:var(--bg);padding:16px 18px;position:relative}
+.lbl{font:800 12px/1 "Nunito";letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.best h4{margin:6px 0 2px;font:700 22px/1.15 var(--hd);overflow-wrap:anywhere}
+.price{font:700 clamp(36px,4.4vw,52px)/1 var(--hd);color:var(--acc);margin:8px 0 4px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.price s{font-size:.45em;color:var(--soft);font-weight:600}
+.price small{font:700 15px "Nunito";color:var(--soft)}
+.why{margin:0;font-size:16px}
+.ladder{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.ladder span{background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:3px 9px;font-size:13px}
+.ladder b{font-size:14px}
+.extras{font-size:13px;color:var(--soft);margin-top:8px}
+.pop{display:flex;gap:12px;align-items:center}
+.pop img{width:56px;height:56px;border-radius:12px;object-fit:cover;flex:none}
+.pop .t{font-size:15px;line-height:1.3;min-width:0}
+.pop .t b{overflow-wrap:anywhere}
+.pop .t span{display:block;color:var(--soft);font-size:13px}
+details.menu{border-top:2px dashed var(--line);padding-top:12px}
+details.menu summary{cursor:pointer;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:36px}
+details.menu summary::-webkit-details-marker{display:none}
+details.menu summary::after{content:"+";font:700 24px/1 var(--hd);color:var(--acc)}
+details.menu[open] summary::after{content:"–"}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px;table-layout:fixed}
+td{padding:9px 4px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+td:last-child{text-align:right;width:92px;font-weight:800;overflow-wrap:normal}
+@media (max-width:780px){.bar .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.bar .wrap>*{flex:none}.bar .grow{display:none}}
+td .sub{display:block;color:var(--soft);font-weight:400;font-size:12.5px;margin-top:2px}
+td .st{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;margin-right:6px}
+.st.OPEN{color:var(--ok)}.st.WAITLIST{color:var(--wait)}.st.CLOSED{color:var(--soft)}
+tr.closed td{opacity:.55}
+tr.addon td{font-style:italic;color:var(--soft)}
+tr.grp td{font:800 11px "Nunito";letter-spacing:.12em;text-transform:uppercase;color:var(--acc);border-bottom:0;padding-top:16px}
+.tiny{font-size:12.5px;color:var(--soft)}
+
+
+@media (max-width:780px){
+  .art{grid-template-columns:1fr}
+  .art:nth-child(even) .show{order:0}
+  .hero{min-height:0;aspect-ratio:1/1}
+  .show{min-height:0}
+  }
+
+/* lightbox */
+dialog{border:0;padding:0;background:#160a0dee;max-width:100vw;max-height:100vh;width:100vw;height:100dvh;color:#fff}
+dialog::backdrop{background:#0000}
+dialog figure{margin:0;height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto;place-items:center;padding:16px 16px 10px}
+dialog img{max-width:100%;max-height:100%;object-fit:contain;border-radius:10px}
+dialog figcaption{padding:10px 64px 4px;text-align:center;font-weight:700}
+dialog figcaption span{display:block;font-weight:400;opacity:.75;font-size:14px}
+.lb{position:fixed;width:48px;height:48px;border-radius:50%;border:0;background:#fff2;color:#fff;font-size:24px;cursor:pointer}
+.lb:hover{background:#fff4}
+.lb.x{top:12px;right:12px}.lb.p{left:12px;top:50%}.lb.n{right:12px;top:50%}
+footer{color:var(--soft);font-size:14px;padding:10px 0 40px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker" id="checked"></div>
+  <h1>Commission <em>Picks</em></h1>
+  <p class="lede" id="lede"></p>
+  <div class="deals" id="deals"></div>
+  <div class="sec"><h2>Cheapest open, by size</h2></div>
+  <div class="sizes" id="sizes"></div>
+  <div class="sec"><h2>Artists</h2></div>
+</header>
+</div>
+<div class="bar"><div class="wrap">
+  <button class="chip" data-f="all" aria-pressed="true">All</button>
+  <button class="chip" data-f="open" aria-pressed="false">Open now</button>
+  <button class="chip" data-f="sale" aria-pressed="false">On sale</button>
+  <button class="chip" data-f="used" aria-pressed="false">Used before</button>
+  <span class="grow"></span>
+  <select id="size" aria-label="Size"><option value="">Any size</option></select>
+  <select id="sort" aria-label="Sort">
+    <option value="pick">My order</option>
+    <option value="cheap">Cheapest</option>
+    <option value="pop">Most reviewed</option>
+  </select>
+  <span class="count" id="count"></span>
+</div></div>
+<div class="wrap"><div class="list" id="list"></div>
+<footer id="foot"></footer></div>
+
+<dialog id="lbx" aria-label="Picture">
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb x" id="lbX" aria-label="Close">✕</button>
+  <button class="lb p" id="lbP" aria-label="Previous">‹</button>
+  <button class="lb n" id="lbN" aria-label="Next">›</button>
+</dialog>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const SYM = {USD:"$", EUR:"€", GBP:"£", CAD:"CA$", AUD:"A$"};
+const SIZES = ["Headshot","Bust","Half body","Full body","Chibi","Ref sheet"];
+const clean = n => n.replace(/[^\p{L}\p{N}\s&\[\]()\/!'.,+:-]/gu, "").replace(/\s+/g, " ").trim();
+const money = (v, cur) => (SYM[cur] || cur + " ") + (Math.round(v * 100) / 100).toFixed(v % 1 ? 2 : 0).replace(/\.00$/, "");
+const sizeOf = label => {
+  const l = label.toLowerCase();
+  if (/sheet|\bref/.test(l)) return "Ref sheet";
+  if (/chibi/.test(l)) return "Chibi";
+  if (/head|icon|portrait|pfp/.test(l)) return "Headshot";
+  if (/bust/.test(l)) return "Bust";
+  if (/half|thigh|knee/.test(l)) return "Half body";
+  if (/full ?body|fullbody/.test(l)) return "Full body";
+  return null;
+};
+let D, filt = "all", sizeF = "", sortF = "pick", pics = [], pi = 0;
+
+// every price point a service offers: [{size, label, price, usd}]
+function points(m) {
+  const k = rate(m);
+  const out = [];
+  if (m.ladder.length) {
+    for (const [label, p] of m.ladder) {
+      const s = sizeOf(label) || sizeOf(m.name) || (m.kind === "Ref / design" ? "Ref sheet" : null);
+      out.push({size: s, label, price: p * (1 - m.sale / 100), usd: p * k});
+    }
+  } else {
+    const s = sizeOf(m.name) || ({"Ref / design":"Ref sheet","Chibi":"Chibi"}[m.kind]) || null;
+    out.push({size: s, label: m.name, price: m.price * (1 - m.sale / 100), usd: m.price * k});
+  }
+  return out;
+}
+// currency to USD factor (m.usd already has the sale taken off)
+const rate = m => m.price ? m.usd / (m.price * (1 - m.sale / 100)) : 1;
+const lowest = m => m.ladder.length > 1 ? Math.min(...m.ladder.map(x => x[1])) : m.price;
+function priceHTML(m, big) {
+  const base = lowest(m), now = base * (1 - m.sale / 100);
+  const conv = m.cur !== "USD" ? `<small>≈ $${Math.round(now * rate(m))}</small>` : "";
+  const was = m.sale ? `<s>${money(base, m.cur)}</s>` : "";
+  const from = m.ladder.length > 1 ? `<small>from</small>` : "";
+  return big ? `${from}${money(now, m.cur)}${was}${conv}` : `${m.ladder.length > 1 ? "from " : ""}${money(now, m.cur)}`;
+}
+function allPics(a) {
+  const best = a.menu.find(m => m.name === a.best);
+  const out = [];
+  const add = (m, tag) => (m?.remote || m?.gallery || []).forEach(src => out.push({src, svc: clean(m.name), who: a.name, tag}));
+  add(best, "best");
+  a.menu.filter(m => m !== best && m.name === a.popular).forEach(m => add(m, "pop"));
+  a.menu.filter(m => m !== best && m.name !== a.popular).forEach(m => add(m, "more"));
+  return out;
+}
+
+function deals() {
+  const out = [];
+  for (const a of D.artists) {
+    for (const m of a.menu) if (m.sale && !m.addon && m.status !== "CLOSED") {
+      out.push({a, m, tag: `${m.sale}% off`, note: `until ${fmtDate(m.until)}`});
+      break;
+    }
+  }
+  const picks = [["Tianxin12_","Bust up"],["Crepe456","FULL BODY SPLASH [Skeb]"],["Edengraces","Character Sheet"],["beehox","SURPRISE ME Sketch"]];
+  for (const [u, s] of picks) {
+    const a = D.artists.find(x => x.user === u); if (!a || out.some(o => o.a === a)) continue;
+    const m = a.menu.find(x => x.name.includes(s)); if (m) out.push({a, m, tag: "Great value", note: ""});
+  }
+  $("#deals").innerHTML = out.map(({a, m, tag, note}) => {
+    const bm = a.menu.find(x => x.name === a.best); const img = (bm?.remote || bm?.gallery || [])[0];
+    return `<a class="deal" href="#${esc(a.user)}"><span class="tag">${esc(tag)}</span>
+      ${img ? `<img src="${esc(img)}" alt="" loading="lazy">` : ""}
+      <div><b>${priceHTML(m)}</b><strong>${esc(a.name)}</strong><span>${esc(clean(m.name))}${note ? " · " + esc(note) : ""}</span></div></a>`;
+  }).join("");
+}
+function sizes() {
+  const best = {};
+  for (const a of D.artists) for (const m of a.menu) {
+    if (m.addon || m.status !== "OPEN" || a.status !== "OPEN") continue;
+    for (const p of points(m)) if (p.size && (!best[p.size] || p.usd * (1 - m.sale / 100) < best[p.size].usd)) best[p.size] = {...p, usd: p.usd * (1 - m.sale / 100), a, m};
+  }
+  $("#sizes").innerHTML = SIZES.filter(s => best[s]).map(s => {
+    const b = best[s];
+    return `<a class="size" href="#${esc(b.a.user)}"><small>${s}</small><b>$${Math.round(b.usd)}</b><span>${esc(b.a.name)}</span></a>`;
+  }).join("");
+  $("#size").innerHTML += SIZES.map(s => `<option>${s}</option>`).join("");
+}
+const fmtDate = d => d ? new Date(d + "T12:00").toLocaleDateString(undefined, {month: "short", day: "numeric"}) : "";
+const stLabel = {OPEN: "Open", WAITLIST: "Waitlist", CLOSED: "Closed"};
+
+function card(a, i) {
+  const best = a.menu.find(m => m.name === a.best);
+  const pop = a.menu.find(m => m.name === a.popular);
+  const P = allPics(a);
+  const start = pics.length; pics.push(...P);
+  const hero = P[0];
+  const thumbs = P.slice(1).map((p, j) => `<button data-i="${start + j + 1}" class="${p.tag === "pop" ? "pop" : ""}" aria-label="${esc(p.svc)}"><img src="${esc(p.src)}" alt="" loading="lazy"></button>`).join("");
+  const st = a.status === "OPEN" ? "open" : a.status === "WAITLIST" ? "wait" : "closed";
+  const badges = [`<span class="bd ${st}">${stLabel[a.status]}</span>`];
+  if (a.sale) badges.push(`<span class="bd sale">${a.sale}% off till ${fmtDate(a.saleUntil)}</span>`);
+  if (a.used) badges.push(`<span class="bd used">Used before${a.used > 1 ? " ×" + a.used : ""}</span>`);
+  if (a.reviews) badges.push(`<span class="bd">★ ${(a.rating || 0).toFixed(1)} · ${a.reviews} reviews</span>`);
+  const lad = best.ladder.length > 1 ? `<div class="ladder">${best.ladder.map(([l, p]) => `<span>${esc(l)} <b>${money(p * (1 - best.sale / 100), best.cur)}</b></span>`).join("")}</div>` : "";
+  const ex = best.extras.length ? `<div class="extras">Extras: ${best.extras.map(esc).join(" · ")}</div>` : "";
+  const popImg = pop !== best && pop.gallery ? `<img src="${esc((pop.remote || pop.gallery)[0])}" alt="" loading="lazy">` : "";
+  const popNum = pop.orders ? `${pop.orders} orders done` : `${pop.reviews} reviews`;
+  const popHTML = pop === best
+    ? `<div class="pop"><div class="t"><span class="lbl">Most popular</span><span>This is also their most popular service (${popNum}).</span></div></div>`
+    : `<div class="pop">${popImg}<div class="t"><span class="lbl">Most popular</span><br><b>${esc(clean(pop.name))}</b> · ${priceHTML(pop)}<span>${popNum}</span></div></div>`;
+  // full price list
+  const real = a.menu.filter(m => !m.addon), adds = a.menu.filter(m => m.addon);
+  const row = m => {
+    const l = m.ladder.length > 1 ? `<span class="sub">${m.ladder.map(([x, p]) => `${esc(x)} ${money(p * (1 - m.sale / 100), m.cur)}`).join(" · ")}</span>` : "";
+    const x = m.extras.length ? `<span class="sub">+ ${m.extras.slice(0, 3).map(esc).join(" · ")}</span>` : "";
+    const tiny = m.price <= 6 && !m.ladder.length && !m.addon ? `<span class="sub">Cheap item: may be a starting price, check before ordering</span>` : "";
+    return `<tr class="${m.status === "CLOSED" ? "closed" : ""} ${m.addon ? "addon" : ""}"><td><span class="st ${m.status}">${stLabel[m.status]}</span>${esc(clean(m.name))}${l}${x}${tiny}</td><td>${m.addon && m.price <= 2 ? "fee" : priceHTML(m)}${m.sale ? `<span class="sub">−${m.sale}%</span>` : ""}</td></tr>`;
+  };
+  const table = `<table>${real.map(row).join("")}${adds.length ? `<tr class="grp"><td colspan="2">Add-ons, fees and inquiries (not a full piece)</td></tr>${adds.map(row).join("")}` : ""}</table>`;
+  const wide = i === 0 ? " wide" : "";
+  return `<article class="art${wide}" id="${esc(a.user)}">
+    <div class="show">
+      ${hero ? `<button class="hero" data-i="${start}" aria-label="${esc(hero.svc)}"><span class="bk" style="background-image:url('${esc(hero.src)}')"></span><img src="${esc(hero.src)}" alt="Example of ${esc(hero.svc)} by ${esc(a.name)}" ${i > 1 ? 'loading="lazy"' : ""}><span class="cap">${esc(hero.svc)}</span></button>` : ""}
+      ${thumbs ? `<div class="thumbs">${thumbs}</div>` : ""}
+    </div>
+    <div class="info">
+      <div class="who"><h3>${esc(a.name)}</h3><a href="${esc(a.url)}" target="_blank" rel="noopener">VGen ↗</a></div>
+      <div class="badges">${badges.join("")}</div>
+      <div class="best"><span class="lbl">Best offer</span><h4>${esc(clean(best.name))}</h4>
+        <div class="price">${priceHTML(best, true)}</div>
+        <p class="why">${esc(a.why)}</p>${lad}${ex}</div>
+      ${popHTML}
+      <details class="menu"><summary>All ${real.length} prices${adds.length ? ` + ${adds.length} add-on${adds.length > 1 ? "s" : ""}` : ""}</summary>${table}</details>
+    </div></article>`;
+}
+
+function render() {
+  let A = D.artists.filter(a =>
+    filt === "all" || (filt === "open" && a.status === "OPEN") || (filt === "sale" && a.sale) || (filt === "used" && a.used));
+  const sizeUsd = a => {
+    let v = Infinity;
+    for (const m of a.menu) if (!m.addon && m.status !== "CLOSED") for (const p of points(m)) if (p.size === sizeF) v = Math.min(v, p.usd * (1 - m.sale / 100));
+    return v;
+  };
+  if (sizeF) A = A.filter(a => sizeUsd(a) < Infinity);
+  if (sortF === "cheap") A = [...A].sort((x, y) => (sizeF ? sizeUsd(x) - sizeUsd(y) : (x.from ?? 1e9) - (y.from ?? 1e9)));
+  if (sortF === "pop") A = [...A].sort((x, y) => y.reviews - x.reviews);
+  pics = [];
+  $("#list").innerHTML = A.map(card).join("");
+  $("#count").textContent = `${A.length} artist${A.length === 1 ? "" : "s"}`;
+}
+
+function show(i) {
+  pi = (i + pics.length) % pics.length;
+  const p = pics[pi];
+  $("#lbImg").src = p.src;
+  $("#lbImg").alt = `Example of ${p.svc} by ${p.who}`;
+  $("#lbCap").innerHTML = `${esc(p.who)}<span>${esc(p.svc)}${p.tag === "best" ? " · best offer" : p.tag === "pop" ? " · most popular" : ""}</span>`;
+  if (!$("#lbx").open) $("#lbx").showModal();
+}
+
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-i]"); if (t) return show(+t.dataset.i);
+  const f = e.target.closest("[data-f]");
+  if (f) { filt = f.dataset.f; document.querySelectorAll("[data-f]").forEach(b => b.setAttribute("aria-pressed", b === f)); render(); }
+});
+$("#size").onchange = e => { sizeF = e.target.value; render(); };
+$("#sort").onchange = e => { sortF = e.target.value; render(); };
+$("#lbX").onclick = () => $("#lbx").close();
+$("#lbP").onclick = () => show(pi - 1);
+$("#lbN").onclick = () => show(pi + 1);
+$("#lbx").addEventListener("click", e => { if (e.target.tagName === "FIGURE" || e.target === $("#lbx")) $("#lbx").close(); });
+document.addEventListener("keydown", e => { if (!$("#lbx").open) return; if (e.key === "ArrowLeft") show(pi - 1); if (e.key === "ArrowRight") show(pi + 1); });
+let tx = 0;
+$("#lbx").addEventListener("touchstart", e => tx = e.touches[0].clientX, {passive: true});
+$("#lbx").addEventListener("touchend", e => { const d = e.changedTouches[0].clientX - tx; if (Math.abs(d) > 50) show(pi + (d < 0 ? 1 : -1)); });
+
+
+fetch("data.json").then(r => r.json()).then(d => {
+  D = d;
+  const open = d.artists.filter(a => a.status === "OPEN").length, sale = d.artists.filter(a => a.sale).length;
+  $("#checked").textContent = `Checked ${fmtDate(d.checked)}`;
+  $("#lede").textContent = `${d.artists.length} artists from your saved list and past orders. ${open} open now, ${sale} running a sale.`;
+  $("#foot").textContent = `Prices from public VGen pages on ${fmtDate(d.checked)}. Sale prices already applied. Non-USD prices shown with a rough $ value.`;
+  deals(); sizes(); render();
+});
+</script>
+</body>
+</html>

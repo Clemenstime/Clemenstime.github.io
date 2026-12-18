@@ -1,0 +1,4773 @@
+{
+ "checked": "2026-12-18",
+ "artists": [
+  {
+   "user": "Tianxin12_",
+   "name": "Tianxin12_",
+   "url": "https://vgen.co/Tianxin12_",
+   "status": "OPEN",
+   "rating": 5,
+   "reviews": 3,
+   "used": 1,
+   "best": "Bust up commission",
+   "why": "A fully rendered bust with lighting and a simple background for $20, WIP sketches included. Cheapest rendered work on the list. It's a surprise style: the artist picks the pose.",
+   "popular": "Bust up commission",
+   "sale": 0,
+   "saleUntil": null,
+   "from": 15.0,
+   "menu": [
+    {
+     "name": "Headshot",
+     "kind": "Headshot",
+     "status": "OPEN",
+     "price": 15.0,
+     "cur": "USD",
+     "usd": 15.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 0,
+     "stars": 0,
+     "ladder": [],
+     "extras": [],
+     "includes": "A fully rendered 2d illustration with simple background :P this service is free styled, so I would expect you to wait for the surprising illustration! (With wip sketches and 3 revi",
+     "addon": false,
+     "pics": 1,
+     "gallery": [
+      "img/Tianxin12_-m1-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/00466578-bf0b-4cb1-a13e-58ee43373e43/services/75a10be7-b923-4d08-b90b-04c3ed01edb8.webp"
+     ]
+    },
+    {
+     "name": "Bust up commission",
+     "kind": "Bust",
+     "status": "OPEN",
+     "price": 20.0,
+     "cur": "USD",
+     "usd": 20.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 3,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "A fully rendered 2d illustration with fascinating lighting and poses that I guarantee would not disappoint :P this service is free styled, so I would expect you to wait for the sur",
+     "addon": false,
+     "pics": 2,
+     "gallery": [
+      "img/Tianxin12_-b1.webp",
+      "img/Tianxin12_-b2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/00466578-bf0b-4cb1-a13e-58ee43373e43/services/7e0dcfce-01ce-46b1-a014-d8fe3db6ef99.webp",
+      "https://storage.vgen.co/uploads/00466578-bf0b-4cb1-a13e-58ee43373e43/services/4749cb91-a2e7-4c10-a7a7-218b32e87d62.webp"
+     ]
+    },
+    {
+     "name": "Half body commission",
+     "kind": "Half body",
+     "status": "OPEN",
+     "price": 30.0,
+     "cur": "USD",
+     "usd": 30.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 0,
+     "stars": 0,
+     "ladder": [],
+     "extras": [],
+     "includes": "A fully rendered 2d illustration with fascinating lighting and poses that I guarantee would not disappoint :P this service is free styled, so I would expect you to wait for the sur",
+     "addon": false,
+     "pics": 3,
+     "gallery": [
+      "img/Tianxin12_-m2-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/00466578-bf0b-4cb1-a13e-58ee43373e43/services/9649d05e-e2ee-43f3-a072-30adb508c777.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "Crepe456",
+   "name": "Crepe456",
+   "url": "https://vgen.co/Crepe456",
+   "status": "OPEN",
+   "rating": 5,
+   "reviews": 206,
+   "used": 0,
+   "best": "FULL BODY SPLASH [Skeb]",
+   "why": "A fully rendered full body for $35. Their custom version of the same thing is $84. Skeb means the artist picks the idea and pose.",
+   "popular": "ILLUSTRATION [CUSTOM]",
+   "sale": 0,
+   "saleUntil": null,
+   "from": 27.0,
+   "menu": [
+    {
+     "name": "PORTRAIT ICON [Skeb]",
+     "kind": "Headshot",
+     "status": "OPEN",
+     "price": 27.0,
+     "cur": "USD",
+     "usd": 27.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 36,
+     "stars": 5,
+     "ladder": [
+      [
+       "Line art",
+       21
+      ],
+      [
+       "Flat Color",
+       25
+      ],
+      [
+       "Full Render",
+       27
+      ]
+     ],
+     "extras": [],
+     "includes": "A simple surprise quick sketch Portrait of your character!",
+     "addon": false,
+     "pics": 40,
+     "gallery": [
+      "img/Crepe456-m1-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/f3c034d3-b04d-49ee-aa65-30396a9d04a7/verified/02MLAR9Z3SM2/778d9973-306f-4d45-a9c2-a3a03a627c2c.webp"
+     ]
+    },
+    {
+     "name": "HALF BODY SPLASH [Skeb]",
+     "kind": "Half body",
+     "status": "OPEN",
+     "price": 29.0,
+     "cur": "USD",
+     "usd": 29.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 7,
+     "stars": 5,
+     "ladder": [
+      [
+       "Line art",
+       27
+      ],
+      [
+       "Flat Color",
+       30
+      ],
+      [
+       "Full Render",
+       32
+      ]
+     ],
+     "extras": [],
+     "includes": "A simple surprise quick sketch Half body of your character!",
+     "addon": false,
+     "pics": 13,
+     "gallery": [
+      "img/Crepe456-m2-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/f3c034d3-b04d-49ee-aa65-30396a9d04a7/verified/VCOOLC9EVFB/8e0adc07-1221-4c3a-ae28-e639b91e5d85.webp"
+     ]
+    },
+    {
+     "name": "FULL BODY SPLASH [Skeb]",
+     "kind": "Full body",
+     "status": "OPEN",
+     "price": 34.0,
+     "cur": "USD",
+     "usd": 34.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 34,
+     "stars": 5,
+     "ladder": [
+      [
+       "Line art",
+       30
+      ],
+      [
+       "Flat Color",
+       33
+      ],
+      [
+       "Full Render",
+       35
+      ]
+     ],
+     "extras": [],
+     "includes": "A simple surprise quick sketch Full body of your character!; A Line art Option 30USD; A Flat Color Option 33USD",
+     "addon": false,
+     "pics": 38,
+     "gallery": [
+      "img/Crepe456-b1.webp",
+      "img/Crepe456-b2.webp",
+      "img/Crepe456-b3.webp",
+      "img/Crepe456-b4.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/f3c034d3-b04d-49ee-aa65-30396a9d04a7/verified/O8VLIJNSEUTL/5614b691-8d87-47ed-8cd1-6785808e7287.webp",
+      "https://storage.vgen.co/uploads/f3c034d3-b04d-49ee-aa65-30396a9d04a7/verified/YV2MPUIN8YAG/ef2105f2-9d96-499c-abe6-5cf52284866a.webp",
+      "https://storage.vgen.co/uploads/f3c034d3-b04d-49ee-aa65-30396a9d04a7/verified/IA8UCYGM3973/215a283c-d646-4f51-84aa-5fac97a6803a.webp",
+      "https://storage.vgen.co/uploads/f3c034d3-b04d-49ee-aa65-30396a9d04a7/verified/SI2D91EEGYQP/c36990f0-a1df-4518-b1b8-c818132afd88.webp"
+     ]
+    },
+    {
+     "name": "MATCHING ICONS [SKEB]",
+     "kind": "Headshot",
+     "status": "OPEN",
+     "price": 39.0,
+     "cur": "USD",
+     "usd": 39.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 23,
+     "stars": 5,
+     "ladder": [
+      [
+       "Line art",
+       32
+      ],
+      [
+       "Flat Color",
+       36
+      ],
+      [
+       "Full Render",
+       39
+      ]
+     ],
+     "extras": [],
+     "includes": "A Quick Sketch of a Matching Icons!  ( ˶°ㅁ°) !!",
+     "addon": false,
+     "pics": 31
+    },
+    {
+     "name": "PORTRAIT ICON [CUSTOM]",
+     "kind": "Headshot",
+     "status": "OPEN",
+     "price": 48.0,
+     "cur": "USD",
+     "usd": 48.0,
+     "sale": 0,
+     "until": null,
+     "orders": 15,
+     "reviews": 11,
+     "stars": 5,
+     "ladder": [
+      [
+       "Quick sketch",
+       48
+      ],
+      [
+       "Line art",
+       58
+      ],
+      [
+       "Flat Color",
+       63
+      ],
+      [
+       "Full Render",
+       66
+      ]
+     ],
+     "extras": [],
+     "includes": "A Quick Sketch Portrait of your character! 48USD",
+     "addon": false,
+     "pics": 24
+    },
+    {
+     "name": "MATCHING ICONS [CUSTOM]",
+     "kind": "Headshot",
+     "status": "OPEN",
+     "price": 50.0,
+     "cur": "USD",
+     "usd": 50.0,
+     "sale": 0,
+     "until": null,
+     "orders": 12,
+     "reviews": 12,
+     "stars": 5,
+     "ladder": [
+      [
+       "Line art",
+       68
+      ],
+      [
+       "Flat Color",
+       78
+      ],
+      [
+       "Full Render",
+       83
+      ]
+     ],
+     "extras": [],
+     "includes": "A Quick Sketch of a Matching Icons!  ( ˶°ㅁ°) !!",
+     "addon": false,
+     "pics": 22
+    },
+    {
+     "name": "HALF BODY SPLASH [CUSTOM]",
+     "kind": "Half body",
+     "status": "OPEN",
+     "price": 57.0,
+     "cur": "USD",
+     "usd": 57.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 1,
+     "stars": 5,
+     "ladder": [
+      [
+       "Quick sketch",
+       57
+      ],
+      [
+       "Line art",
+       68
+      ],
+      [
+       "Flat Color",
+       73
+      ],
+      [
+       "Full Render",
+       76
+      ]
+     ],
+     "extras": [],
+     "includes": "A Simple quick sketch Half body of your character! 57USD",
+     "addon": false,
+     "pics": 11
+    },
+    {
+     "name": "FULL BODY SPLASH [CUSTOM]",
+     "kind": "Full body",
+     "status": "OPEN",
+     "price": 64.0,
+     "cur": "USD",
+     "usd": 64.0,
+     "sale": 0,
+     "until": null,
+     "orders": 12,
+     "reviews": 11,
+     "stars": 5,
+     "ladder": [
+      [
+       "Quick sketch",
+       64
+      ],
+      [
+       "Line art",
+       76
+      ],
+      [
+       "Flat Color",
+       81
+      ],
+      [
+       "Full Render",
+       84
+      ]
+     ],
+     "extras": [],
+     "includes": "A Quick sketch Full body of your character! 64USD; A Line art Option 76USD; A Flat Color Option 81USD",
+     "addon": false,
+     "pics": 19
+    },
+    {
+     "name": "REFERENCE SHEET (CUSTOM)",
+     "kind": "Ref / design",
+     "status": "OPEN",
+     "price": 100.0,
+     "cur": "USD",
+     "usd": 100.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 31,
+     "stars": 5,
+     "ladder": [
+      [
+       "SIMPLE {The base}",
+       90
+      ],
+      [
+       "SIMPLE PLUS",
+       100
+      ],
+      [
+       "ADVANCED",
+       120
+      ],
+      [
+       "ADVANCED PLUS",
+       150
+      ]
+     ],
+     "extras": [
+      "SIMPLE {The base} 90USD",
+      "SIMPLE PLUS 100USD",
+      "ADVANCED 120USD",
+      "ADVANCED PLUS 150USD"
+     ],
+     "includes": "One Custom HD Reference Sheet of your choosing; SIMPLE {The base} 90USD",
+     "addon": false,
+     "pics": 34
+    },
+    {
+     "name": "ILLUSTRATION [CUSTOM]",
+     "kind": "Illustration",
+     "status": "OPEN",
+     "price": 167.0,
+     "cur": "USD",
+     "usd": 167.0,
+     "sale": 0,
+     "until": null,
+     "orders": 42,
+     "reviews": 37,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "Fully Rendered Illustration",
+     "addon": false,
+     "pics": 35,
+     "gallery": [
+      "img/Crepe456-p1.webp",
+      "img/Crepe456-p2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/f3c034d3-b04d-49ee-aa65-30396a9d04a7/verified/QFL7GEW2E990/d6eb75f8-0e8d-4371-89b8-f1cec1419e8e.webp",
+      "https://storage.vgen.co/uploads/f3c034d3-b04d-49ee-aa65-30396a9d04a7/verified/110RS8TA5JLN/a8eaec92-2ad1-4680-82d1-9e2888d417ca.webp"
+     ]
+    },
+    {
+     "name": "Custom Inquiry",
+     "kind": "Add-on / fee",
+     "status": "OPEN",
+     "price": 0.0,
+     "cur": "USD",
+     "usd": 0.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 1,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "",
+     "addon": true,
+     "pics": 0
+    }
+   ]
+  },
+  {
+   "user": "Edengraces",
+   "name": "Eden✨🐰",
+   "url": "https://vgen.co/Edengraces",
+   "status": "OPEN",
+   "rating": 5,
+   "reviews": 152,
+   "used": 0,
+   "best": "Character Sheet Art (simple ref sheet)",
+   "why": "Full body + bust + pet (or a 2nd bust) on one sheet for $38. Their most reviewed service by far (80).",
+   "popular": "Character Sheet Art (simple ref sheet)",
+   "sale": 20,
+   "saleUntil": "2027-01-01",
+   "from": 14.4,
+   "menu": [
+    {
+     "name": "Color style (Surprise Me Full Color)",
+     "kind": "Other",
+     "status": "OPEN",
+     "price": 18.0,
+     "cur": "USD",
+     "usd": 14.4,
+     "sale": 20,
+     "until": "2027-01-01",
+     "orders": 0,
+     "reviews": 29,
+     "stars": 4.9,
+     "ladder": [
+      [
+       "Bust up",
+       18
+      ],
+      [
+       "Half body",
+       30
+      ],
+      [
+       "Full body",
+       40
+      ]
+     ],
+     "extras": [
+      "Extra character - +$16"
+     ],
+     "includes": "Bust up - $18; Half body - $30; Full body - $40",
+     "addon": false,
+     "pics": 25,
+     "gallery": [
+      "img/Edengraces-m1-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/b0357fc6-a769-4b09-a9dc-09d8d060449d/verified/6ECGT94MBNVY/4ab38ce4-8cbf-4b66-a2b2-db105a69410a.webp"
+     ]
+    },
+    {
+     "name": "Headshot Icon (PFP)",
+     "kind": "Headshot",
+     "status": "OPEN",
+     "price": 16.0,
+     "cur": "USD",
+     "usd": 16.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 26,
+     "stars": 4.9,
+     "ladder": [],
+     "extras": [
+      "Extra character $10"
+     ],
+     "includes": "Headshot; Delivered in png format",
+     "addon": false,
+     "pics": 25,
+     "gallery": [
+      "img/Edengraces-m2-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/b0357fc6-a769-4b09-a9dc-09d8d060449d/verified/2GD1JAK9AL1R/08952ff9-20cf-4519-bf4a-59b2904a882f.webp"
+     ]
+    },
+    {
+     "name": "Flat Color Style (Half or Full body)",
+     "kind": "Half body",
+     "status": "OPEN",
+     "price": 18.0,
+     "cur": "USD",
+     "usd": 18.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 7,
+     "stars": 5,
+     "ladder": [
+      [
+       "Full body",
+       22
+      ],
+      [
+       "Half body",
+       18
+      ]
+     ],
+     "extras": [
+      "Extra chara - $14 USD"
+     ],
+     "includes": "Full body - $22; Half body - $18",
+     "addon": false,
+     "pics": 8
+    },
+    {
+     "name": "YCH Couple Chibi (Animal Costume)",
+     "kind": "Chibi",
+     "status": "OPEN",
+     "price": 18.0,
+     "cur": "USD",
+     "usd": 18.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 3,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "2 YCH Chibis with Animal Costume; Can choose for cat, dog, bunny, bear, bat and fox",
+     "addon": false,
+     "pics": 6
+    },
+    {
+     "name": "Character Sheet Art (simple ref sheet)",
+     "kind": "Ref / design",
+     "status": "OPEN",
+     "price": 38.0,
+     "cur": "USD",
+     "usd": 38.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 80,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "Full body; Bust up; Pet (or extra bust up)",
+     "addon": false,
+     "pics": 41,
+     "gallery": [
+      "img/Edengraces-b1.webp",
+      "img/Edengraces-b2.webp",
+      "img/Edengraces-b3.webp",
+      "img/Edengraces-b4.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/b0357fc6-a769-4b09-a9dc-09d8d060449d/verified/5CNC5ROIB74V/e17e59fa-ec92-41a4-8260-eb5fe66821a3.webp",
+      "https://storage.vgen.co/uploads/b0357fc6-a769-4b09-a9dc-09d8d060449d/verified/18MYKWZ4GP37/5f885077-cc78-4895-9e7a-f58ee4c67438.webp",
+      "https://storage.vgen.co/uploads/b0357fc6-a769-4b09-a9dc-09d8d060449d/verified/60J4CKP2TA85/bca7b339-571b-4143-a432-3a9c16c95f49.webp",
+      "https://storage.vgen.co/uploads/b0357fc6-a769-4b09-a9dc-09d8d060449d/verified/GA3WSIRZY6TK/1337557a-cc59-4ecf-96fd-646268a4de18.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "loafu_chii",
+   "name": "Loafu Chii",
+   "url": "https://vgen.co/loafu_chii",
+   "status": "OPEN",
+   "rating": 5,
+   "reviews": 49,
+   "used": 0,
+   "best": "Bust",
+   "why": "Shaded, fully rendered bust with a plain background for $25. The whole ladder is cheap: $20 / $25 / $35 / $60.",
+   "popular": "Headshot/Icon",
+   "sale": 0,
+   "saleUntil": null,
+   "from": 15.0,
+   "menu": [
+    {
+     "name": "Eye Banner [Fully Rendered]",
+     "kind": "Banner",
+     "status": "OPEN",
+     "price": 15.0,
+     "cur": "USD",
+     "usd": 15.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 0,
+     "stars": 0,
+     "ladder": [],
+     "extras": [],
+     "includes": "Shaded + Fully Rendered; Simple One-colored Background (or Transparent PNG)",
+     "addon": false,
+     "pics": 2,
+     "gallery": [
+      "img/loafu_chii-m1-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/4f441e65-9ca5-400d-8bb7-857a752f21f5/services/1dfa73e8-e252-4b5f-aad9-31e75e704589.webp"
+     ]
+    },
+    {
+     "name": "Headshot/Icon",
+     "kind": "Headshot",
+     "status": "OPEN",
+     "price": 20.0,
+     "cur": "USD",
+     "usd": 20.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 14,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Additional Character : + 90% additional fee"
+     ],
+     "includes": "Shaded + Fully Rendered; Simple One-colored Background (or Transparent PNG)",
+     "addon": false,
+     "pics": 6,
+     "gallery": [
+      "img/loafu_chii-p1.webp",
+      "img/loafu_chii-p2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/4f441e65-9ca5-400d-8bb7-857a752f21f5/services/b4d2366a-58d5-41b8-8490-2e2f7d9be4e9.webp",
+      "https://storage.vgen.co/uploads/4f441e65-9ca5-400d-8bb7-857a752f21f5/verified/JSGBXSI7GV9N/3a7f46ff-a8fa-4ca7-926d-7e085be1721f.webp"
+     ]
+    },
+    {
+     "name": "Bust",
+     "kind": "Bust",
+     "status": "OPEN",
+     "price": 25.0,
+     "cur": "USD",
+     "usd": 25.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 11,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Additional Character : + 90% additional fee"
+     ],
+     "includes": "Shaded + Fully Rendered; Simple One-colored Background (or Transparent PNG)",
+     "addon": false,
+     "pics": 13,
+     "gallery": [
+      "img/loafu_chii-b1.webp",
+      "img/loafu_chii-b3.webp",
+      "img/loafu_chii-b4.webp",
+      "img/loafu_chii-b5.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/4f441e65-9ca5-400d-8bb7-857a752f21f5/services/8711b0a4-daa4-4b22-822c-2f42d7e9d62e.webp",
+      "https://storage.vgen.co/uploads/4f441e65-9ca5-400d-8bb7-857a752f21f5/verified/NCF01OKJHKLU/f137fc5b-7fad-44d4-8b4c-f1fbce5b054b.webp",
+      "https://storage.vgen.co/uploads/4f441e65-9ca5-400d-8bb7-857a752f21f5/verified/NCF01OKJHKLU/9a1536e6-adab-47f3-8274-c90261cb50ed.webp",
+      "https://storage.vgen.co/uploads/4f441e65-9ca5-400d-8bb7-857a752f21f5/verified/NCF01OKJHKLU/4da1e7bf-a75d-41bd-b9e2-3caf093846b9.webp"
+     ]
+    },
+    {
+     "name": "[SKEB] Headshot/Icon",
+     "kind": "Headshot",
+     "status": "OPEN",
+     "price": 25.0,
+     "cur": "USD",
+     "usd": 25.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 12,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Additional Character : + 90% additional fee"
+     ],
+     "includes": "Shaded + Fully Rendered; Simple One-colored Background (or Transparent PNG)",
+     "addon": false,
+     "pics": 20,
+     "gallery": [
+      "img/loafu_chii-m2-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/4f441e65-9ca5-400d-8bb7-857a752f21f5/services/220123c5-316a-4762-b7d1-e49caa5e02f4.webp"
+     ]
+    },
+    {
+     "name": "Halfbody",
+     "kind": "Half body",
+     "status": "OPEN",
+     "price": 35.0,
+     "cur": "USD",
+     "usd": 35.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 2,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Additional Character : + 90% additional fee"
+     ],
+     "includes": "Shaded + Fully Rendered; Simple One-colored Background (or Transparent PNG)",
+     "addon": false,
+     "pics": 5
+    },
+    {
+     "name": "[SKEB] Halfbody",
+     "kind": "Half body",
+     "status": "OPEN",
+     "price": 40.0,
+     "cur": "USD",
+     "usd": 40.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 2,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Additional Character : + 90% additional fee"
+     ],
+     "includes": "Shaded + Fully Rendered; Simple One-colored Background (or Transparent PNG)",
+     "addon": false,
+     "pics": 4
+    },
+    {
+     "name": "Fullbody",
+     "kind": "Full body",
+     "status": "OPEN",
+     "price": 60.0,
+     "cur": "USD",
+     "usd": 60.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 3,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Additional Character : + 90% additional fee"
+     ],
+     "includes": "Shaded + Fully Rendered Whole Body; Simple One-colored Background (or Transparent PNG)",
+     "addon": false,
+     "pics": 9
+    }
+   ]
+  },
+  {
+   "user": "hishiheto",
+   "name": "𝙝𝙞𝙨𝙝𝙞",
+   "url": "https://vgen.co/hishiheto",
+   "status": "OPEN",
+   "rating": 5,
+   "reviews": 23,
+   "used": 1,
+   "best": "⋆𐙚 HISHI's portraits",
+   "why": "Rendered portrait in a soft painted style, $40 before any sale. You've used them before (Mallowyn's sheet).",
+   "popular": "⋆𐙚 HISHI's character sheet",
+   "sale": 20,
+   "saleUntil": "2026-12-31",
+   "from": 20.0,
+   "menu": [
+    {
+     "name": "⋆𐙚 HISHI's chibis",
+     "kind": "Chibi",
+     "status": "OPEN",
+     "price": 25.0,
+     "cur": "USD",
+     "usd": 20.0,
+     "sale": 20,
+     "until": "2026-12-31",
+     "orders": 0,
+     "reviews": 1,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "",
+     "addon": false,
+     "pics": 5,
+     "gallery": [
+      "img/hishiheto-m1-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/eae06b52-fed7-49be-b60d-9df06655831d/services/335fd897-65dd-4a94-b0f7-08dc3f83b9a7.webp"
+     ]
+    },
+    {
+     "name": "⋆𐙚 HISHI's portraits",
+     "kind": "Headshot",
+     "status": "OPEN",
+     "price": 40.0,
+     "cur": "USD",
+     "usd": 32.0,
+     "sale": 20,
+     "until": "2026-12-31",
+     "orders": 0,
+     "reviews": 8,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "",
+     "addon": false,
+     "pics": 10,
+     "gallery": [
+      "img/hishiheto-b1.webp",
+      "img/hishiheto-b2.webp",
+      "img/hishiheto-b3.webp",
+      "img/hishiheto-b4.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/eae06b52-fed7-49be-b60d-9df06655831d/services/5ee5f10c-07c6-4879-8e26-76a7ec026f91.webp",
+      "https://storage.vgen.co/uploads/eae06b52-fed7-49be-b60d-9df06655831d/verified/01XJH2S271IO/13577388-1884-425e-87a5-05fb058d42d7.webp",
+      "https://storage.vgen.co/uploads/eae06b52-fed7-49be-b60d-9df06655831d/verified/FOMD8MAU5W6H/ee9561ad-68b3-41fe-98c9-a3574185723f.webp",
+      "https://storage.vgen.co/uploads/eae06b52-fed7-49be-b60d-9df06655831d/verified/CU6F73AARCMX/26ef9bc8-ec1c-42d7-a4fe-246956d27161.webp"
+     ]
+    },
+    {
+     "name": "⋆𐙚 HISHI's character sheet",
+     "kind": "Ref / design",
+     "status": "OPEN",
+     "price": 80.0,
+     "cur": "USD",
+     "usd": 64.0,
+     "sale": 20,
+     "until": "2026-12-31",
+     "orders": 9,
+     "reviews": 8,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "Includes rendering!; Full body/half-body/thigh-up character of choice; Aesthetic decoration",
+     "addon": false,
+     "pics": 10,
+     "gallery": [
+      "img/hishiheto-p1.webp",
+      "img/hishiheto-p2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/eae06b52-fed7-49be-b60d-9df06655831d/services/93e2e9df-3f2d-400a-b4b6-e80bed652a89.webp",
+      "https://storage.vgen.co/uploads/eae06b52-fed7-49be-b60d-9df06655831d/verified/5SWBUP1ZYK2K/7f72eb6e-403d-47f0-8908-33e5f4e1d2a7.webp"
+     ]
+    },
+    {
+     "name": "⋆𐙚 HISHI's illustrations",
+     "kind": "Illustration",
+     "status": "OPEN",
+     "price": 80.0,
+     "cur": "USD",
+     "usd": 64.0,
+     "sale": 20,
+     "until": "2026-12-31",
+     "orders": 0,
+     "reviews": 2,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "",
+     "addon": false,
+     "pics": 7,
+     "gallery": [
+      "img/hishiheto-m2-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/eae06b52-fed7-49be-b60d-9df06655831d/services/300cc46f-a377-4726-bf64-9c34c45b7290.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "51dB__",
+   "name": "sonagi",
+   "url": "https://vgen.co/51dB__",
+   "status": "OPEN",
+   "rating": 5,
+   "reviews": 113,
+   "used": 0,
+   "best": "Full Illustration",
+   "why": "Their most reviewed service (56, all 5 stars). Icon $50 → full body $140, background +$10.",
+   "popular": "Full Illustration",
+   "sale": 0,
+   "saleUntil": null,
+   "from": 30.0,
+   "menu": [
+    {
+     "name": "Colored Sketch",
+     "kind": "Sketch",
+     "status": "OPEN",
+     "price": 30.0,
+     "cur": "USD",
+     "usd": 30.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 25,
+     "stars": 5,
+     "ladder": [
+      [
+       "Icon",
+       30
+      ],
+      [
+       "Bust Up",
+       40
+      ],
+      [
+       "Half Body",
+       60
+      ],
+      [
+       "Fullbody",
+       80
+      ]
+     ],
+     "extras": [
+      "Detailed Background: Start From +10 USD",
+      "Complex Characters/Accessories/Weapon: +10 USD"
+     ],
+     "includes": "Messily sketched piece of your character of choice; Simple/solid background; 350dpi, PNG file",
+     "addon": false,
+     "pics": 13,
+     "gallery": [
+      "img/51dB__-m1-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/d18659f8-2237-4845-ac95-4edd2350c8ca/services/6d66585f-3233-46d3-ba48-a6aa64fcc036.webp"
+     ]
+    },
+    {
+     "name": "Surprise Me! Ticket",
+     "kind": "Other",
+     "status": "OPEN",
+     "price": 47.0,
+     "cur": "USD",
+     "usd": 47.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 13,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "Headshot/Bust-Up and Uncolored Chibi; Small decorations and add-on title; Flat/Simple Background",
+     "addon": false,
+     "pics": 6,
+     "gallery": [
+      "img/51dB__-m2-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/d18659f8-2237-4845-ac95-4edd2350c8ca/services/fd12fa7e-e51c-4c04-8065-0582ffcf879b.webp"
+     ]
+    },
+    {
+     "name": "Full Illustration",
+     "kind": "Illustration",
+     "status": "OPEN",
+     "price": 50.0,
+     "cur": "USD",
+     "usd": 50.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 56,
+     "stars": 5,
+     "ladder": [
+      [
+       "Icon",
+       50
+      ],
+      [
+       "Bust Up",
+       60
+      ],
+      [
+       "Half Body",
+       85
+      ],
+      [
+       "Fullbody",
+       140
+      ]
+     ],
+     "extras": [
+      "Detailed Background: Start From +10 USD",
+      "Complex Characters/Accessories/Weapon: +10 USD"
+     ],
+     "includes": "Fully rendered piece of your character of choice; Simple/solid background; 350dpi, PNG file",
+     "addon": false,
+     "pics": 19,
+     "gallery": [
+      "img/51dB__-b1.webp",
+      "img/51dB__-b2.webp",
+      "img/51dB__-b3.webp",
+      "img/51dB__-b4.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/d18659f8-2237-4845-ac95-4edd2350c8ca/services/14683c40-3cfd-4763-ada1-ed56ed42fc71.webp",
+      "https://storage.vgen.co/uploads/d18659f8-2237-4845-ac95-4edd2350c8ca/verified/ELTB0W3ATALC/e348bb25-b97d-4c00-bfc3-6f19f91624d3.webp",
+      "https://storage.vgen.co/uploads/d18659f8-2237-4845-ac95-4edd2350c8ca/verified/9PIFFS33X044/15c39add-f27b-4fb8-b392-2c794b1e8ac0.webp",
+      "https://storage.vgen.co/uploads/d18659f8-2237-4845-ac95-4edd2350c8ca/verified/CJ1SGDADSQ94/ed3ae66a-6e79-4756-a9be-15ec94d3b030.webp"
+     ]
+    },
+    {
+     "name": "Manga Page Commission",
+     "kind": "Illustration",
+     "status": "OPEN",
+     "price": 82.0,
+     "cur": "USD",
+     "usd": 82.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 7,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "A page of Max. 5 panels (not including transition); Simple Background; May or may not include speech bubbles (All according to your request!)",
+     "addon": false,
+     "pics": 8
+    },
+    {
+     "name": "Character Reference Sheet",
+     "kind": "Ref / design",
+     "status": "OPEN",
+     "price": 120.0,
+     "cur": "USD",
+     "usd": 120.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 12,
+     "stars": 5,
+     "ladder": [
+      [
+       "Colored Sketch",
+       120
+      ],
+      [
+       "Full Render",
+       170
+      ]
+     ],
+     "extras": [
+      "Extra details/weapons/accessories: +30 USD"
+     ],
+     "includes": "1 fullbody, 2 Headshots. 1 chibi, Color Palette; 350 dpi, PNG file; Price",
+     "addon": false,
+     "pics": 6
+    }
+   ]
+  },
+  {
+   "user": "kohimakko",
+   "name": "Vlaskaa",
+   "url": "https://vgen.co/kohimakko",
+   "status": "OPEN",
+   "rating": 5,
+   "reviews": 237,
+   "used": 0,
+   "best": "Manga illustration",
+   "why": "Real manga ink style. Bust $45, half $55, full $75. 73 reviews.",
+   "popular": "Surprise me! Manga illustration",
+   "sale": 0,
+   "saleUntil": null,
+   "from": 45.0,
+   "menu": [
+    {
+     "name": "Manga illustration",
+     "kind": "Illustration",
+     "status": "OPEN",
+     "price": 45.0,
+     "cur": "USD",
+     "usd": 45.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 73,
+     "stars": 5,
+     "ladder": [
+      [
+       "Bust up",
+       45
+      ],
+      [
+       "Halfbody",
+       55
+      ],
+      [
+       "Fullbody",
+       75
+      ]
+     ],
+     "extras": [],
+     "includes": "A4 350dpi (potrait/landscape)",
+     "addon": false,
+     "pics": 84,
+     "gallery": [
+      "img/kohimakko-b1.webp",
+      "img/kohimakko-b2.webp",
+      "img/kohimakko-b3.webp",
+      "img/kohimakko-b4.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/0d258c6c-3e7d-4379-8bda-63ec7d1d8654/services/34565b49-f0f4-44d8-a735-7199e46c70e6.webp",
+      "https://storage.vgen.co/uploads/0d258c6c-3e7d-4379-8bda-63ec7d1d8654/verified/CPGJ4Q85EKCG/28ecce11-5ff3-492e-8441-811f4de8005c.webp",
+      "https://storage.vgen.co/uploads/0d258c6c-3e7d-4379-8bda-63ec7d1d8654/verified/85EKPX32Y83T/2257e9d5-ea8a-4cb5-b9ae-373cb3abd0c1.webp",
+      "https://storage.vgen.co/uploads/0d258c6c-3e7d-4379-8bda-63ec7d1d8654/verified/813CRHDG6ESR/02075200-fc57-4dd7-a991-adad75b84cf2.webp"
+     ]
+    },
+    {
+     "name": "Surprise me! Close up Manga illustration",
+     "kind": "Illustration",
+     "status": "OPEN",
+     "price": 55.0,
+     "cur": "USD",
+     "usd": 55.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 33,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "A4 350dpi (potrait/landscape)",
+     "addon": false,
+     "pics": 36,
+     "gallery": [
+      "img/kohimakko-m1-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/0d258c6c-3e7d-4379-8bda-63ec7d1d8654/verified/P530EBXEEQ5H/be08121f-7651-4295-ab0a-f9ded6d4d0bf.webp"
+     ]
+    },
+    {
+     "name": "Surprise me! Manga illustration",
+     "kind": "Illustration",
+     "status": "OPEN",
+     "price": 85.0,
+     "cur": "USD",
+     "usd": 85.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 82,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "A4 350dpi (potrait/landscape)",
+     "addon": false,
+     "pics": 83,
+     "gallery": [
+      "img/kohimakko-p1.webp",
+      "img/kohimakko-p2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/0d258c6c-3e7d-4379-8bda-63ec7d1d8654/verified/YMQJXE5F819A/1cec436d-a7fb-4250-8157-dbdff3335cf2.webp",
+      "https://storage.vgen.co/uploads/0d258c6c-3e7d-4379-8bda-63ec7d1d8654/verified/AMMTW6PC4G8J/e3763850-9efa-4412-9f17-b1ee404c968c.webp"
+     ]
+    },
+    {
+     "name": "Surprise me! Character illustration",
+     "kind": "Illustration",
+     "status": "OPEN",
+     "price": 90.0,
+     "cur": "USD",
+     "usd": 90.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 24,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "A4 350dpi (potrait/landscape)",
+     "addon": false,
+     "pics": 31,
+     "gallery": [
+      "img/kohimakko-m2-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/0d258c6c-3e7d-4379-8bda-63ec7d1d8654/verified/CXQ5N928JJET/7345de62-eace-4003-a47e-0ee3222d9d8e.webp"
+     ]
+    },
+    {
+     "name": "Manga/comic page",
+     "kind": "Illustration",
+     "status": "OPEN",
+     "price": 150.0,
+     "cur": "USD",
+     "usd": 150.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 15,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "Base price is just 1 page (150$/page)",
+     "addon": false,
+     "pics": 17
+    }
+   ]
+  },
+  {
+   "user": "bluedinolly",
+   "name": "bluedinolly",
+   "url": "https://vgen.co/bluedinolly",
+   "status": "OPEN",
+   "rating": 5,
+   "reviews": 15,
+   "used": 1,
+   "best": "Surprise Commission [ B&W + 1 Colour ]",
+   "why": "£18 surprise piece in black-and-white + one colour. Same artist as your manga picture (07).",
+   "popular": "Surprise Commission [ B&W + 1 Colour ]",
+   "sale": 0,
+   "saleUntil": null,
+   "from": 22.99,
+   "menu": [
+    {
+     "name": "Surprise Commission [ B&W + 1 Colour ]",
+     "kind": "Other",
+     "status": "OPEN",
+     "price": 18.0,
+     "cur": "GBP",
+     "usd": 22.99,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 13,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "1 character illustration; Black & white with one highlight colour; Simple / no background",
+     "addon": false,
+     "pics": 13,
+     "gallery": [
+      "img/bluedinolly-b1.webp",
+      "img/bluedinolly-b2.webp",
+      "img/bluedinolly-b3.webp",
+      "img/bluedinolly-b4.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/0c87875b-65a0-4634-9341-9e60cf100041/services/c1e980fd-4826-459f-80da-5f0febd212d4.webp",
+      "https://storage.vgen.co/uploads/0c87875b-65a0-4634-9341-9e60cf100041/verified/ZFS2LEEBIMA6/eaacd336-022b-447a-8a1d-1d34d3d6453e.webp",
+      "https://storage.vgen.co/uploads/0c87875b-65a0-4634-9341-9e60cf100041/verified/W2QF3HNX43KS/8ad304de-7f8d-42a3-8088-1a65a5693f44.webp",
+      "https://storage.vgen.co/uploads/0c87875b-65a0-4634-9341-9e60cf100041/verified/C5HHVR8B5QQ8/368d3b24-8812-41c0-a9f8-6f51ac93e0fb.webp"
+     ]
+    },
+    {
+     "name": "Single Chibi [ SIMPLE ]",
+     "kind": "Chibi",
+     "status": "OPEN",
+     "price": 26.0,
+     "cur": "GBP",
+     "usd": 33.21,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 1,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "URGENT request: +40%"
+     ],
+     "includes": "1 simple coloured chibi character (full body); simple coloured background; title in background (optional)",
+     "addon": false,
+     "pics": 7,
+     "gallery": [
+      "img/bluedinolly-m1-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/0c87875b-65a0-4634-9341-9e60cf100041/services/bf7e5953-472e-4795-a8ba-521632b4890f.webp"
+     ]
+    },
+    {
+     "name": "Single Chibi [ IceCream Cone ]",
+     "kind": "Chibi",
+     "status": "OPEN",
+     "price": 30.0,
+     "cur": "GBP",
+     "usd": 38.32,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 0,
+     "stars": 0,
+     "ladder": [],
+     "extras": [
+      "URGENT request: +40%"
+     ],
+     "includes": "1 fully coloured chibi character; ice cream cone for the character to hug; simple coloured background",
+     "addon": false,
+     "pics": 6,
+     "gallery": [
+      "img/bluedinolly-m2-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/0c87875b-65a0-4634-9341-9e60cf100041/services/88cb4999-152e-4e93-8a92-110885c31504.webp"
+     ]
+    },
+    {
+     "name": "Single Coloured [ half-body ]",
+     "kind": "Half body",
+     "status": "OPEN",
+     "price": 46.0,
+     "cur": "GBP",
+     "usd": 58.76,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 1,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "URGENT request: +40%"
+     ],
+     "includes": "1 fully coloured character (half body); simple coloured background; sticker decoration around the character",
+     "addon": false,
+     "pics": 7
+    }
+   ]
+  },
+  {
+   "user": "nochuuru",
+   "name": "nochuuru",
+   "url": "https://vgen.co/nochuuru",
+   "status": "OPEN",
+   "rating": 5,
+   "reviews": 364,
+   "used": 0,
+   "best": "SURPRISE ME! half body full ilust",
+   "why": "Richly coloured half body for $65, their 2nd most reviewed. Add an animated mini chibi for $10.",
+   "popular": "SURPRISE ME! sketches",
+   "sale": 0,
+   "saleUntil": null,
+   "from": 60.0,
+   "menu": [
+    {
+     "name": "Bust up illust",
+     "kind": "Bust",
+     "status": "OPEN",
+     "price": 60.0,
+     "cur": "USD",
+     "usd": 60.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 36,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "extra character +50%",
+      "complex bg  +50%"
+     ],
+     "includes": "one bust up illust, with a background; ill send to you the final work via vgen",
+     "addon": false,
+     "pics": 2,
+     "gallery": [
+      "img/nochuuru-m1-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/b1b80edb-a6e8-4e70-b5c0-0280fe701d59/services/4ea7a5ee-6eac-433e-be09-0df76d96d6e4.webp"
+     ]
+    },
+    {
+     "name": "SURPRISE ME! bust up full ilust",
+     "kind": "Bust",
+     "status": "OPEN",
+     "price": 60.0,
+     "cur": "USD",
+     "usd": 60.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 18,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "+50% extra character",
+      "10$ mini chibi animated"
+     ],
+     "includes": "Bust up full ilust; Png file",
+     "addon": false,
+     "pics": 1
+    },
+    {
+     "name": "Half-Body illust",
+     "kind": "Half body",
+     "status": "OPEN",
+     "price": 65.0,
+     "cur": "USD",
+     "usd": 65.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 40,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "extra character +50%",
+      "complex bg  +50%"
+     ],
+     "includes": "one half body illust with a background; ill send to you the final work via vgen",
+     "addon": false,
+     "pics": 2,
+     "gallery": [
+      "img/nochuuru-m2-2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/b1b80edb-a6e8-4e70-b5c0-0280fe701d59/services/3f60340b-436d-4a22-a234-261c716a51cc.webp"
+     ]
+    },
+    {
+     "name": "SURPRISE ME! half body full ilust",
+     "kind": "Half body",
+     "status": "OPEN",
+     "price": 65.0,
+     "cur": "USD",
+     "usd": 65.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 47,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "+ 50% extra character10 USD mini chibi animated"
+     ],
+     "includes": "Half body full ilust; + 50% extra character10 USD mini chibi animated",
+     "addon": false,
+     "pics": 2,
+     "gallery": [
+      "img/nochuuru-b1.webp",
+      "img/nochuuru-b2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/b1b80edb-a6e8-4e70-b5c0-0280fe701d59/verified/NC51N5W5SJG5/d188d48d-fb22-43d3-9bb0-cc127c427b66.webp",
+      "https://storage.vgen.co/uploads/b1b80edb-a6e8-4e70-b5c0-0280fe701d59/services/de7c4393-78e5-419e-99ab-0d17442e6665.webp"
+     ]
+    },
+    {
+     "name": "SURPRISE ME! mini chibi and full body sketchpage",
+     "kind": "Chibi",
+     "status": "OPEN",
+     "price": 75.0,
+     "cur": "USD",
+     "usd": 75.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 70,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "extra character +50%"
+     ],
+     "includes": "one full body and mini chibi sketchpage with a simple background; ill send to you the final work via vgen",
+     "addon": false,
+     "pics": 4
+    },
+    {
+     "name": "Ych couple illust",
+     "kind": "Illustration",
+     "status": "OPEN",
+     "price": 75.0,
+     "cur": "USD",
+     "usd": 75.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 13,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Complex bg +50%"
+     ],
+     "includes": "A half body and bust up illust (couple) with an blink animation; ill send to you the final work via vgen Any change is free",
+     "addon": false,
+     "pics": 0
+    },
+    {
+     "name": "Couple full ilust",
+     "kind": "Illustration",
+     "status": "OPEN",
+     "price": 80.0,
+     "cur": "USD",
+     "usd": 80.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 14,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Complex bg +50%"
+     ],
+     "includes": "Half body or thigh up full illust; ill send to you the final work via vgen",
+     "addon": false,
+     "pics": 2
+    },
+    {
+     "name": "SURPRISE ME! Couple illust",
+     "kind": "Illustration",
+     "status": "OPEN",
+     "price": 80.0,
+     "cur": "USD",
+     "usd": 80.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 12,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "+ 50% extra charcter"
+     ],
+     "includes": "A halfbody or thigh up couple full ilust; Png file",
+     "addon": false,
+     "pics": 3
+    },
+    {
+     "name": "character reference sheet type 1",
+     "kind": "Ref / design",
+     "status": "OPEN",
+     "price": 100.0,
+     "cur": "USD",
+     "usd": 100.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 3,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "extra character + 25%"
+     ],
+     "includes": "one full body and half body illust with palette ver.; ill send you the final work via vgen",
+     "addon": false,
+     "pics": 1
+    },
+    {
+     "name": "Character reference sheet type 2",
+     "kind": "Ref / design",
+     "status": "OPEN",
+     "price": 100.0,
+     "cur": "USD",
+     "usd": 100.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 3,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "extra character + 50%"
+     ],
+     "includes": "one full body or half body illust with mini chibis and palette ver.; ill send you the final work via vgen",
+     "addon": false,
+     "pics": 0
+    },
+    {
+     "name": "SURPRISE ME! sketches",
+     "kind": "Sketch",
+     "status": "CLOSED",
+     "price": 15.0,
+     "cur": "USD",
+     "usd": 15.0,
+     "sale": 0,
+     "until": null,
+     "orders": 37,
+     "reviews": 32,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "+15 usd for extra character"
+     ],
+     "includes": "A sketch simple without background; +15 usd for extra character",
+     "addon": false,
+     "pics": 4,
+     "gallery": [
+      "img/nochuuru-p1.webp",
+      "img/nochuuru-p2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/b1b80edb-a6e8-4e70-b5c0-0280fe701d59/services/e6f9769a-7f83-4c43-a1e8-7a6451c69d52.webp",
+      "https://storage.vgen.co/uploads/b1b80edb-a6e8-4e70-b5c0-0280fe701d59/services/113d8b87-6265-47f6-90c6-bcf5255d8cf1.webp"
+     ]
+    },
+    {
+     "name": "Chibi simple",
+     "kind": "Chibi",
+     "status": "CLOSED",
+     "price": 20.0,
+     "cur": "USD",
+     "usd": 20.0,
+     "sale": 0,
+     "until": null,
+     "orders": 7,
+     "reviews": 6,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "+20 usd for extra character"
+     ],
+     "includes": "A Chibi simple; It will be delivered as PNG",
+     "addon": false,
+     "pics": 2
+    },
+    {
+     "name": "SURPRISE ME! mini chibi",
+     "kind": "Chibi",
+     "status": "CLOSED",
+     "price": 30.0,
+     "cur": "USD",
+     "usd": 30.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 13,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "extra character +50%"
+     ],
+     "includes": "one mini chibi full body illust; ill send to you the final work via vgen",
+     "addon": false,
+     "pics": 2
+    },
+    {
+     "name": "chibi illust full body",
+     "kind": "Chibi",
+     "status": "CLOSED",
+     "price": 50.0,
+     "cur": "USD",
+     "usd": 50.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 42,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "extra character +50%",
+      "complex bg  +50%"
+     ],
+     "includes": "one full body illust chibi, with or whitout background; ill send to you the final work via vgen",
+     "addon": false,
+     "pics": 4
+    },
+    {
+     "name": "Custom Inquiry",
+     "kind": "Add-on / fee",
+     "status": "OPEN",
+     "price": 0.0,
+     "cur": "USD",
+     "usd": 0.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 15,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "",
+     "addon": true,
+     "pics": 0
+    }
+   ]
+  },
+  {
+   "user": "RynzZZ",
+   "name": "qmiraiii",
+   "url": "https://vgen.co/RynzZZ",
+   "status": "OPEN",
+   "rating": 5,
+   "reviews": 113,
+   "used": 0,
+   "best": "Reference Sheet/Custom commission",
+   "why": "Ref sheet for $70 with 25 reviews. Cheapest proper ref sheet on the list after Edengraces.",
+   "popular": "[Skeb/Surprise me!] 30 minute sketch + flat colors",
+   "sale": 0,
+   "saleUntil": null,
+   "from": 40.0,
+   "menu": [
+    {
+     "name": "[Skeb/Surprise me!] 30 minute sketch + flat colors",
+     "kind": "Sketch",
+     "status": "OPEN",
+     "price": 40.0,
+     "cur": "USD",
+     "usd": 40.0,
+     "sale": 0,
+     "until": null,
+     "orders": 41,
+     "reviews": 38,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Extra 30minutes to Polish  +20 USD"
+     ],
+     "includes": "A bust sketch in base colors of your oc / character; A PNG of the character bust",
+     "addon": false,
+     "pics": 40,
+     "gallery": [
+      "img/RynzZZ-p1.webp",
+      "img/RynzZZ-p2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/d61958b4-abf9-4afe-9876-794f04a21c24/verified/ZXF1GSY42I57/79550d9c-022d-4deb-a871-b06099fb9fbc.webp",
+      "https://storage.vgen.co/uploads/d61958b4-abf9-4afe-9876-794f04a21c24/verified/R34ZRNEY99Y2/24333477-5df5-440c-ae3e-b08f3f09bb24.webp"
+     ]
+    },
+    {
+     "name": "CHIBI FULLBODY",
+     "kind": "Chibi",
+     "status": "OPEN",
+     "price": 45.0,
+     "cur": "USD",
+     "usd": 45.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 4,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "PNG or/and JPEG files; I DRAW CHARACTERS OF ANY COMPLEXITY",
+     "addon": false,
+     "pics": 7,
+     "gallery": [
+      "img/RynzZZ-m1-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/d61958b4-abf9-4afe-9876-794f04a21c24/services/1cd97651-6b89-470b-9e2e-607d4e6d23a0.webp"
+     ]
+    },
+    {
+     "name": "Halfbody commission",
+     "kind": "Half body",
+     "status": "OPEN",
+     "price": 60.0,
+     "cur": "USD",
+     "usd": 60.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 1,
+     "stars": 5,
+     "ladder": [
+      [
+       "Sketch",
+       40
+      ],
+      [
+       "Flat colours",
+       55
+      ],
+      [
+       "Full render",
+       80
+      ]
+     ],
+     "extras": [],
+     "includes": "1 character with simple background sketch - $40, flat colors - $55, full rendered - $80; you will get high resolution PNG (transparent bg if needed as well) + PSD or CLIP",
+     "addon": false,
+     "pics": 3,
+     "gallery": [
+      "img/RynzZZ-m2-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/d61958b4-abf9-4afe-9876-794f04a21c24/services/d08d5ce3-43c1-4283-b234-26e7e184fdf1.webp"
+     ]
+    },
+    {
+     "name": "Reference Sheet/Custom commission",
+     "kind": "Ref / design",
+     "status": "OPEN",
+     "price": 70.0,
+     "cur": "USD",
+     "usd": 70.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 25,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "PNG or/and JPEG files; I DRAW CHARACTERS OF ANY COMPLEXITY",
+     "addon": false,
+     "pics": 27,
+     "gallery": [
+      "img/RynzZZ-b1.webp",
+      "img/RynzZZ-b2.webp",
+      "img/RynzZZ-b3.webp",
+      "img/RynzZZ-b4.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/d61958b4-abf9-4afe-9876-794f04a21c24/verified/SEFTB65Y6JLQ/88c5e5ce-353e-4d71-b3b3-ad6dcb93161c.webp",
+      "https://storage.vgen.co/uploads/d61958b4-abf9-4afe-9876-794f04a21c24/verified/Q9535G2DH1AB/d33fdcaf-e2ad-4035-951b-22a94b3c3f38.webp",
+      "https://storage.vgen.co/uploads/d61958b4-abf9-4afe-9876-794f04a21c24/verified/S294D2WUG2QZ/94b0ffa7-4434-4b11-afeb-2c731312980a.webp",
+      "https://storage.vgen.co/uploads/d61958b4-abf9-4afe-9876-794f04a21c24/verified/H26HTHN8A9NX/9246e5c2-e3ba-491e-acb3-bcf560266132.webp"
+     ]
+    },
+    {
+     "name": ">[SKEB] Fullbody custom OC design",
+     "kind": "Ref / design",
+     "status": "OPEN",
+     "price": 80.0,
+     "cur": "USD",
+     "usd": 80.0,
+     "sale": 0,
+     "until": null,
+     "orders": 14,
+     "reviews": 14,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "Custom character design (fullbody sketch + small render); A PNG of the character fullbody",
+     "addon": false,
+     "pics": 13
+    }
+   ]
+  },
+  {
+   "user": "SnowElk_",
+   "name": "SnowElk_",
+   "url": "https://vgen.co/SnowElk_",
+   "status": "OPEN",
+   "rating": 5,
+   "reviews": 52,
+   "used": 0,
+   "best": "Pfps/headshots/icon/Bust-up Designed Illustration",
+   "why": "Painted, designed bust or icon for $65. Their Skeb doodle ($40) is the cheap way in.",
+   "popular": "【SKEB】✨Surprise Me✨ Doodled Headshots/BustUps",
+   "sale": 0,
+   "saleUntil": null,
+   "from": 40.0,
+   "menu": [
+    {
+     "name": "【SKEB】✨Surprise Me✨ Doodled Headshots/BustUps",
+     "kind": "Headshot",
+     "status": "OPEN",
+     "price": 40.0,
+     "cur": "USD",
+     "usd": 40.0,
+     "sale": 0,
+     "until": null,
+     "orders": 32,
+     "reviews": 29,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Editable PSD file + 10",
+      "Add character +50% of the full prices"
+     ],
+     "includes": "Resolution 3000-4000px; JPEG/PNG; Process",
+     "addon": false,
+     "pics": 28,
+     "gallery": [
+      "img/SnowElk_-p1.webp",
+      "img/SnowElk_-p2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/1e129338-d677-4579-9ad3-37f108b0e03a/verified/WH8CTT7HG3ES/c4167ca1-c5ad-42b7-8b41-cf868f427e72.webp",
+      "https://storage.vgen.co/uploads/1e129338-d677-4579-9ad3-37f108b0e03a/verified/UDE012X9APEH/ed500c84-885f-4100-903b-c87311556ede.webp"
+     ]
+    },
+    {
+     "name": "【SKEB】✨Surprise Me✨ Full Render Headshots/BustUps",
+     "kind": "Headshot",
+     "status": "OPEN",
+     "price": 60.0,
+     "cur": "USD",
+     "usd": 60.0,
+     "sale": 0,
+     "until": null,
+     "orders": 5,
+     "reviews": 5,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Editable PSD file + 10",
+      "Add character +50% of the full prices"
+     ],
+     "includes": "Resolution 3000-4000px; JPEG/PNG; Process",
+     "addon": false,
+     "pics": 9,
+     "gallery": [
+      "img/SnowElk_-m1-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/1e129338-d677-4579-9ad3-37f108b0e03a/services/1f50beae-3f37-4775-b17b-84612de04e63.webp"
+     ]
+    },
+    {
+     "name": "Pfps/headshots/icon/Bust-up Designed Illustration",
+     "kind": "Headshot",
+     "status": "OPEN",
+     "price": 65.0,
+     "cur": "USD",
+     "usd": 65.0,
+     "sale": 0,
+     "until": null,
+     "orders": 10,
+     "reviews": 9,
+     "stars": 5,
+     "ladder": [
+      [
+       "Chibi/Bust-Up/Pets",
+       65
+      ],
+      [
+       "Half-body/Knee-up",
+       85
+      ],
+      [
+       "Full body",
+       110
+      ]
+     ],
+     "extras": [
+      "Add character +50% for the upper prices",
+      "Complex backgrounds: +$30~"
+     ],
+     "includes": "Resolution 3000-4000px; JPEG/PNG/PSD; Process",
+     "addon": false,
+     "pics": 10,
+     "gallery": [
+      "img/SnowElk_-b1.webp",
+      "img/SnowElk_-b2.webp",
+      "img/SnowElk_-b3.webp",
+      "img/SnowElk_-b4.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/1e129338-d677-4579-9ad3-37f108b0e03a/verified/SSBKV08929AB/fc29968e-8b82-44ca-b613-8766df799dbe.webp",
+      "https://storage.vgen.co/uploads/1e129338-d677-4579-9ad3-37f108b0e03a/verified/YB672L4VHCPR/9ae06ff6-3f9d-4ffd-a6bc-9d5a81315055.webp",
+      "https://storage.vgen.co/uploads/1e129338-d677-4579-9ad3-37f108b0e03a/verified/WRRPLHJJEFNI/0457e248-4d65-464d-8b2a-dccdd51bb182.webp",
+      "https://storage.vgen.co/uploads/1e129338-d677-4579-9ad3-37f108b0e03a/verified/023Y7QHB4D7B/6929bc23-495d-4a7f-9b68-58950e9d33f4.webp"
+     ]
+    },
+    {
+     "name": "Furry Illustration",
+     "kind": "Illustration",
+     "status": "OPEN",
+     "price": 65.0,
+     "cur": "USD",
+     "usd": 65.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 0,
+     "stars": 0,
+     "ladder": [
+      [
+       "Chibi/Bust-up/Pets",
+       65
+      ],
+      [
+       "Half body/knee-up",
+       85
+      ],
+      [
+       "Full body",
+       110
+      ]
+     ],
+     "extras": [
+      "Complex backgrounds: +$30~"
+     ],
+     "includes": "Resolution 3000-4000px; JPEG/PNG/PSD; Process",
+     "addon": false,
+     "pics": 2,
+     "gallery": [
+      "img/SnowElk_-m2-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/1e129338-d677-4579-9ad3-37f108b0e03a/services/fa8793c0-2f5d-40bf-acc7-b289beb35853.webp"
+     ]
+    },
+    {
+     "name": "Sketch illustration with background/scenery",
+     "kind": "Sketch",
+     "status": "OPEN",
+     "price": 80.0,
+     "cur": "USD",
+     "usd": 80.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 0,
+     "stars": 0,
+     "ladder": [],
+     "extras": [],
+     "includes": "Resolution 4000px-6000px; JPEG/PNG/PSD; Process",
+     "addon": false,
+     "pics": 1
+    },
+    {
+     "name": "Full Body Designed Illustration",
+     "kind": "Full body",
+     "status": "OPEN",
+     "price": 110.0,
+     "cur": "USD",
+     "usd": 110.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 2,
+     "stars": 5,
+     "ladder": [
+      [
+       "Chibi/Bust-up/Pets",
+       65
+      ],
+      [
+       "Half body/knee-up",
+       85
+      ],
+      [
+       "Full body",
+       110
+      ]
+     ],
+     "extras": [
+      "Complex backgrounds: +$30~"
+     ],
+     "includes": "Resolution 3000-4000px; JPEG/PNG/PSD; Process",
+     "addon": false,
+     "pics": 3
+    },
+    {
+     "name": "Illustration with full background/scenery (Concept Art)",
+     "kind": "Illustration",
+     "status": "OPEN",
+     "price": 300.0,
+     "cur": "USD",
+     "usd": 300.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 0,
+     "stars": 0,
+     "ladder": [],
+     "extras": [],
+     "includes": "Resolution 4000px-6000px; JPEG/PNG/PSD; Process",
+     "addon": false,
+     "pics": 2
+    },
+    {
+     "name": "【SKEB】🎃Surprise Me🎃 Halloween Doodled Headshots/BustUps",
+     "kind": "Headshot",
+     "status": "CLOSED",
+     "price": 40.0,
+     "cur": "USD",
+     "usd": 40.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 0,
+     "stars": 0,
+     "ladder": [],
+     "extras": [
+      "Editable PSD file + 10",
+      "Add character +50% of the full prices"
+     ],
+     "includes": "Resolution 3000-4000px; JPEG/PNG; Process",
+     "addon": false,
+     "pics": 2
+    },
+    {
+     "name": "Half Body/thigh-up Designed Illustration",
+     "kind": "Half body",
+     "status": "CLOSED",
+     "price": 85.0,
+     "cur": "USD",
+     "usd": 85.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 6,
+     "stars": 5,
+     "ladder": [
+      [
+       "Chibi/Bust-up/Pets",
+       65
+      ],
+      [
+       "Half body/knee-up",
+       85
+      ],
+      [
+       "Full body",
+       110
+      ]
+     ],
+     "extras": [
+      "Complex backgrounds: +$30~"
+     ],
+     "includes": "Resolution 3000-4000px; JPEG/PNG/PSD; Process",
+     "addon": false,
+     "pics": 10
+    },
+    {
+     "name": "Custom Inquiry",
+     "kind": "Add-on / fee",
+     "status": "OPEN",
+     "price": 0.0,
+     "cur": "USD",
+     "usd": 0.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 1,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "For this Service, please send me a message before putting an order!",
+     "addon": true,
+     "pics": 2
+    }
+   ]
+  },
+  {
+   "user": "Miss_purpleevergreen",
+   "name": "Miss_purpleevergreen",
+   "url": "https://vgen.co/Miss_purpleevergreen",
+   "status": "OPEN",
+   "rating": 5,
+   "reviews": 13,
+   "used": 1,
+   "best": "Blind Box",
+   "why": "€39 random bust (could be cell-shaded, B&W or sketch). Their normal headshot is €89. Only 2 slots every 2 months.",
+   "popular": "Blind Box",
+   "sale": 0,
+   "saleUntil": null,
+   "from": 41.77,
+   "menu": [
+    {
+     "name": "Blind Box",
+     "kind": "Other",
+     "status": "OPEN",
+     "price": 39.0,
+     "cur": "EUR",
+     "usd": 41.77,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 8,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "This commission is for personal use only",
+     "addon": false,
+     "pics": 5,
+     "gallery": [
+      "img/Miss_purpleevergreen-b1.webp",
+      "img/Miss_purpleevergreen-b2.webp",
+      "img/Miss_purpleevergreen-b3.webp",
+      "img/Miss_purpleevergreen-b4.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/e9efffe0-1be9-41a5-b789-cc2d7f2a10ae/verified/G6L8PHUPJYSQ/c5a37c42-17da-4d2d-b112-c74bc18dfed0.webp",
+      "https://storage.vgen.co/uploads/e9efffe0-1be9-41a5-b789-cc2d7f2a10ae/verified/8FVXLP0Z9YZH/3aad1aae-60c7-4540-9eff-6b6568c7fdc9.webp",
+      "https://storage.vgen.co/uploads/e9efffe0-1be9-41a5-b789-cc2d7f2a10ae/services/8d92d5bb-f4fe-43b0-96c3-7d493591c296.webp",
+      "https://storage.vgen.co/uploads/e9efffe0-1be9-41a5-b789-cc2d7f2a10ae/services/72b2f59d-7354-44fb-83ad-ea0b00a13e93.webp"
+     ]
+    },
+    {
+     "name": "Headshot",
+     "kind": "Headshot",
+     "status": "OPEN",
+     "price": 89.0,
+     "cur": "EUR",
+     "usd": 95.33,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 1,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "A transparent version of the canvas; A stcker version of the canvas( the background will be remove unless if you want to include it); A headshot with a simple background (you can d",
+     "addon": false,
+     "pics": 2,
+     "gallery": [
+      "img/Miss_purpleevergreen-m1-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/e9efffe0-1be9-41a5-b789-cc2d7f2a10ae/verified/R873JHTNHM74/5079182c-0b3b-4636-84c0-b346a6d2606c.webp"
+     ]
+    },
+    {
+     "name": "Bust-up/Almost halfbody",
+     "kind": "Bust",
+     "status": "OPEN",
+     "price": 189.0,
+     "cur": "EUR",
+     "usd": 202.44,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 2,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "For every Characters Added to the piece that would be +$35 to the payment"
+     ],
+     "includes": "A transparent version of the canvas; A sticker version of the canvas( the background will be remove unless if you want to include it); A bust-up  with a simple background (you can ",
+     "addon": false,
+     "pics": 5,
+     "gallery": [
+      "img/Miss_purpleevergreen-m2-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/e9efffe0-1be9-41a5-b789-cc2d7f2a10ae/services/b1f0bd12-0347-47a6-b29a-be1b8e54665c.webp"
+     ]
+    },
+    {
+     "name": "Full Body",
+     "kind": "Full body",
+     "status": "OPEN",
+     "price": 299.0,
+     "cur": "EUR",
+     "usd": 320.26,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 2,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "A transparent version of the canvas; A sticker version of the canvas( the background will be remove unless if you want to include it); A Full Body with a simple background (you can",
+     "addon": false,
+     "pics": 2
+    },
+    {
+     "name": "Character Sheet",
+     "kind": "Ref / design",
+     "status": "CLOSED",
+     "price": 100.0,
+     "cur": "USD",
+     "usd": 100.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 0,
+     "stars": 0,
+     "ladder": [],
+     "extras": [
+      "Add decoration/elements (5 elements max): + $5",
+      "Rushed: $3"
+     ],
+     "includes": "A transparent version of the canvas; A sticker version of the canvas( the background will be remove unless if you want to include it); A full body, 2 headshot like in the sample sk",
+     "addon": false,
+     "pics": 1
+    }
+   ]
+  },
+  {
+   "user": "yuzuyukihira",
+   "name": "yuzuyukihira",
+   "url": "https://vgen.co/yuzuyukihira",
+   "status": "OPEN",
+   "rating": 5,
+   "reviews": 110,
+   "used": 0,
+   "best": "Surprise Me! Food and Beverage Chibi",
+   "why": "Cute food-themed chibi for $35. Extra food or mascot +$20.",
+   "popular": "Only Diorama Couple",
+   "sale": 10,
+   "saleUntil": "2026-12-19",
+   "from": 20.0,
+   "menu": [
+    {
+     "name": "Only Diorama Couple",
+     "kind": "Chibi",
+     "status": "OPEN",
+     "price": 20.0,
+     "cur": "USD",
+     "usd": 20.0,
+     "sale": 0,
+     "until": null,
+     "orders": 3,
+     "reviews": 3,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "[1 extra Chibi outside couple 10$/ chibi]",
+      "Extra Time & Scenery 10$/ scenery"
+     ],
+     "includes": "[JPG/PNG file Only]; 3000x 3000 dpi; 1 couple",
+     "addon": false,
+     "pics": 6,
+     "gallery": [
+      "img/yuzuyukihira-p1.webp",
+      "img/yuzuyukihira-p2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/0bc0cde9-fc32-478b-a0bf-4bd6f491efbd/services/b353f931-071a-4f15-9c47-e633bb5d2975.webp",
+      "https://storage.vgen.co/uploads/0bc0cde9-fc32-478b-a0bf-4bd6f491efbd/verified/BZE1C9Z70BSL/e9986a21-7648-4c62-9d1f-83110f9bb7d3.webp"
+     ]
+    },
+    {
+     "name": "Surprise Me! Food and Beverage Chibi",
+     "kind": "Chibi",
+     "status": "OPEN",
+     "price": 35.0,
+     "cur": "USD",
+     "usd": 31.5,
+     "sale": 10,
+     "until": "2026-12-19",
+     "orders": 0,
+     "reviews": 20,
+     "stars": 4.9,
+     "ladder": [],
+     "extras": [
+      "Extra Food/ Mascot/ Chibi: +20$",
+      "Upgrade Canvas : +20$"
+     ],
+     "includes": "One Chibi; 3 Food / Drink (can be mix); PNG/JPG file",
+     "addon": false,
+     "pics": 21,
+     "gallery": [
+      "img/yuzuyukihira-b1.webp",
+      "img/yuzuyukihira-b2.webp",
+      "img/yuzuyukihira-b3.webp",
+      "img/yuzuyukihira-b4.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/0bc0cde9-fc32-478b-a0bf-4bd6f491efbd/services/b43f4ca2-8046-43cb-bd97-24dd64dbd293.webp",
+      "https://storage.vgen.co/uploads/0bc0cde9-fc32-478b-a0bf-4bd6f491efbd/verified/M7I32ZSC2WMZ/d7d903bd-3703-46ab-9d6b-0667209595f4.webp",
+      "https://storage.vgen.co/uploads/0bc0cde9-fc32-478b-a0bf-4bd6f491efbd/verified/YJA85Z16T9AP/d5855845-5545-4507-9cce-5e4016d05c4d.webp",
+      "https://storage.vgen.co/uploads/0bc0cde9-fc32-478b-a0bf-4bd6f491efbd/verified/4H5LGXKAW2KN/f1025d34-2da9-4208-a505-ff261fc10074.webp"
+     ]
+    },
+    {
+     "name": "Surprise-me! Couple Chibi",
+     "kind": "Chibi",
+     "status": "OPEN",
+     "price": 55.0,
+     "cur": "USD",
+     "usd": 49.5,
+     "sale": 10,
+     "until": "2026-12-19",
+     "orders": 0,
+     "reviews": 30,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Size + 1300 x 1462 px/A6 size, 300 dpi",
+      "+character mean + 10$ each chara outside Couple",
+      "Commercial use will be taken 75% of the total price on the invoice."
+     ],
+     "includes": "You get (2) Chibi character illustration with the background.; Size + 1300 x 1462 px/A6 size, 300 dpi; I can draw for anime/game characters, OC, and background scenery / depend on ",
+     "addon": false,
+     "pics": 30,
+     "gallery": [
+      "img/yuzuyukihira-m1-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/0bc0cde9-fc32-478b-a0bf-4bd6f491efbd/services/51318f5e-03dd-4685-96f7-a36ead72e3c1.webp"
+     ]
+    },
+    {
+     "name": "Animation Chibi Diorama Bundle",
+     "kind": "Chibi",
+     "status": "OPEN",
+     "price": 50.0,
+     "cur": "USD",
+     "usd": 50.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 16,
+     "stars": 5,
+     "ladder": [
+      [
+       "Diorama for Single character",
+       35
+      ],
+      [
+       "Diorama for Couples",
+       70
+      ]
+     ],
+     "extras": [
+      "Diorama for Single character: 35$",
+      "Diorama for Couples: 70$",
+      "Extra items outside the request: 10$ / object.",
+      "Commercial Use needs will be charged 75% of the total cost in the invoice"
+     ],
+     "includes": "JPG/PNG Files. 300dpi.; Chibi characters are simple; Miniature house or simple interior.",
+     "addon": false,
+     "pics": 13,
+     "gallery": [
+      "img/yuzuyukihira-m2-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/0bc0cde9-fc32-478b-a0bf-4bd6f491efbd/verified/1K638HRU7ESQ/c37ce66a-26c7-49d3-aafa-26330cabac19.webp"
+     ]
+    },
+    {
+     "name": "Chibi Collage and Animation",
+     "kind": "Chibi",
+     "status": "OPEN",
+     "price": 75.0,
+     "cur": "USD",
+     "usd": 75.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 3,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Additional above the 2 Chibi will be charged 10$/character."
+     ],
+     "includes": "1000 x 1000 px 300dpi illustration; 1-2 chibi (can be a couple); 10-15 second looping animation",
+     "addon": false,
+     "pics": 5
+    },
+    {
+     "name": "Vtuber Room Design",
+     "kind": "Streaming",
+     "status": "OPEN",
+     "price": 150.0,
+     "cur": "USD",
+     "usd": 150.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 36,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "[Full High render PNG Background]; [300px Resolution]; [HD TV up until 4k-8k Reso]",
+     "addon": false,
+     "pics": 11
+    },
+    {
+     "name": "Custom Inquiry",
+     "kind": "Add-on / fee",
+     "status": "OPEN",
+     "price": 0.0,
+     "cur": "USD",
+     "usd": 0.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 1,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "[Add +1 Chibi +5$ ]",
+      "[ Complicated background +5$]",
+      "Add props [ weapons/etc +5$]"
+     ],
+     "includes": "[8K Custom Landscape Chibi]; PNG/JPG/; separated 1 Chibi and Background",
+     "addon": true,
+     "pics": 1
+    }
+   ]
+  },
+  {
+   "user": "beehox",
+   "name": "beehox",
+   "url": "https://vgen.co/beehox",
+   "status": "OPEN",
+   "rating": 5,
+   "reviews": 788,
+   "used": 0,
+   "best": "SURPRISE ME Sketch",
+   "why": "$35 sketch with 271 finished orders and 239 reviews. The most proven service on the whole list.",
+   "popular": "SURPRISE ME Sketch",
+   "sale": 10,
+   "saleUntil": "2027-01-03",
+   "from": 10.0,
+   "menu": [
+    {
+     "name": "YCH emotes set 1",
+     "kind": "Streaming",
+     "status": "OPEN",
+     "price": 15.0,
+     "cur": "USD",
+     "usd": 13.5,
+     "sale": 10,
+     "until": "2027-01-03",
+     "orders": 0,
+     "reviews": 45,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "1 emote (112px x 112px)",
+     "addon": false,
+     "pics": 13,
+     "gallery": [
+      "img/beehox-m1-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/c8b05f0f-b89c-47ae-89fd-c151d1532b9a/services/89d2e8a0-323d-444d-84ff-ad0e331762c6.webp"
+     ]
+    },
+    {
+     "name": "YCH emotes set 2",
+     "kind": "Streaming",
+     "status": "OPEN",
+     "price": 15.0,
+     "cur": "USD",
+     "usd": 13.5,
+     "sale": 10,
+     "until": "2027-01-03",
+     "orders": 0,
+     "reviews": 12,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "1 emote (500px x 500px)",
+     "addon": false,
+     "pics": 6,
+     "gallery": [
+      "img/beehox-m2-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/c8b05f0f-b89c-47ae-89fd-c151d1532b9a/services/523d7aa5-ab34-45cc-b02c-1746b95c421c.webp"
+     ]
+    },
+    {
+     "name": "YCH emotes set 3",
+     "kind": "Streaming",
+     "status": "OPEN",
+     "price": 15.0,
+     "cur": "USD",
+     "usd": 13.5,
+     "sale": 10,
+     "until": "2027-01-03",
+     "orders": 0,
+     "reviews": 0,
+     "stars": 0,
+     "ladder": [],
+     "extras": [],
+     "includes": "1 emote (500px x 500px)",
+     "addon": false,
+     "pics": 1
+    },
+    {
+     "name": "SURPRISE ME Sketch",
+     "kind": "Sketch",
+     "status": "OPEN",
+     "price": 35.0,
+     "cur": "USD",
+     "usd": 31.5,
+     "sale": 10,
+     "until": "2027-01-03",
+     "orders": 271,
+     "reviews": 239,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "1 uncolored headshot sketch",
+     "addon": false,
+     "pics": 25,
+     "gallery": [
+      "img/beehox-b1.webp",
+      "img/beehox-b3.webp",
+      "img/beehox-b4.webp",
+      "img/beehox-b6.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/c8b05f0f-b89c-47ae-89fd-c151d1532b9a/verified/1EQ1R36L4CX2/511e2f14-cd78-44c6-8e14-87dd257c7f23.webp",
+      "https://storage.vgen.co/uploads/c8b05f0f-b89c-47ae-89fd-c151d1532b9a/verified/SR1QJD7FB19C/131319c4-d38e-4e32-9e53-5aba56e04bec.webp",
+      "https://storage.vgen.co/uploads/c8b05f0f-b89c-47ae-89fd-c151d1532b9a/verified/J7NUD9WYH2Q0/e5db7f3d-6413-40bc-a093-085c640dc430.webp",
+      "https://storage.vgen.co/uploads/c8b05f0f-b89c-47ae-89fd-c151d1532b9a/verified/R3XG2E1SREJ/343e8ee6-106c-41a4-97d8-adc50ea4485c.webp"
+     ]
+    },
+    {
+     "name": "Doodle Cheeb YCH Pngtuber",
+     "kind": "Streaming",
+     "status": "OPEN",
+     "price": 35.0,
+     "cur": "USD",
+     "usd": 31.5,
+     "sale": 10,
+     "until": "2027-01-03",
+     "orders": 50,
+     "reviews": 46,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "1 pngtuber!; you will recieve 2 PNGs, 1 mouth open and 1 mouth closed",
+     "addon": false,
+     "pics": 1
+    },
+    {
+     "name": "YCH Pngtuber",
+     "kind": "Streaming",
+     "status": "OPEN",
+     "price": 40.0,
+     "cur": "USD",
+     "usd": 36.0,
+     "sale": 10,
+     "until": "2027-01-03",
+     "orders": 0,
+     "reviews": 16,
+     "stars": 4.9,
+     "ladder": [],
+     "extras": [
+      "rush fee $25 (7 day)"
+     ],
+     "includes": "A pngtuber model ready for streaming!; no additional expressions or outfits; eye shapes, ears and species are able to change",
+     "addon": false,
+     "pics": 0
+    },
+    {
+     "name": "SURPRISE ME silly animal pngtuber",
+     "kind": "Streaming",
+     "status": "OPEN",
+     "price": 40.0,
+     "cur": "USD",
+     "usd": 36.0,
+     "sale": 10,
+     "until": "2027-01-03",
+     "orders": 128,
+     "reviews": 113,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "1 silly creature/animal pngtuber; doodle art style",
+     "addon": false,
+     "pics": 0
+    },
+    {
+     "name": "Couples Heart YCH",
+     "kind": "Illustration",
+     "status": "OPEN",
+     "price": 40.0,
+     "cur": "USD",
+     "usd": 36.0,
+     "sale": 10,
+     "until": "2027-01-03",
+     "orders": 0,
+     "reviews": 7,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "heart color can be customized!",
+     "addon": false,
+     "pics": 6
+    },
+    {
+     "name": "Surprise ME! Cute Furry Chibi Illustration",
+     "kind": "Chibi",
+     "status": "OPEN",
+     "price": 40.0,
+     "cur": "USD",
+     "usd": 36.0,
+     "sale": 10,
+     "until": "2027-01-03",
+     "orders": 0,
+     "reviews": 4,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "1 chibi illustration; png file (transparent and white background)",
+     "addon": false,
+     "pics": 17
+    },
+    {
+     "name": "Surprise Me! Portrait Sketch",
+     "kind": "Headshot",
+     "status": "OPEN",
+     "price": 40.0,
+     "cur": "USD",
+     "usd": 36.0,
+     "sale": 10,
+     "until": "2027-01-03",
+     "orders": 5,
+     "reviews": 5,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "1 portrait sketch; front facing",
+     "addon": false,
+     "pics": 8
+    },
+    {
+     "name": "Chibi Character Illustration",
+     "kind": "Chibi",
+     "status": "OPEN",
+     "price": 45.0,
+     "cur": "USD",
+     "usd": 40.5,
+     "sale": 10,
+     "until": "2027-01-03",
+     "orders": 0,
+     "reviews": 5,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "1 chibi; 1 png with white background",
+     "addon": false,
+     "pics": 6
+    },
+    {
+     "name": "Twitch Panel Art",
+     "kind": "Streaming",
+     "status": "OPEN",
+     "price": 50.0,
+     "cur": "USD",
+     "usd": 45.0,
+     "sale": 10,
+     "until": "2027-01-03",
+     "orders": 0,
+     "reviews": 0,
+     "stars": 0,
+     "ladder": [],
+     "extras": [],
+     "includes": "1 twitch panel illustration; 300 dpi",
+     "addon": false,
+     "pics": 4
+    },
+    {
+     "name": "Chibi PNGTUBER",
+     "kind": "Streaming",
+     "status": "OPEN",
+     "price": 55.0,
+     "cur": "USD",
+     "usd": 49.5,
+     "sale": 10,
+     "until": "2027-01-03",
+     "orders": 72,
+     "reviews": 65,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "+$20 for additional outfits",
+      "+$15 for additional expressions (+5 if wanted on the additional outfit)",
+      "+$5 exporting fee if variations wanted (ex. Wings on and wings off)",
+      "+$30 rush fee (7 day max turnaround)",
+      "+15 for prop/pet/mascot",
+      "+$20 for all png files used for pngtuber"
+     ],
+     "includes": "1 chibi pngtuber (animated talking); commercial streaming rights",
+     "addon": false,
+     "pics": 1
+    },
+    {
+     "name": "Icon/PFP Sketch Illustration",
+     "kind": "Headshot",
+     "status": "OPEN",
+     "price": 90.0,
+     "cur": "USD",
+     "usd": 81.0,
+     "sale": 10,
+     "until": "2027-01-03",
+     "orders": 0,
+     "reviews": 0,
+     "stars": 0,
+     "ladder": [],
+     "extras": [],
+     "includes": "1 headshot colored shaded sketch with a abstract/simple background; png file",
+     "addon": false,
+     "pics": 6
+    },
+    {
+     "name": "PNGtuber Model",
+     "kind": "Streaming",
+     "status": "OPEN",
+     "price": 120.0,
+     "cur": "USD",
+     "usd": 108.0,
+     "sale": 10,
+     "until": "2027-01-03",
+     "orders": 172,
+     "reviews": 156,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "+$40 for additional outfits",
+      "+$20 for additional expressions (+5 if wanted on the additional outfit)",
+      "+$5 exporting fee if variations wanted (ex. Wings on and wings off)",
+      "+$50 rush fee (7 day max turnaround)",
+      "+$20 for all png used for pngtuber",
+      "+$25 for prop/pet/mascot"
+     ],
+     "includes": "1 pngtuber, with animated talking; 1 veadotube file (need veadotube to use) and/or fugitech files",
+     "addon": false,
+     "pics": 0
+    },
+    {
+     "name": "Mystery Pet Portrait",
+     "kind": "Headshot",
+     "status": "WAITLIST",
+     "price": 10.0,
+     "cur": "USD",
+     "usd": 10.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 15,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "+$5 for additional pets"
+     ],
+     "includes": "1 pet portrait (mystery); 1 png file",
+     "addon": false,
+     "pics": 1
+    },
+    {
+     "name": "Vtuber Model",
+     "kind": "Streaming",
+     "status": "WAITLIST",
+     "price": 700.0,
+     "cur": "USD",
+     "usd": 700.0,
+     "sale": 0,
+     "until": null,
+     "orders": 6,
+     "reviews": 6,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "$100 rough concept design ($400 completed design fee)",
+      "$1200 Fullbody Model Art",
+      "$950 rigged Bust up model",
+      "$1500 rigged Fullbody Model",
+      "Rush fee $300 (1 month turnaround)",
+      "$50 for animal ear rigging"
+     ],
+     "includes": "Bust up Vtuber Model art; commercial streaming rights",
+     "addon": false,
+     "pics": 8
+    },
+    {
+     "name": "custom commission",
+     "kind": "Add-on / fee",
+     "status": "OPEN",
+     "price": 1.0,
+     "cur": "USD",
+     "usd": 1.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 18,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "send a request on something you'd want that I don't have listed currently and ill quote you on how much it would be",
+     "addon": true,
+     "pics": 6
+    },
+    {
+     "name": "PNGtuber Add-Ons",
+     "kind": "Add-on / fee",
+     "status": "OPEN",
+     "price": 1.0,
+     "cur": "USD",
+     "usd": 1.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 1,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "For returning customers only!",
+     "addon": true,
+     "pics": 1
+    },
+    {
+     "name": "Chibi PNGtuber Add-Ons",
+     "kind": "Add-on / fee",
+     "status": "OPEN",
+     "price": 1.0,
+     "cur": "USD",
+     "usd": 1.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 2,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "For returning customers only!",
+     "addon": true,
+     "pics": 1
+    }
+   ]
+  },
+  {
+   "user": "Creak",
+   "name": "Creak",
+   "url": "https://vgen.co/Creak",
+   "status": "OPEN",
+   "rating": 5,
+   "reviews": 27,
+   "used": 0,
+   "best": "Your own Pokémon",
+   "why": "Your OC as a Pokémon for $25. Turning a human OC into one is +$20.",
+   "popular": "【Rush Available】Chibi Scene Illustration",
+   "sale": 0,
+   "saleUntil": null,
+   "from": 20.0,
+   "menu": [
+    {
+     "name": "【YCH】Merry Christmas🎄",
+     "kind": "Other",
+     "status": "OPEN",
+     "price": 20.0,
+     "cur": "USD",
+     "usd": 20.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 4,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "png; Custom Christmas wreaths for your OCs 🥰",
+     "addon": false,
+     "pics": 6,
+     "gallery": [
+      "img/Creak-m1-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/8a2723a8-0346-4007-9229-2d9b2c8496bd/verified/87LDPU9R94RU/ba35cc89-71f2-48b6-80a0-2227e247c6a0.webp"
+     ]
+    },
+    {
+     "name": "Your own Pokémon",
+     "kind": "Chibi",
+     "status": "OPEN",
+     "price": 25.0,
+     "cur": "USD",
+     "usd": 25.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 8,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "+25 USD  Add an extra Pokémon OC for interactions",
+      "+20 USD  Turn your human character into your own Pokémon OC!"
+     ],
+     "includes": "Fullbody for 1 character; png image",
+     "addon": false,
+     "pics": 21,
+     "gallery": [
+      "img/Creak-b1.webp",
+      "img/Creak-b2.webp",
+      "img/Creak-b3.webp",
+      "img/Creak-b4.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/8a2723a8-0346-4007-9229-2d9b2c8496bd/services/da9a97bf-31ce-4ca5-ad67-650cb5d3e411.webp",
+      "https://storage.vgen.co/uploads/8a2723a8-0346-4007-9229-2d9b2c8496bd/verified/W1UPYE4O246S/48815111-b957-4699-a461-d1b6a8f8657e.webp",
+      "https://storage.vgen.co/uploads/8a2723a8-0346-4007-9229-2d9b2c8496bd/services/8f384651-8ea0-4d66-bb67-e684e758bebd.webp",
+      "https://storage.vgen.co/uploads/8a2723a8-0346-4007-9229-2d9b2c8496bd/services/f61bc97d-5c8f-4519-9a81-58c2751f32f4.webp"
+     ]
+    },
+    {
+     "name": "【Rush Available】Little gummy candy",
+     "kind": "Other",
+     "status": "OPEN",
+     "price": 35.0,
+     "cur": "USD",
+     "usd": 35.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 1,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "Fullbody for 1 character; png image",
+     "addon": false,
+     "pics": 12,
+     "gallery": [
+      "img/Creak-m2-1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/8a2723a8-0346-4007-9229-2d9b2c8496bd/services/41195e0f-10ee-4a1c-b098-c240f9c0034c.webp"
+     ]
+    },
+    {
+     "name": "【Rush Available】Chibi Scene Illustration",
+     "kind": "Chibi",
+     "status": "OPEN",
+     "price": 120.0,
+     "cur": "USD",
+     "usd": 120.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 10,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "+5 USD for extra pet or pokemon"
+     ],
+     "includes": "Fullbody for 1 character; Background",
+     "addon": false,
+     "pics": 16,
+     "gallery": [
+      "img/Creak-p1.webp",
+      "img/Creak-p2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/8a2723a8-0346-4007-9229-2d9b2c8496bd/services/bd5cc8db-202d-4492-9ce7-04057b7d62c8.webp",
+      "https://storage.vgen.co/uploads/8a2723a8-0346-4007-9229-2d9b2c8496bd/services/a3159b86-e8c3-44e4-8f94-40f7a8491323.webp"
+     ]
+    },
+    {
+     "name": "【Deluxe Version】Character Page",
+     "kind": "Illustration",
+     "status": "OPEN",
+     "price": 250.0,
+     "cur": "USD",
+     "usd": 250.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 1,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "⚠️ This version features a custom background tailored to your character.If you want a simple background: please go to the neighboring '【Standard Version】Character Page' ⚠️; Base Pa",
+     "addon": false,
+     "pics": 6
+    },
+    {
+     "name": "Custom Inquiry",
+     "kind": "Add-on / fee",
+     "status": "OPEN",
+     "price": 0.0,
+     "cur": "USD",
+     "usd": 0.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 1,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "Please specify your desired scene and interactions! You can request specific items to include.",
+     "addon": true,
+     "pics": 0
+    }
+   ]
+  },
+  {
+   "user": "zenyillust",
+   "name": "zenyillust",
+   "url": "https://vgen.co/zenyillust",
+   "status": "WAITLIST",
+   "rating": 5,
+   "reviews": 68,
+   "used": 4,
+   "best": "Anime Style Character Illustration 🌷🫧✨",
+   "why": "Simurgh's designer. Bust $20, half $23, knee $26, full $29 when open. Coloured sketches from $12.",
+   "popular": "Anime Style Character Illustration 🌷🫧✨",
+   "sale": 0,
+   "saleUntil": null,
+   "from": 21.0,
+   "menu": [
+    {
+     "name": "Full Body Anime Style Character Design <3",
+     "kind": "Ref / design",
+     "status": "WAITLIST",
+     "price": 21.0,
+     "cur": "USD",
+     "usd": 21.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 5,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Discussed price for complex background / details / designs. Extra charge is between $1-$50."
+     ],
+     "includes": "🫐 ⋅ʚ What Will You Get? ɞ⋅ 🫐",
+     "addon": false,
+     "pics": 3
+    },
+    {
+     "name": "Full Rendered Chibi Art 🌷🫧✨",
+     "kind": "Chibi",
+     "status": "CLOSED",
+     "price": 5.0,
+     "cur": "USD",
+     "usd": 5.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 6,
+     "stars": 5,
+     "ladder": [
+      [
+       "Bust Up / Icon / Headshot",
+       5
+      ],
+      [
+       "Half Body",
+       7
+      ],
+      [
+       "Knee Up",
+       9
+      ],
+      [
+       "Full Body",
+       11
+      ]
+     ],
+     "extras": [
+      "Discussed price for complex poses / background / details. Extra charge is between $1-$15"
+     ],
+     "includes": "🫐 ⋅ʚ What Will You Get? ɞ⋅ 🫐",
+     "addon": false,
+     "pics": 3
+    },
+    {
+     "name": "YCH #1",
+     "kind": "Other",
+     "status": "CLOSED",
+     "price": 10.0,
+     "cur": "USD",
+     "usd": 10.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 4,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Discussed price for complex poses / details. Extra charge is between $1-$9",
+      "Commercial Use (+$20)"
+     ],
+     "includes": "🪅 ⋅ʚ What Will You Get? ɞ⋅ 🪅",
+     "addon": false,
+     "pics": 5
+    },
+    {
+     "name": "Anime Style Colored Character Sketch 🌊🦋🩵",
+     "kind": "Sketch",
+     "status": "CLOSED",
+     "price": 12.0,
+     "cur": "USD",
+     "usd": 12.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 4,
+     "stars": 5,
+     "ladder": [
+      [
+       "Bust Up / Icon / Headshot",
+       12
+      ],
+      [
+       "Half Body",
+       15
+      ],
+      [
+       "Knee Up",
+       18
+      ],
+      [
+       "Full Body",
+       21
+      ]
+     ],
+     "extras": [
+      "Discussed price for complex poses / background / details. Extra charge is between $1-$20."
+     ],
+     "includes": "🫐 ⋅ʚ What Will You Get? ɞ⋅ 🫐",
+     "addon": false,
+     "pics": 7
+    },
+    {
+     "name": "Character / Creature Design 🌷 (Any Style)",
+     "kind": "Ref / design",
+     "status": "CLOSED",
+     "price": 15.0,
+     "cur": "USD",
+     "usd": 15.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 0,
+     "stars": 0,
+     "ladder": [],
+     "extras": [
+      "Discussed price for complex background / details / designs. Extra charge is between $1-$50."
+     ],
+     "includes": "🫐 ⋅ʚ What Will You Get? ɞ⋅ 🫐",
+     "addon": false,
+     "pics": 2
+    },
+    {
+     "name": "Anime Style Character Illustration 🌷🫧✨",
+     "kind": "Illustration",
+     "status": "CLOSED",
+     "price": 20.0,
+     "cur": "USD",
+     "usd": 20.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 27,
+     "stars": 5,
+     "ladder": [
+      [
+       "Bust Up / Icon / Headshot",
+       20
+      ],
+      [
+       "Half Body",
+       23
+      ],
+      [
+       "Knee Up",
+       26
+      ],
+      [
+       "Full Body",
+       29
+      ]
+     ],
+     "extras": [
+      "Discussed price for complex poses / background / details. Extra charge is between $1-$50."
+     ],
+     "includes": "🫐 ⋅ʚ What Will You Get? ɞ⋅ 🫐",
+     "addon": false,
+     "pics": 14,
+     "gallery": [
+      "img/zenyillust-b1.webp",
+      "img/zenyillust-b2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/80363553-119a-410e-a3ea-651d33332a76/services/80330db7-0126-409c-9c0f-5a50622699b4.webp",
+      "https://storage.vgen.co/uploads/80363553-119a-410e-a3ea-651d33332a76/verified/KO1S1N2EGKV3/12a1cfe8-726d-4ef2-a4d3-fed29e8f18ab.webp"
+     ]
+    },
+    {
+     "name": "Anime Style Bust Up Character Illustration 🍓",
+     "kind": "Bust",
+     "status": "CLOSED",
+     "price": 20.0,
+     "cur": "USD",
+     "usd": 20.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 2,
+     "stars": 5,
+     "ladder": [
+      [
+       "Bust Up / Icon / Headshot",
+       20
+      ]
+     ],
+     "extras": [
+      "Discussed price for complex poses / background / details. Extra charge is between $1-$20."
+     ],
+     "includes": "🫐 ⋅ʚ What Will You Get? ɞ⋅ 🫐",
+     "addon": false,
+     "pics": 3
+    },
+    {
+     "name": "YCH #3",
+     "kind": "Other",
+     "status": "CLOSED",
+     "price": 20.0,
+     "cur": "USD",
+     "usd": 20.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 1,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Discussed price for complex poses / background / details. Extra charge is between $1-$15."
+     ],
+     "includes": "Full Colored / Rendered YCH Couple Illustration from me!",
+     "addon": false,
+     "pics": 3
+    },
+    {
+     "name": "Anime Style Half Body Character Illustration 🤍",
+     "kind": "Half body",
+     "status": "CLOSED",
+     "price": 23.0,
+     "cur": "USD",
+     "usd": 23.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 2,
+     "stars": 5,
+     "ladder": [
+      [
+       "Half Body",
+       23
+      ]
+     ],
+     "extras": [
+      "Discussed price for complex poses / background / details. Extra charge is between $1-$20."
+     ],
+     "includes": "🫐 ⋅ʚ What Will You Get? ɞ⋅ 🫐",
+     "addon": false,
+     "pics": 2
+    },
+    {
+     "name": "Anime Style Knee Up Character Illustration 🎀",
+     "kind": "Half body",
+     "status": "CLOSED",
+     "price": 26.0,
+     "cur": "USD",
+     "usd": 26.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 2,
+     "stars": 5,
+     "ladder": [
+      [
+       "Knee Up",
+       26
+      ]
+     ],
+     "extras": [
+      "Discussed price for complex poses / background / details. Extra charge is between $1-$30."
+     ],
+     "includes": "🫐 ⋅ʚ What Will You Get? ɞ⋅ 🫐",
+     "addon": false,
+     "pics": 2
+    },
+    {
+     "name": "YCH #2",
+     "kind": "Other",
+     "status": "CLOSED",
+     "price": 35.0,
+     "cur": "USD",
+     "usd": 35.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 6,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Discussed price for complex poses / background / details. Extra charge is between $1-$30.",
+      "Extra Chibi (+$5 per chibi)"
+     ],
+     "includes": "Full Colored / Rendered YCH Illustration from me!",
+     "addon": false,
+     "pics": 3
+    },
+    {
+     "name": "Anime Style Couple Illustration 🌄",
+     "kind": "Illustration",
+     "status": "CLOSED",
+     "price": 36.0,
+     "cur": "USD",
+     "usd": 36.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 4,
+     "stars": 5,
+     "ladder": [
+      [
+       "Bust Up / Icon / Headshot",
+       36
+      ],
+      [
+       "Half Body",
+       41
+      ],
+      [
+       "Knee Up",
+       46
+      ],
+      [
+       "Full Body",
+       51
+      ]
+     ],
+     "extras": [
+      "Discussed price for complex poses / background / details. Extra charge is between $1-$50."
+     ],
+     "includes": "🫐 ⋅ʚ What Will You Get? ɞ⋅ 🫐",
+     "addon": false,
+     "pics": 11
+    },
+    {
+     "name": "Anime Style Character Sheet 🌷🫧✨",
+     "kind": "Ref / design",
+     "status": "CLOSED",
+     "price": 60.0,
+     "cur": "USD",
+     "usd": 60.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 2,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Discussed price for complex poses / background / details. Extra charge is between $1-$50."
+     ],
+     "includes": "🫐 ⋅ʚ What Will You Get? ɞ⋅ 🫐",
+     "addon": false,
+     "pics": 2
+    },
+    {
+     "name": "Background Illustration ✨",
+     "kind": "Add-on / fee",
+     "status": "CLOSED",
+     "price": 5.0,
+     "cur": "USD",
+     "usd": 5.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 3,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Discussed price for complex details. Extra charge is between $1-$50."
+     ],
+     "includes": "🫐 ⋅ʚ What Will You Get? ɞ⋅ 🫐",
+     "addon": true,
+     "pics": 5
+    }
+   ]
+  },
+  {
+   "user": "chasikuu",
+   "name": "chasikuu",
+   "url": "https://vgen.co/chasikuu",
+   "status": "WAITLIST",
+   "rating": 5,
+   "reviews": 217,
+   "used": 1,
+   "best": "digital illustration full colour",
+   "why": "Did your koi pond piece (09). Their most reviewed service: 142 reviews. Bust $35, half $47, full $72.",
+   "popular": "digital illustration full colour",
+   "sale": 0,
+   "saleUntil": null,
+   "from": 11.0,
+   "menu": [
+    {
+     "name": "simple style illustration monochrome",
+     "kind": "Illustration",
+     "status": "WAITLIST",
+     "price": 11.0,
+     "cur": "USD",
+     "usd": 11.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 15,
+     "stars": 5,
+     "ladder": [
+      [
+       "Bust (no hands included)",
+       10
+      ],
+      [
+       "Half-body (w/ hands)",
+       18
+      ],
+      [
+       "Full-body",
+       29
+      ]
+     ],
+     "extras": [
+      "[Extra Characters] - At least +75% of the base price."
+     ],
+     "includes": "Monochrome drawing (with or without screen tones); Prices based on complexity",
+     "addon": false,
+     "pics": 6
+    },
+    {
+     "name": "simple style illustration full colour",
+     "kind": "Illustration",
+     "status": "WAITLIST",
+     "price": 21.0,
+     "cur": "USD",
+     "usd": 21.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 34,
+     "stars": 4.9,
+     "ladder": [
+      [
+       "Bust (no hands included)",
+       20
+      ],
+      [
+       "Half-body (or bust w/ hands)",
+       35
+      ],
+      [
+       "Full-body",
+       47
+      ]
+     ],
+     "extras": [
+      "[Extra Characters] - At least +75% of the base price."
+     ],
+     "includes": "Fully rendered drawing; Prices based on complexity",
+     "addon": false,
+     "pics": 14
+    },
+    {
+     "name": "skeb / surprise me simple style illustration",
+     "kind": "Illustration",
+     "status": "WAITLIST",
+     "price": 21.0,
+     "cur": "USD",
+     "usd": 21.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 4,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Bust - $21+",
+      "Half-body - $37+",
+      "Full-body - $49+",
+      "[Extra Characters] - At least +75% of the base price."
+     ],
+     "includes": "Pay-what-you-like Skeb style commission",
+     "addon": false,
+     "pics": 10
+    },
+    {
+     "name": "digital illustration monochrome",
+     "kind": "Illustration",
+     "status": "WAITLIST",
+     "price": 24.0,
+     "cur": "USD",
+     "usd": 24.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 7,
+     "stars": 5,
+     "ladder": [
+      [
+       "Bust (no hands included)",
+       23
+      ],
+      [
+       "Half-body (or bust w/ hands)",
+       33
+      ],
+      [
+       "Full-body",
+       40
+      ]
+     ],
+     "extras": [
+      "[Extra Characters] - At least +75% of the base price."
+     ],
+     "includes": "Monochrome drawing; Prices based on complexity",
+     "addon": false,
+     "pics": 9
+    },
+    {
+     "name": "digital illustration full colour",
+     "kind": "Illustration",
+     "status": "WAITLIST",
+     "price": 37.0,
+     "cur": "USD",
+     "usd": 37.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 142,
+     "stars": 5,
+     "ladder": [
+      [
+       "Bust (no hands included)",
+       35
+      ],
+      [
+       "Half-body (or bust w/ hands)",
+       47
+      ],
+      [
+       "Full-body",
+       72
+      ]
+     ],
+     "extras": [
+      "[Extra Characters] - At least +75% of the base price."
+     ],
+     "includes": "Fully rendered drawing; Prices based on complexity",
+     "addon": false,
+     "pics": 19,
+     "gallery": [
+      "img/chasikuu-b1.webp",
+      "img/chasikuu-b2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/ad9953ad-22b5-47a2-b2f3-61164f076b48/services/bc4a4154-8980-4adf-941d-283233d46ab8.webp",
+      "https://storage.vgen.co/uploads/ad9953ad-22b5-47a2-b2f3-61164f076b48/verified/MG41A928R9CB/cfe47136-63dc-403b-9e4c-e564077c063a.webp"
+     ]
+    },
+    {
+     "name": "skeb / surprise me digital illustration",
+     "kind": "Illustration",
+     "status": "WAITLIST",
+     "price": 37.0,
+     "cur": "USD",
+     "usd": 37.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 6,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Bust - $35+",
+      "Half-body - $49+",
+      "Full-body - $76+",
+      "[Extra Characters] - At least +75% of the base price."
+     ],
+     "includes": "Pay-what-you-like Skeb style commission",
+     "addon": false,
+     "pics": 7
+    },
+    {
+     "name": "digital illustration landscape (or mostly background)",
+     "kind": "Illustration",
+     "status": "WAITLIST",
+     "price": 84.0,
+     "cur": "USD",
+     "usd": 84.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 5,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "Fully rendered drawing; Prices based on complexity",
+     "addon": false,
+     "pics": 8
+    },
+    {
+     "name": "Custom Inquiry",
+     "kind": "Add-on / fee",
+     "status": "WAITLIST",
+     "price": 0.0,
+     "cur": "USD",
+     "usd": 0.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 2,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "[List of features]; [File deliverables]",
+     "addon": true,
+     "pics": 2
+    },
+    {
+     "name": "revision & additional fees",
+     "kind": "Add-on / fee",
+     "status": "WAITLIST",
+     "price": 2.0,
+     "cur": "USD",
+     "usd": 2.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 2,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "This service is ONLY for client specific revision/additional fees after the initial invoice has been submitted primarily for but not limited to:",
+     "addon": true,
+     "pics": 0
+    }
+   ]
+  },
+  {
+   "user": "Mortt",
+   "name": "MortadelaVencida",
+   "url": "https://vgen.co/Mortt",
+   "status": "WAITLIST",
+   "rating": 5,
+   "reviews": 39,
+   "used": 1,
+   "best": "Expressive Mouth Banner ๋࣭⭑ Perfect for showing off that gorgeous jawline, signature smile, fangs, piercings, or any little detail that makes your character irresistible.",
+   "why": "Did your Bleeh banner (10). Their most ordered piece (19). Waitlist.",
+   "popular": "Expressive Mouth Banner ๋࣭⭑ Perfect for showing off that gorgeous jawline, signature smile, fangs, piercings, or any little detail that makes your character irresistible.",
+   "sale": 30,
+   "saleUntil": "2027-01-01",
+   "from": 59.5,
+   "menu": [
+    {
+     "name": "Expressive Eyes Banner ๋࣭⭑ Perfect for showing off that captivating gaze, lashes, scars & eye details!",
+     "kind": "Banner",
+     "status": "WAITLIST",
+     "price": 85.0,
+     "cur": "USD",
+     "usd": 59.5,
+     "sale": 30,
+     "until": "2027-01-01",
+     "orders": 13,
+     "reviews": 12,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "Give your character a banner of their own",
+     "addon": false,
+     "pics": 9
+    },
+    {
+     "name": "Expressive Mouth Banner ๋࣭⭑ Perfect for showing off that gorgeous jawline, signature smile, fangs, piercings, or any little detail that makes your character irresistible.",
+     "kind": "Banner",
+     "status": "WAITLIST",
+     "price": 85.0,
+     "cur": "USD",
+     "usd": 59.5,
+     "sale": 30,
+     "until": "2027-01-01",
+     "orders": 19,
+     "reviews": 18,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "Give your character a banner of their own",
+     "addon": false,
+     "pics": 14,
+     "gallery": [
+      "img/Mortt-b1.webp",
+      "img/Mortt-b2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/14db97c7-e8c8-443e-8d0b-865fed5413a0/verified/IADFP85MMOLE/cf32e6fd-ad32-49ec-9916-9d7449dfd79b.webp",
+      "https://storage.vgen.co/uploads/14db97c7-e8c8-443e-8d0b-865fed5413a0/verified/XOJMC76LB9E3/28475a58-ccfc-4c1c-ad75-f18448243f18.webp"
+     ]
+    },
+    {
+     "name": "𖦹๋࣭⭑ Premium Photocards ๋࣭⭑ Made to Collect, Gift & Display",
+     "kind": "Illustration",
+     "status": "WAITLIST",
+     "price": 100.0,
+     "cur": "USD",
+     "usd": 70.0,
+     "sale": 30,
+     "until": "2027-01-01",
+     "orders": 3,
+     "reviews": 3,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "High-resolution PNG file; Sketch approval before rendering; Personal use license",
+     "addon": false,
+     "pics": 1
+    },
+    {
+     "name": "Half-body / Full render ๋࣭⭑ When a pretty face just isn’t enough",
+     "kind": "Half body",
+     "status": "WAITLIST",
+     "price": 155.0,
+     "cur": "USD",
+     "usd": 108.5,
+     "sale": 30,
+     "until": "2027-01-01",
+     "orders": 0,
+     "reviews": 1,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Additional character: +100%",
+      "Detailed Background: +50%",
+      "Complex / Cinematic Background: +100%",
+      "Complex Character Design: +70%",
+      "New design character or outfit: +100%",
+      "Commercial use license: +160%"
+     ],
+     "includes": "High-resolution PNG fileSketch approval before renderingPersonal use licenseProgress updates during the process; 『 Details 」; Delivery time 2-3 weeks (depending on complexity",
+     "addon": false,
+     "pics": 7
+    },
+    {
+     "name": "Custom Inquiry",
+     "kind": "Add-on / fee",
+     "status": "OPEN",
+     "price": 0.0,
+     "cur": "USD",
+     "usd": 0.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 0,
+     "stars": 0,
+     "ladder": [],
+     "extras": [],
+     "includes": "",
+     "addon": true,
+     "pics": 0
+    }
+   ]
+  },
+  {
+   "user": "Lavender_artist1",
+   "name": "Brugmancia",
+   "url": "https://vgen.co/Lavender_artist1",
+   "status": "CLOSED",
+   "rating": 5,
+   "reviews": 116,
+   "used": 0,
+   "best": "Bust up",
+   "why": "Bust $20, half $25, full $40 when open. Chibi $15 has 44 reviews.",
+   "popular": "Chibi 𖦹★ (SKEB)",
+   "sale": 0,
+   "saleUntil": null,
+   "from": null,
+   "menu": [
+    {
+     "name": "Chibi 𖦹★ (SKEB)",
+     "kind": "Chibi",
+     "status": "CLOSED",
+     "price": 15.0,
+     "cur": "USD",
+     "usd": 15.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 44,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Additional characters are +100% of the original pricing"
+     ],
+     "includes": "Full body chibi; Comes with a simple bg",
+     "addon": false,
+     "pics": 51,
+     "gallery": [
+      "img/Lavender_artist1-p1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/63b4fb6c-6af6-455c-bf1b-27ac0dff4e5c/verified/M3WFNYSRBOU4/93b99149-7250-4676-bdaa-759bb308e38a.webp"
+     ]
+    },
+    {
+     "name": "Bust up",
+     "kind": "Bust",
+     "status": "CLOSED",
+     "price": 20.0,
+     "cur": "USD",
+     "usd": 20.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 39,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Additional characters are 100%+ of the original price"
+     ],
+     "includes": "Fully rendered bust up; Complex bg 15$",
+     "addon": false,
+     "pics": 32,
+     "gallery": [
+      "img/Lavender_artist1-b1.webp",
+      "img/Lavender_artist1-b2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/63b4fb6c-6af6-455c-bf1b-27ac0dff4e5c/verified/TML4WKRAAKB7/dd0c623a-d15c-4bef-a220-f9485c5a0a18.webp",
+      "https://storage.vgen.co/uploads/63b4fb6c-6af6-455c-bf1b-27ac0dff4e5c/verified/ECM8OILXWYYS/2654a3a8-e072-48fd-b89b-14fced9d49c3.webp"
+     ]
+    },
+    {
+     "name": "half body",
+     "kind": "Half body",
+     "status": "CLOSED",
+     "price": 25.0,
+     "cur": "USD",
+     "usd": 25.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 15,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Additional characters are 100%+ of the original price"
+     ],
+     "includes": "Fully rendered half body; Complex bg 15$",
+     "addon": false,
+     "pics": 12
+    },
+    {
+     "name": "Thigh up/knee up",
+     "kind": "Half body",
+     "status": "CLOSED",
+     "price": 30.0,
+     "cur": "USD",
+     "usd": 30.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 4,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "background  is 15$+ depending on the complexity of the bg"
+     ],
+     "includes": "- white bg and also a free basic color bg; - background  is 15$+ depending on the complexity of the bg",
+     "addon": false,
+     "pics": 7
+    },
+    {
+     "name": "Full body",
+     "kind": "Full body",
+     "status": "CLOSED",
+     "price": 40.0,
+     "cur": "USD",
+     "usd": 40.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 8,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "What's Not Included in the packages:",
+     "addon": false,
+     "pics": 13
+    },
+    {
+     "name": "Character sheet ʚ♡⃛ɞ",
+     "kind": "Ref / design",
+     "status": "CLOSED",
+     "price": 60.0,
+     "cur": "USD",
+     "usd": 60.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 3,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "Fully rendered illustration of your character; (full body + half body); Simple background (somewhat)",
+     "addon": false,
+     "pics": 6
+    },
+    {
+     "name": "Skeb: pay what you want",
+     "kind": "Add-on / fee",
+     "status": "CLOSED",
+     "price": 5.0,
+     "cur": "USD",
+     "usd": 5.0,
+     "sale": 0,
+     "until": null,
+     "orders": 3,
+     "reviews": 3,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Additional characters are accepted (oc x canon, oc x oc etc) but +50% extra"
+     ],
+     "includes": "Can range from a bust to full body (or chibis); Can range from clean sketch  to full render; Depending on how much you pay, the higher the price the more detailed it becomes",
+     "addon": true,
+     "pics": 7
+    }
+   ]
+  },
+  {
+   "user": "SpacialMango",
+   "name": "SpacialMango",
+   "url": "https://vgen.co/SpacialMango",
+   "status": "WAITLIST",
+   "rating": 5,
+   "reviews": 82,
+   "used": 0,
+   "best": "Fullbody",
+   "why": "Full body for $25 (flat colours, +$5 for shading). Cheapest full body around when the waitlist opens.",
+   "popular": "Fullbody",
+   "sale": 0,
+   "saleUntil": null,
+   "from": 15.0,
+   "menu": [
+    {
+     "name": "Headshot",
+     "kind": "Headshot",
+     "status": "WAITLIST",
+     "price": 15.0,
+     "cur": "USD",
+     "usd": 15.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 26,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Backgrounds range from $3-15 usd",
+      "Objects or animals are $3-10 each",
+      "Rendered coloring $5 (If the render option is not added, the drawing will be delivered in flat colors only.)"
+     ],
+     "includes": "2048x2048 px Headshot icon of your character of choice.; Free simple background, any other is charged.",
+     "addon": false,
+     "pics": 20
+    },
+    {
+     "name": "Halfbody",
+     "kind": "Half body",
+     "status": "WAITLIST",
+     "price": 20.0,
+     "cur": "USD",
+     "usd": 20.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 24,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Backgrounds range from $3-15 usd",
+      "Objects or animals are $3-10 each, price may vary."
+     ],
+     "includes": "Halfbody colored illustration of your character of choice.; Free simple background, any other is charged.",
+     "addon": false,
+     "pics": 16
+    },
+    {
+     "name": "Fullbody",
+     "kind": "Full body",
+     "status": "WAITLIST",
+     "price": 25.0,
+     "cur": "USD",
+     "usd": 25.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 32,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Backgrounds range from $3-15 usd",
+      "Objects or animals are $3-10 each, price may vary."
+     ],
+     "includes": "Fullbody colored illustration of your character of choice.; Free simple background, any other is charged.",
+     "addon": false,
+     "pics": 17,
+     "gallery": [
+      "img/SpacialMango-b1.webp",
+      "img/SpacialMango-b2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/79fcf03e-4e54-4599-baac-54c23f8f7a73/verified/XIAIJEQSDLDX/298c54d4-c962-492c-993c-d3fcd8265067.webp",
+      "https://storage.vgen.co/uploads/79fcf03e-4e54-4599-baac-54c23f8f7a73/verified/GS6UVR9H57M6/d725f70a-a8e2-4682-be73-782f5b451444.webp"
+     ]
+    },
+    {
+     "name": "Custom Inquiry",
+     "kind": "Add-on / fee",
+     "status": "OPEN",
+     "price": 0.0,
+     "cur": "USD",
+     "usd": 0.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 0,
+     "stars": 0,
+     "ladder": [],
+     "extras": [],
+     "includes": "",
+     "addon": true,
+     "pics": 0
+    }
+   ]
+  },
+  {
+   "user": "keuyww",
+   "name": "keuyww",
+   "url": "https://vgen.co/keuyww",
+   "status": "WAITLIST",
+   "rating": 5,
+   "reviews": 67,
+   "used": 0,
+   "best": "꒰ Surprise me ꒱ Icon",
+   "why": "$20 surprise icon, their most ordered (24).",
+   "popular": "꒰ Surprise me ꒱ Icon",
+   "sale": 0,
+   "saleUntil": null,
+   "from": 20.0,
+   "menu": [
+    {
+     "name": "꒰ Surprise me ꒱ Icon",
+     "kind": "Headshot",
+     "status": "WAITLIST",
+     "price": 20.0,
+     "cur": "USD",
+     "usd": 20.0,
+     "sale": 0,
+     "until": null,
+     "orders": 24,
+     "reviews": 24,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "+1 character on the same canvas +100%"
+     ],
+     "includes": "— Headshot art of your character on a simple pattern background with small decorations fitting of the theme of your character. ( different decor may be requested ); — Done on a 300",
+     "addon": false,
+     "pics": 8,
+     "gallery": [
+      "img/keuyww-b1.webp",
+      "img/keuyww-b2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/c8a44123-f196-4b34-bf38-722ddbc30e3e/services/24768e27-7bdc-4e26-bdcb-728a8963e305.webp",
+      "https://storage.vgen.co/uploads/c8a44123-f196-4b34-bf38-722ddbc30e3e/verified/V38VK99QDFGL/9c033019-6c42-44e0-ad38-d4d38175f64c.webp"
+     ]
+    },
+    {
+     "name": "꒰ Surprise me ꒱ Chibi",
+     "kind": "Chibi",
+     "status": "WAITLIST",
+     "price": 30.0,
+     "cur": "USD",
+     "usd": 30.0,
+     "sale": 0,
+     "until": null,
+     "orders": 14,
+     "reviews": 13,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "+1 character on the same canvas +100%"
+     ],
+     "includes": "— Fullbody chibi art of your character on a transparent background with small decorations fitting of the theme of your character. ( different decor may be requested ); — Done on a ",
+     "addon": false,
+     "pics": 10
+    },
+    {
+     "name": "Halfbody",
+     "kind": "Half body",
+     "status": "WAITLIST",
+     "price": 30.0,
+     "cur": "USD",
+     "usd": 30.0,
+     "sale": 0,
+     "until": null,
+     "orders": 4,
+     "reviews": 3,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "+1 character on the same canvas +100%"
+     ],
+     "includes": "— Halfbody art of your character on a simple pattern background with small decorations fitting of the theme of your character. ( different decor may be requested ); — Done on a 250",
+     "addon": false,
+     "pics": 6
+    },
+    {
+     "name": "Fullbody",
+     "kind": "Full body",
+     "status": "WAITLIST",
+     "price": 45.0,
+     "cur": "USD",
+     "usd": 45.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 1,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "+1 character on the same canvas +100%"
+     ],
+     "includes": "— Fullbody art of your character on a simple pattern background with small decorations fitting of the theme of your character. ( different decor may be requested ); — Done on a 200",
+     "addon": false,
+     "pics": 9
+    },
+    {
+     "name": "On-base Chibi Custom Design",
+     "kind": "Ref / design",
+     "status": "WAITLIST",
+     "price": 70.0,
+     "cur": "USD",
+     "usd": 70.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 0,
+     "stars": 0,
+     "ladder": [],
+     "extras": [],
+     "includes": "— An on-base custom design on a transparent background.; — Done on a 2500 x 2500 canvas, however, a specific size may be requested.",
+     "addon": false,
+     "pics": 5
+    },
+    {
+     "name": "Custom Design",
+     "kind": "Ref / design",
+     "status": "WAITLIST",
+     "price": 130.0,
+     "cur": "USD",
+     "usd": 130.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 0,
+     "stars": 0,
+     "ladder": [],
+     "extras": [],
+     "includes": "— An off-base custom design on a plain background as well as a transparent version.; — Both shaded and flat colored versions if shading add-on is purchased.",
+     "addon": false,
+     "pics": 7
+    },
+    {
+     "name": "꒰ Surprise me ꒱ Colored doodle",
+     "kind": "Sketch",
+     "status": "CLOSED",
+     "price": 12.0,
+     "cur": "USD",
+     "usd": 12.0,
+     "sale": 0,
+     "until": null,
+     "orders": 8,
+     "reviews": 8,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "— Sketchy doodle bust art of your character on a simple pattern background with small decorations.; — Done on a 3000 x 3000 canvas, however, a specific size may be requested.",
+     "addon": false,
+     "pics": 5
+    },
+    {
+     "name": "꒰ YCH ꒱ Animated Icons",
+     "kind": "Headshot",
+     "status": "CLOSED",
+     "price": 40.0,
+     "cur": "USD",
+     "usd": 40.0,
+     "sale": 0,
+     "until": null,
+     "orders": 11,
+     "reviews": 11,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "— Animated icon of your character on a base with a simple background with small decorations fitting of the theme of your character. ( different decor may be requested ); — Finished",
+     "addon": false,
+     "pics": 0
+    },
+    {
+     "name": "꒰ YCH ꒱ Box Chibis",
+     "kind": "Chibi",
+     "status": "CLOSED",
+     "price": 60.0,
+     "cur": "USD",
+     "usd": 60.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 2,
+     "stars": 5,
+     "ladder": [],
+     "extras": [],
+     "includes": "— Animated fullbody box chibi of your character on a base with a simple animated pattern background and small decorations fitting of the theme of your character.; — Finished produc",
+     "addon": false,
+     "pics": 0
+    }
+   ]
+  },
+  {
+   "user": "luvcat",
+   "name": "luvcat",
+   "url": "https://vgen.co/luvcat",
+   "status": "WAITLIST",
+   "rating": 5,
+   "reviews": 31,
+   "used": 0,
+   "best": "SKEB Rendered",
+   "why": "$15 rendered piece, artist picks the idea. Everything else is closed.",
+   "popular": "Messy Render Illustration",
+   "sale": 0,
+   "saleUntil": null,
+   "from": 15.0,
+   "menu": [
+    {
+     "name": "SKEB Rendered",
+     "kind": "Illustration",
+     "status": "WAITLIST",
+     "price": 15.0,
+     "cur": "USD",
+     "usd": 15.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 3,
+     "stars": 5,
+     "ladder": [
+      [
+       "Simple Background",
+       5
+      ],
+      [
+       "Fully Detailed Background",
+       20
+      ]
+     ],
+     "extras": [
+      "Simple Background $5",
+      "Detailed Background $15",
+      "Fully Detailed Background $20"
+     ],
+     "includes": "ᰔ x1 un-watermarked file, with choice of Shot [JPEG file]",
+     "addon": false,
+     "pics": 4,
+     "gallery": [
+      "img/luvcat-b1.webp",
+      "img/luvcat-b2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/e9643cae-ea7b-4e2d-8ac8-985f96bded44/services/60617f4e-3a12-4d40-b340-7d38159c4c00.webp",
+      "https://storage.vgen.co/uploads/e9643cae-ea7b-4e2d-8ac8-985f96bded44/verified/UGQSC8DB3OS3/9e2f9650-a76a-4868-8f28-e80a4b5cb40a.webp"
+     ]
+    },
+    {
+     "name": "Sketches",
+     "kind": "Sketch",
+     "status": "CLOSED",
+     "price": 5.0,
+     "cur": "USD",
+     "usd": 5.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 1,
+     "stars": 5,
+     "ladder": [
+      [
+       "Simple Background",
+       5
+      ]
+     ],
+     "extras": [
+      "Simple Background $5",
+      "Detailed Background $15"
+     ],
+     "includes": "ᰔ x1 un-watermarked file, with choice of Sketch [PNG file]",
+     "addon": false,
+     "pics": 3
+    },
+    {
+     "name": "Chibi",
+     "kind": "Chibi",
+     "status": "CLOSED",
+     "price": 15.0,
+     "cur": "USD",
+     "usd": 15.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 0,
+     "stars": 0,
+     "ladder": [
+      [
+       "Simple Background",
+       5
+      ]
+     ],
+     "extras": [
+      "Simple Background $5",
+      "Detailed Background $15"
+     ],
+     "includes": "ᰔ x1 un-watermarked file, with choice of Chibi style [JPEG file]",
+     "addon": false,
+     "pics": 4
+    },
+    {
+     "name": "Eye Banner",
+     "kind": "Banner",
+     "status": "CLOSED",
+     "price": 15.0,
+     "cur": "USD",
+     "usd": 15.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 0,
+     "stars": 0,
+     "ladder": [],
+     "extras": [
+      "Fully Rendered +$10",
+      "Extra Eye Details +$5"
+     ],
+     "includes": "ᰔ x1 un-watermarked file, with choice of Shot [PNG file]",
+     "addon": false,
+     "pics": 4
+    },
+    {
+     "name": "Messy Render Illustration",
+     "kind": "Illustration",
+     "status": "CLOSED",
+     "price": 20.0,
+     "cur": "USD",
+     "usd": 20.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 7,
+     "stars": 5,
+     "ladder": [
+      [
+       "Simple Background",
+       5
+      ],
+      [
+       "Fully Detailed Background",
+       20
+      ]
+     ],
+     "extras": [
+      "Simple Background $5",
+      "Detailed Background $15",
+      "Fully Detailed Background $20"
+     ],
+     "includes": "ᰔ x1 un-watermarked file, with choice of Shot [PNG file]",
+     "addon": false,
+     "pics": 3,
+     "gallery": [
+      "img/luvcat-p1.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/e9643cae-ea7b-4e2d-8ac8-985f96bded44/services/769c0588-6bb8-48eb-a99c-4208c60f68b1.webp"
+     ]
+    },
+    {
+     "name": "Character Sheet",
+     "kind": "Ref / design",
+     "status": "CLOSED",
+     "price": 20.0,
+     "cur": "USD",
+     "usd": 20.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 1,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "+$10 Chibi",
+      "+$20 Full Render"
+     ],
+     "includes": "ᰔ x1 un-watermarked file, with choice of Shot [PNG file]",
+     "addon": false,
+     "pics": 4
+    },
+    {
+     "name": "Full Rendered Illustration",
+     "kind": "Illustration",
+     "status": "CLOSED",
+     "price": 30.0,
+     "cur": "USD",
+     "usd": 30.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 4,
+     "stars": 5,
+     "ladder": [
+      [
+       "Simple Background",
+       5
+      ],
+      [
+       "Full Detail Background",
+       20
+      ]
+     ],
+     "extras": [
+      "Simple Background $5",
+      "Detailed Background $15",
+      "Full Detail Background $20"
+     ],
+     "includes": "ᰔ x1 un-watermarked file, with choice of Shot [PNG file]",
+     "addon": false,
+     "pics": 9
+    },
+    {
+     "name": "Custom Inquiry",
+     "kind": "Add-on / fee",
+     "status": "WAITLIST",
+     "price": 0.0,
+     "cur": "USD",
+     "usd": 0.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 0,
+     "stars": 0,
+     "ladder": [],
+     "extras": [],
+     "includes": "ᰔ it could be Pokemons, Cats, Vtuber model, PNGtuber model, anything!",
+     "addon": true,
+     "pics": 1
+    }
+   ]
+  },
+  {
+   "user": "dviinq_",
+   "name": "viina",
+   "url": "https://vgen.co/dviinq_",
+   "status": "WAITLIST",
+   "rating": 5,
+   "reviews": 48,
+   "used": 0,
+   "best": "[SKEB] RENDERED SKETCH",
+   "why": "Rendered sketch headshot $12 / half $22 / thigh up $30 when open.",
+   "popular": "[SKEB] RENDERED SKETCH",
+   "sale": 0,
+   "saleUntil": null,
+   "from": 6.0,
+   "menu": [
+    {
+     "name": "Chonk Chibi | Style B .✦ ݁˖",
+     "kind": "Chibi",
+     "status": "WAITLIST",
+     "price": 6.0,
+     "cur": "USD",
+     "usd": 6.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 5,
+     "stars": 5,
+     "ladder": [
+      [
+       "Head",
+       6
+      ],
+      [
+       "Half Body",
+       10
+      ],
+      [
+       "Full Body",
+       15
+      ]
+     ],
+     "extras": [
+      "Additional Character (per head) +$6 (Maximum of 2 additional)",
+      "Simple Natural Backgrounds +$12",
+      "For Commercial use (Streaming) +50% fixed price",
+      "For Commercial use (Merchandise) +100% fixed price"
+     ],
+     "includes": "White simple sfx background; Canvas px size is 2000x2000, and 300 dpi; Character Chibi illustration.",
+     "addon": false,
+     "pics": 4
+    },
+    {
+     "name": "Chonk Chibi | Style A .✦ ݁˖",
+     "kind": "Chibi",
+     "status": "CLOSED",
+     "price": 7.0,
+     "cur": "USD",
+     "usd": 7.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 0,
+     "stars": 0,
+     "ladder": [],
+     "extras": [
+      "Additional Character (per head) +$6 (Maximum of 2 additional)",
+      "For Commercial use (Streaming) +50% fixed price",
+      "For Commercial use (Merchandise) +100% fixed price"
+     ],
+     "includes": "Simple Background; Canvas px size is 2000x2000, and 300 dpi; Character Chibi illustration.",
+     "addon": false,
+     "pics": 2
+    },
+    {
+     "name": "[SKEB] RENDERED SKETCH",
+     "kind": "Sketch",
+     "status": "CLOSED",
+     "price": 12.0,
+     "cur": "USD",
+     "usd": 12.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 33,
+     "stars": 5,
+     "ladder": [
+      [
+       "Headshot",
+       12
+      ],
+      [
+       "Half Body",
+       22
+      ],
+      [
+       "Thigh Up",
+       30
+      ]
+     ],
+     "extras": [
+      "Additional character/s adds 50%"
+     ],
+     "includes": "Fully Rendered Sketch; With a FREE COLORED ICON chibi version per character (Can be sized up $6-$10).; PNG",
+     "addon": false,
+     "pics": 10,
+     "gallery": [
+      "img/dviinq_-b1.webp",
+      "img/dviinq_-b2.webp"
+     ],
+     "remote": [
+      "https://storage.vgen.co/uploads/ed41fda0-ab8c-48bf-bb88-8f334a2df7ca/verified/5TWM7XPDD1YS/2e769459-6fa0-4d1a-a661-5d6b36d825a9.webp",
+      "https://storage.vgen.co/uploads/ed41fda0-ab8c-48bf-bb88-8f334a2df7ca/services/5393fe52-5fbe-48fd-b1e9-9242d7d68630.webp"
+     ]
+    },
+    {
+     "name": "YCH || Chonky Chibi Poke",
+     "kind": "Chibi",
+     "status": "CLOSED",
+     "price": 12.0,
+     "cur": "USD",
+     "usd": 12.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 2,
+     "stars": 5,
+     "ladder": [],
+     "extras": [
+      "Monetized Content +50%"
+     ],
+     "includes": "Duo Full Body and Colored Chibi PNG",
+     "addon": false,
+     "pics": 7
+    },
+    {
+     "name": "RENDERED SKETCH",
+     "kind": "Sketch",
+     "status": "CLOSED",
+     "price": 20.0,
+     "cur": "USD",
+     "usd": 20.0,
+     "sale": 0,
+     "until": null,
+     "orders": 0,
+     "reviews": 1,
+     "stars": 5,
+     "ladder": [
+      [
+       "Icon / Bust",
+       20
+      ],
+      [
+       "Half Body",
+       30
+      ],
+      [
+       "Thigh Up",
+       38
+      ]
+     ],
+     "extras": [
+      "Additional character/s adds 50%"
+     ],
+     "includes": "Fully Rendered Sketch; With a FREE COLORED ICON chibi version per character (Can be sized up $6-$10).; PNG",
+     "addon": false,
+     "pics": 3
+    }
+   ]
+  }
+ ]
+}
