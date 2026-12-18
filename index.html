@@ -9,19 +9,26 @@
 <meta property="og:description" content="Simurgh the trickster cat, and Commission Picks.">
 <meta property="og:image" content="https://clemenstime.github.io/simurgh/art/15-night-meadow.webp">
 <meta name="theme-color" content="#191724">
+<script>(()=>{const h=new Date().getHours();document.documentElement.dataset.sky=localStorage.getItem("sky")||(h>=7&&h<19?"day":"night")})()</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 /* Palette "Midnight rose" (built on Rosé Pine, rosepinetheme.com):
    night #191724 · plum #1f1d2e · line #26233a · moon #e0def4 · mist #908caa
    rose #eb6f92 · iris #c4a7e7 · blush #ebbcba · gold #f6c177 */
-:root{--night:#191724;--plum:#1f1d2e;--line:#26233a;--moon:#e0def4;--mist:#908caa;--rose:#eb6f92;--iris:#c4a7e7;--blush:#ebbcba;--gold:#f6c177;
+:root{--night:#191724;--plum:#1f1d2e;--line:#2c2842;--moon:#e0def4;--mist:#9d99b8;--rose:#f6a5bd;--dot:#eb6f92;--iris:#c4a7e7;--blush:#ebbcba;--gold:#f6c177;
+  --band:#1f1d2e99;--card:linear-gradient(160deg,#2a2640,#1f1d2e);--ring:#3a3654;--soon:#5f5a7a;
+  --glow:radial-gradient(70vw 60vh at 88% -12%,#eb6f9240,#0000 65%),radial-gradient(55vw 55vh at -10% 100%,#c4a7e730,#0000 65%),radial-gradient(60vw 40vh at 50% 60%,#3b1f4a55,#0000 70%),linear-gradient(180deg,#1b1828,#191724 40%,#160f22);
   --hd:"Bodoni Moda",Didot,Georgia,serif;--ui:"Jost",system-ui,sans-serif}
+/* Daytime: same family, turned up to a pastel sky (sunrise peach, blush, lilac) */
+:root[data-sky="day"]{--night:#fbeef2;--plum:#f6e1ea;--line:#ebcfdc;--moon:#2a1f3d;--mist:#6f5f80;--rose:#e2779c;--dot:#e2779c;--iris:#9a7fd0;--blush:#b85a80;--gold:#c9851c;
+  --band:#ffffff8c;--card:linear-gradient(160deg,#fff6f9,#f9e4ee);--ring:#e3c4d3;--soon:#c4aebe;color-scheme:light;
+  --glow:radial-gradient(70vw 60vh at 90% -10%,#ffd2b4cc,#0000 65%),radial-gradient(60vw 60vh at -10% 100%,#d9c9ffcc,#0000 65%),radial-gradient(50vw 40vh at 55% 45%,#ffc6dbaa,#0000 70%),linear-gradient(180deg,#fff3ee,#fbeef2 45%,#f3e8fb)}
 *{box-sizing:border-box;min-width:0}
 html{color-scheme:dark}
-body{margin:0;min-height:100svh;background:var(--night);color:var(--moon);font:300 17px/1.55 var(--ui);overflow-x:clip;display:flex;flex-direction:column}
+body{margin:0;min-height:100svh;background:var(--night);transition:background .6s,color .6s;color:var(--moon);font:300 17px/1.55 var(--ui);overflow-x:clip;display:flex;flex-direction:column}
 body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
-  background:radial-gradient(70vw 60vh at 88% -12%,#eb6f9238,#0000 65%),radial-gradient(60vw 60vh at -10% 105%,#c4a7e726,#0000 65%)}
+  background:var(--glow);transition:background .6s}
 body::after{content:"";position:fixed;inset:-50%;z-index:50;pointer-events:none;opacity:.07;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   animation:grain 1.2s steps(6) infinite}
@@ -32,19 +39,22 @@ a{color:inherit;text-decoration:none}
 
 .top{display:flex;justify-content:space-between;align-items:center;padding:26px 0 0;font:500 12px/1 var(--ui);letter-spacing:.22em;text-transform:uppercase;color:var(--mist)}
 .top b{font-weight:500;color:var(--blush)}
+.sky{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;border:1px solid var(--line);font:500 12px/1 var(--ui);letter-spacing:.18em;text-transform:uppercase;color:var(--blush)}
+.sky:hover{border-color:var(--rose)}
+.sky i{font-style:normal;font-size:14px;letter-spacing:0}
 .top .star{color:var(--gold);margin-right:8px}
 
 header{padding:clamp(36px,7vw,90px) 0 clamp(18px,3vw,30px)}
 h1{margin:0;font:italic 500 clamp(96px,21vw,330px)/.8 var(--hd);font-variation-settings:"opsz" 96;letter-spacing:-.045em;color:var(--moon);white-space:nowrap}
 h1 .l{display:inline-block;animation:up 1.1s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*55ms)}
-h1 .dot{color:var(--rose);font-style:normal}
+h1 .dot{color:var(--dot);font-style:normal}
 @keyframes up{from{opacity:0;transform:translateY(.35em) rotate(4deg)}to{opacity:1;transform:none}}
 .sub{margin-top:clamp(18px,2.5vw,28px);animation:fade 1s .5s both}
 .sub p{margin:0;max-width:36ch;font-size:clamp(17px,1.6vw,20px);color:var(--mist)}
 .sub p em{font:italic 500 1.12em var(--hd);color:var(--blush)}
 @keyframes fade{from{opacity:0}to{opacity:1}}
 
-.band{margin:clamp(26px,4vw,44px) 0 0;border-block:1px solid var(--line);overflow:hidden;padding:14px 0;background:#1f1d2e80}
+.band{margin:clamp(26px,4vw,44px) 0 0;border-block:1px solid var(--line);overflow:hidden;padding:14px 0;background:var(--band)}
 .track{display:flex;width:max-content;animation:slide 38s linear infinite}
 .track span{display:inline-flex;align-items:center;gap:22px;padding-right:22px;white-space:nowrap;font:italic 400 clamp(22px,2.6vw,32px)/1 var(--hd);color:var(--blush)}
 .track span i{font:500 12px/1 var(--ui);font-style:normal;letter-spacing:.22em;text-transform:uppercase;color:var(--mist)}
@@ -60,22 +70,25 @@ main{padding:clamp(30px,5vw,60px) 0 40px;display:grid;grid-template-columns:minm
 .row h2 em{color:var(--rose)}
 .row .d{display:block;margin-top:8px;font-size:15px;color:var(--mist)}
 .row .tag{display:flex;flex-direction:column;align-items:flex-end;gap:10px;text-align:right;font:500 12px/1.2 var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--mist)}
-.row .arr{width:46px;height:46px;border-radius:50%;border:1px solid #3a3654;display:grid;place-items:center;font-size:18px;letter-spacing:0;color:var(--moon);transition:background .3s,border-color .3s,transform .35s}
+.row .arr{width:46px;height:46px;border-radius:50%;border:1px solid var(--ring);display:grid;place-items:center;font-size:18px;letter-spacing:0;color:var(--moon);transition:background .3s,border-color .3s,transform .35s}
 .row .mini{display:none}
 .list:hover .row:not(:hover){opacity:.32}
 .row:hover h2{color:var(--blush);transform:translateX(10px)}
-.row:hover .arr{background:var(--rose);border-color:var(--rose);color:var(--night);transform:rotate(-45deg)}
-.row.soon h2{color:#5f5a7a;font-style:italic}
+.row:hover .arr{background:var(--rose);border-color:var(--rose);color:#191724;transform:rotate(-45deg)}
+.row.soon h2{color:var(--soon);font-style:italic}
 .live b{color:var(--gold);font-weight:500}
 
-.peek{position:fixed;left:0;top:0;width:300px;height:380px;border-radius:14px;overflow:hidden;pointer-events:none;z-index:40;opacity:0;transition:opacity .3s;box-shadow:0 30px 70px #0009;border:1px solid #ffffff1a;background:var(--plum)}
+.peek{position:fixed;left:0;top:0;width:360px;height:260px;border-radius:14px;overflow:hidden;pointer-events:none;z-index:40;opacity:0;transition:opacity .3s;box-shadow:0 30px 70px #0009;border:1px solid #ffffff1a;background:var(--plum)}
 .peek.on{opacity:1}
 .peek [data-k]{position:absolute;inset:0;opacity:0;transition:opacity .3s}
 .peek [data-k].on{opacity:1}
-.peek img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
-.peek .grid{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr}
+.peek .pic{position:absolute;inset:0;display:grid;place-items:center;overflow:hidden}
+.peek .pic::before{content:"";position:absolute;inset:-20px;background:var(--bg) center/cover;filter:blur(18px) brightness(.7);transform:scale(1.1)}
+.peek .pic img{position:relative;max-width:100%;max-height:100%;object-fit:contain;display:block}
+.peek .grid{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:2px}
+.peek .grid .pic{position:relative;inset:auto}
 
-.rec{position:sticky;top:24px;background:linear-gradient(160deg,#26233a,#1f1d2e);border:1px solid #2f2b47;border-radius:22px;padding:22px}
+.rec{position:sticky;top:24px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px}
 .rec .lbl{display:flex;align-items:center;gap:8px}
 .rec .lbl::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--rose);box-shadow:0 0 0 4px #eb6f9230;animation:pulse 2s infinite}
 @keyframes pulse{50%{box-shadow:0 0 0 7px #eb6f9210}}
@@ -84,7 +97,7 @@ main{padding:clamp(30px,5vw,60px) 0 40px;display:grid;grid-template-columns:minm
   background:radial-gradient(circle,var(--rose) 0 15%,#191724 15.5% 17%,transparent 17.5%),repeating-radial-gradient(circle,#141220 0 2px,#1d1a2b 2px 3px);
   box-shadow:0 18px 40px #000a,inset 0 0 0 1px #ffffff10;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
 .disc::after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 30deg,#fff0 0 20%,#ffffff14 25%,#fff0 32% 70%,#ffffff10 75%,#fff0 82%)}
-.disc span{position:absolute;inset:0;display:grid;place-items:center;font:italic 600 15px var(--hd);color:var(--night)}
+.disc span{position:absolute;inset:0;display:grid;place-items:center;font:italic 600 15px var(--hd);color:#191724}
 .rec:hover .disc{transform:scale(1.04)}
 .rec.playing .disc{animation:spin 1.8s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -94,7 +107,10 @@ main{padding:clamp(30px,5vw,60px) 0 40px;display:grid;grid-template-columns:minm
 .song b{display:block;font:italic 600 28px/1.05 var(--hd);color:var(--moon)}
 .song span{font-size:15px;color:var(--mist)}
 .play{margin-top:16px;width:100%;display:flex;justify-content:center;align-items:center;gap:10px;padding:13px;border-radius:999px;border:1px solid var(--rose);background:transparent;color:var(--moon);font:500 14px/1 var(--ui);letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:background .3s,color .3s}
-.play:hover,.rec.playing .play{background:var(--rose);color:var(--night)}
+.play:hover,.rec.playing .play{background:var(--rose);color:#191724}
+.embed{margin-top:14px;display:none}
+.rec.playing .embed{display:block}
+.embed iframe{display:block;width:100%;height:80px;border:0;border-radius:12px}
 
 footer{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:26px 0 34px;border-top:1px solid var(--line);font-size:13px;color:var(--mist)}
 .sw{display:flex;gap:6px}
@@ -105,7 +121,7 @@ footer{margin-top:auto;display:flex;justify-content:space-between;align-items:ce
   .rec{position:static}
   .row{grid-template-columns:minmax(0,1fr) auto;gap:14px}
   .row .n,.row .tag{display:none}
-  .row .mini{display:block;width:64px;height:64px;border-radius:12px;object-fit:cover}
+  .row .mini{display:block;width:64px;height:64px;border-radius:12px;object-fit:contain;object-position:center;background:var(--plum)}
 }
 @media (hover:none){.peek{display:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -113,7 +129,7 @@ footer{margin-top:auto;display:flex;justify-content:space-between;align-items:ce
 </head>
 <body>
 <div class="wrap">
-  <div class="top"><span><span class="star">✦</span>Clemen's place</span><b id="clock">night shift</b></div>
+  <div class="top"><span><span class="star">✦</span>Clemen's place</span><button class="sky" id="sky" type="button"><i id="skyI">☾</i><span id="skyT">Night</span></button></div>
   <header>
     <h1 aria-label="Clemen"><span aria-hidden="true" id="name">Clemen</span></h1>
     <div class="sub"><p>A small corner for my OC <em>Simurgh</em>, the artists I'd commission next, and whatever I build after.</p></div>
@@ -149,9 +165,10 @@ footer{margin-top:auto;display:flex;justify-content:space-between;align-items:ce
 
     <aside class="rec" id="rec">
       <p class="lbl">Now spinning</p>
-      <div class="sleeve"><button class="disc" id="disc" type="button" aria-label="Play wlcm home by Kura"><span>K</span></button><i class="arm"></i></div>
-      <div class="song"><b>wlcm home</b><span>Kura · from my playlist</span></div>
+      <div class="sleeve"><button class="disc" id="disc" type="button" aria-label="Play Tonight by PinkPantheress"><span>P</span></button><i class="arm"></i></div>
+      <div class="song"><b>Tonight</b><span>PinkPantheress · from my playlist</span></div>
       <button class="play" id="play" type="button">▶ Play</button>
+      <div class="embed" id="embed"></div>
     </aside>
   </main>
 </div>
@@ -162,18 +179,27 @@ footer{margin-top:auto;display:flex;justify-content:space-between;align-items:ce
 </footer></div>
 
 <div class="peek" id="peek" aria-hidden="true">
-  <div data-k="sim"><img src="simurgh/art/15-night-meadow.webp" alt=""></div>
+  <div data-k="sim" class="pic" style="--bg:url(simurgh/art/15-night-meadow.webp)"><img src="simurgh/art/15-night-meadow.webp" alt=""></div>
   <div data-k="cp" class="grid" id="cpGrid"></div>
 </div>
 
 <script>
 document.getElementById("name").innerHTML = [..."Clemen"].map((c, i) => `<span class="l" style="--i:${i}">${c}</span>`).join("") + `<span class="l dot" style="--i:6">.</span>`;
 
-const bit = `<span><i>Now playing</i> wlcm home <b>✦</b> Kura <b>✦</b> <i>Simurgh</i> trickster cat <b>✦</b> <i>Commission Picks</i> best deals first <b>✦</b></span>`;
+const bit = `<span><i>Now playing</i> Tonight <b>✦</b> PinkPantheress <b>✦</b> <i>Simurgh</i> trickster cat <b>✦</b> <i>Commission Picks</i> best deals first <b>✦</b></span>`;
 document.getElementById("track").innerHTML = bit.repeat(4);
 
-const h = new Date().getHours();
-document.getElementById("clock").textContent = h < 5 ? "up way too late" : h < 12 ? "good morning" : h < 18 ? "afternoon" : "night shift";
+// day / night sky: follows the clock, or your own pick
+const hr = new Date().getHours();
+let sky = localStorage.getItem("sky") || (hr >= 7 && hr < 19 ? "day" : "night");
+function setSky(v) {
+  sky = v; document.documentElement.dataset.sky = v;
+  document.getElementById("skyI").textContent = v === "day" ? "☀" : "☾";
+  document.getElementById("skyT").textContent = v === "day" ? "Day" : "Night";
+  document.querySelector('meta[name="theme-color"]').content = v === "day" ? "#fbeef2" : "#191724";
+}
+setSky(sky);
+document.getElementById("sky").onclick = () => { setSky(sky === "day" ? "night" : "day"); localStorage.setItem("sky", sky); };
 
 // hover picture that follows the cursor
 const peek = document.getElementById("peek");
@@ -195,20 +221,21 @@ fetch("commissions/data.json").then(r => r.json()).then(d => {
   const open = d.artists.filter(a => a.status === "OPEN");
   document.getElementById("live").innerHTML = `<b>${open.length}</b> artists open · <b>${d.artists.filter(a => a.sale).length}</b> on sale right now`;
   const pics = open.map(a => (a.menu.find(m => m.name === a.best) || {}).remote?.[0]).filter(Boolean).slice(0, 4);
-  document.getElementById("cpGrid").innerHTML = pics.map(p => `<img src="${esc(p)}" alt="" loading="lazy">`).join("");
+  document.getElementById("cpGrid").innerHTML = pics.map(p => `<div class="pic" style="--bg:url(&quot;${esc(p)}&quot;)"><img src="${esc(p)}" alt="" loading="lazy"></div>`).join("");
   if (pics[0]) { const m = document.getElementById("cpMini"); m.src = pics[0]; m.hidden = false; }
 }).catch(() => {});
 
-// record: plays through the dock's Spotify player
+// record: opens Spotify's own player inside the card
 const rec = document.getElementById("rec");
 function play() {
-  document.querySelector(".cdock .disc")?.click();
+  const box = document.getElementById("embed");
+  if (!box.firstChild && window.cSong) box.appendChild(window.cSong.embed());
   rec.classList.toggle("playing");
   document.getElementById("play").textContent = rec.classList.contains("playing") ? "❚❚ Playing" : "▶ Play";
 }
 document.getElementById("disc").onclick = play;
 document.getElementById("play").onclick = play;
 </script>
-<script src="/site.js" data-page="home" data-track="2cMdapfTy53lhtfdFQGMIm" data-song="wlcm home" data-artist="Kura" defer></script>
+<script src="/site.js" data-page="home" data-track="2s6Jh6GmDhAOsSMII07fVs" data-song="Tonight" data-artist="PinkPantheress" defer></script>
 </body>
 </html>
