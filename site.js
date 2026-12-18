@@ -40,6 +40,7 @@
   .csong i{flex:none;width:26px;height:26px;border-radius:50%;background:radial-gradient(circle,#f6a5bd 0 18%,#191724 19% 24%,#2a2640 25% 100%);box-shadow:inset 0 0 0 2px rgba(255,255,255,.22)}
   .csong.on i{animation:cspin 2.4s linear infinite}
   .csong span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .csong.mini span{display:none}.csong.mini{padding:0 8px}
   @keyframes cspin{to{transform:rotate(360deg)}}
   .cmusic{position:fixed;top:calc(max(14px,env(safe-area-inset-top)) + 52px);right:14px;z-index:9999;width:min(340px,calc(100vw - 28px));
     padding:10px;border-radius:18px;background:rgba(25,23,36,.96);border:1px solid rgba(255,255,255,.14);
@@ -279,9 +280,12 @@
   const slot = document.createElement("div"); box.append(slot, slider());
   document.body.append(btn, box);
   window.cSong.onChange(on => btn.classList.toggle("on", on));
+  // once you scroll, the song button shrinks to just the record so it doesn't cover sticky bars (filters, menus)
+  const mini = () => btn.classList.toggle("mini", scrollY > 120 && !box.classList.contains("open"));
+  addEventListener("scroll", mini, {passive: true}); mini();
   btn.onclick = () => {
     const open = !box.classList.contains("open");
-    box.classList.toggle("open", open); btn.setAttribute("aria-expanded", open);
+    box.classList.toggle("open", open); btn.setAttribute("aria-expanded", open); mini();
     if (open) play(slot); else pause();
   };
   addEventListener("keydown", e => { if (e.key === "Escape" && box.classList.contains("open")) btn.click(); });
