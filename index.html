@@ -11,7 +11,8 @@
 <meta name="theme-color" content="#191724">
 <script>(()=>{const h=new Date().getHours();document.documentElement.dataset.sky=localStorage.getItem("sky")||(h>=7&&h<19?"day":"night")})()</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 /* Palette "Midnight rose" (built on Rosé Pine, rosepinetheme.com):
    night #191724 · plum #1f1d2e · line #26233a · moon #e0def4 · mist #908caa
@@ -46,7 +47,7 @@ a{color:inherit;text-decoration:none}
 .top .star{color:var(--gold);margin-right:8px}
 
 header{padding:clamp(36px,7vw,90px) 0 clamp(18px,3vw,30px)}
-h1{margin:0;font:italic 500 clamp(96px,21vw,330px)/.8 var(--hd);font-variation-settings:"opsz" 96;letter-spacing:-.045em;color:var(--moon);white-space:nowrap}
+h1{margin:0;font:italic 500 clamp(64px,21vw,330px)/.8 var(--hd);font-variation-settings:"opsz" 96;letter-spacing:-.045em;color:var(--moon);white-space:nowrap}
 h1 .l{display:inline-block;animation:up 1.1s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*55ms)}
 h1 .dot{color:var(--dot);font-style:normal}
 h1 a.hid{color:inherit;text-decoration:none;cursor:text;outline:none;-webkit-tap-highlight-color:transparent}
@@ -157,7 +158,7 @@ footer{margin-top:auto;display:flex;justify-content:space-between;align-items:ce
           <span class="n">01</span>
           <span><h2>Simurgh</h2><span class="d">Trickster cat spirit. Art, lore, palette.</span></span>
           <span class="tag">Original character<span class="arr">→</span></span>
-          <img class="mini" src="simurgh/art/15-night-meadow.webp" alt="">
+          <img class="mini" src="simurgh/art/15-night-meadow.webp" alt="" width="64" height="64" loading="lazy" decoding="async">
         </a></li>
         <li><a class="row" href="commissions/" data-peek="cp">
           <span class="n">02</span>
@@ -215,7 +216,7 @@ document.getElementById("sky").onclick = () => { setSky(sky === "day" ? "night" 
 const peek = document.getElementById("peek");
 let x = innerWidth / 2, y = innerHeight / 2, px = x, py = y, on = false;
 addEventListener("mousemove", e => { x = e.clientX + 40; y = e.clientY - 190; });
-(function loop() {
+if (matchMedia("(hover:hover)").matches) (function loop() {
   px += (x - px) * .14; py += (y - py) * .14;
   peek.style.transform = `translate(${px}px,${py}px) scale(${on ? 1 : .85}) rotate(${Math.max(-8, Math.min(8, (x - px) * .03))}deg)`;
   requestAnimationFrame(loop);
