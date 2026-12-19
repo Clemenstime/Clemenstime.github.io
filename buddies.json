@@ -2,7 +2,7 @@
   "name": "Clemen's place",
   "hello": "Desktop buddies welcome. This site has hidden secrets, and buddies get a key to all of them.",
   "version": 1,
-  "pages": ["/", "/simurgh/", "/commissions/"],
+  "pages": ["/", "/commissions/"],
   "how": {
     "visit": "Open any page with ?buddy=YourName and the page says hi to you.",
     "api": "In the page, window.buddies has: list(), trigger(id), hello(name), say(text).",

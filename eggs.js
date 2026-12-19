@@ -122,7 +122,9 @@
     }
   }
   let ac;
+  const soundOn = () => { try { return localStorage.getItem("eg:sound") === "1"; } catch { return false; } };
   function tone(freq, at = 0, dur = .18, type = "triangle", vol = .06) {
+    if (!soundOn()) return;
     try {
       ac = ac || new (W.AudioContext || W.webkitAudioContext)();
       const t = ac.currentTime + at, o = ac.createOscillator(), g = ac.createGain();
@@ -278,11 +280,13 @@
 
   const WORDS = {rwby: "rwby", domain: "domain", expansion: "domain", onepiece: "onepiece", thorfinn: "vinland", noenemies: "vinland",
     scar: "scar", roll: "roll", nat20: "roll", tap: "tap", chat: "chat", pog: "chat", eye: "eye", osu: "osu", creeper: "creeper",
-    frieren: "frieren", ggez: "ggez", eggs: "_list", secrets: "_list"};
+    frieren: "frieren", ggez: "ggez", sound: "_sound", eggs: "_list", secrets: "_list"};
   function said(w) {
     w = w.toLowerCase().replace(/[^a-z0-9]/g, "");
-    if (w === "help") { toast("Try things Clemen loves: shows, games, cards, dice, chat.", "Type 'eggs' to see your progress"); return true; }
+    if (w === "sound") { const on = !soundOn(); try { localStorage.setItem("eg:sound", on ? "1" : "0"); } catch {} toast(on ? "Sound on. Tiny beeps only." : "Sound off."); return true; }
+    if (w === "help") { toast("Try things Clemen loves: shows, games, cards, dice, chat. Type 'sound' for beeps.", "Type 'eggs' to see your progress"); return true; }
     const id = WORDS[w];
+    if (id === "_sound") return false;
     if (!id) return false;
     id === "_list" ? showList() : RUN[id]();
     return true;
@@ -375,7 +379,7 @@
   };
   root.dataset.buddies = "/buddies.json";
   const q = new URLSearchParams(location.search).get("buddy");
-  if (q !== null) setTimeout(() => RUN.buddy(q || undefined), 900);
+  if (q !== null) setTimeout(() => RUN.buddy(q || undefined), 2600);
   else if (navigator.webdriver) { try { if (!sessionStorage.getItem("eg:bud")) { sessionStorage.setItem("eg:bud", 1); setTimeout(() => toast("Oh hi, desktop buddy. Check /buddies.json"), 1500); } } catch {} }
 
   console.log("%c✦ psst.%c This page has secrets. A text box opens with the ` key. Desktop buddies: try buddies.hello('your name').",
