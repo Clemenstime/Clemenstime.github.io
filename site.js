@@ -77,9 +77,9 @@
   html.lite .bgimg,html.lite .track{animation:none!important}
   html.lite .heroA *{animation-duration:0s!important;filter:none!important}`;
   const st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
-  if (!document.querySelector('link[href*="Jost"]')) {
+  if (!document.querySelector('link[href*="Jost"],link[href*="fonts.css"]')) {
     const f = document.createElement("link"); f.rel = "stylesheet";
-    f.href = "https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap"; document.head.appendChild(f);
+    f.href = "/fonts/fonts.css"; document.head.appendChild(f);
   }
 
   const dock = document.createElement("nav"); dock.className = "cdock"; dock.setAttribute("aria-label", "Site");
