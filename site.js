@@ -96,7 +96,7 @@
   };
 
   const dlg = document.getElementById("lbx"), img = document.getElementById("lbImg");
-  if (P.page === "simurgh" && dlg && img) viewer(dlg, img);
+  if (P.page === "simurgh" && P.viewer !== "own" && dlg && img) viewer(dlg, img);
 
   function viewer(dlg, img) {
     dlg.classList.add("tools");
@@ -114,7 +114,7 @@
       zl.textContent = Math.round(s * 100) + "%";
     };
     const reset = () => { s = 1; apply(); };
-    function zoomTo(ns, cx, cy) {            // zoom towards a point on screen; default: the picture's centre
+    function zoomTo(ns, cx, cy) {
       ns = Math.min(MAX, Math.max(1, ns));
       const r = img.getBoundingClientRect();
       const bx = r.left + r.width / 2 - x, by = r.top + r.height / 2 - y;
@@ -175,20 +175,20 @@
       if (on) msg.textContent = "Tap the picture to pick a colour"; else if (msg.textContent.startsWith("Tap")) msg.textContent = "";
     }
     dp.addEventListener("click", async () => {
-      if (window.EyeDropper) {               // Chrome / Edge: the browser's own dropper
+      if (window.EyeDropper) {
         try { const r = await new EyeDropper().open(); showHex(/^#/.test(r.sRGBHex) ? r.sRGBHex : rgbToHex(r.sRGBHex)); } catch {}
         return;
       }
       setPick(!dlg.classList.contains("picking"));
     });
-    img.addEventListener("click", e => {
+    img.addEventListener("click", async e => {
       if (!dlg.classList.contains("picking")) return;
       e.stopPropagation();
       const r = img.getBoundingClientRect();
       const nx = Math.floor((e.clientX - r.left) / r.width * img.naturalWidth), ny = Math.floor((e.clientY - r.top) / r.height * img.naturalHeight);
       try {
         const c = document.createElement("canvas"); c.width = 1; c.height = 1;
-        const g = c.getContext("2d"); g.drawImage(img, nx, ny, 1, 1, 0, 0, 1, 1);
+        const g = c.getContext("2d"); g.drawImage(await createImageBitmap(await (await fetch(img.currentSrc || img.src)).blob(), {colorSpaceConversion: "none"}), nx, ny, 1, 1, 0, 0, 1, 1);
         const d = g.getImageData(0, 0, 1, 1).data;
         showHex("#" + [d[0], d[1], d[2]].map(v => v.toString(16).padStart(2, "0")).join(""));
       } catch { msg.textContent = "Couldn't read that colour."; }
@@ -213,10 +213,10 @@
     });
     return apiP;
   }
-  setTimeout(api, 1500);                      // load YouTube's script early so the first tap plays quickly
+  setTimeout(api, 1500);
   async function mount(slot) {
     if (player) return;
-    player = {};                              // placeholder so a second tap doesn't make a second player
+    player = {};
     await api();
     const box = document.createElement("div"); box.className = "yt"; const el = document.createElement("div"); box.appendChild(el); slot.appendChild(box);
     player = new YT.Player(el, {
@@ -254,7 +254,7 @@
     return row;
   }
   window.cSong = {track: P.track, song: P.song, artist: P.artist, play, pause, slider, isPlaying: () => playing, volume: () => (ready ? player.getVolume() : null), onChange: f => subs.push(f)};
-  if (P.page === "home") return;               // the front page shows the player in its record card
+  if (P.page === "home") return;
   const btn = document.createElement("button"); btn.className = "csong"; btn.type = "button";
   btn.setAttribute("aria-expanded", "false"); btn.title = `${P.song} · ${P.artist}`;
   btn.innerHTML = `<i></i><span>${P.song.replace(/[&<>]/g, "")} · ${P.artist.replace(/[&<>]/g, "")}</span>`;
