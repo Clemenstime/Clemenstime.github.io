@@ -6,6 +6,10 @@
 <meta name="robots" content="noindex, nofollow, noarchive, noai, noimageai">
 <meta name="theme-color" content="#ffe3ef">
 <title>Commissions</title>
+<meta property="og:title" content="Commissions">
+<meta property="og:description" content="Artists Clemen likes: who is open, what it costs, and their art.">
+<meta property="og:image" content="https://clemenstime.github.io/commissions/share.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:,">
 <meta name="description" content="Artists Clemen likes: who is open, what it costs, and their art.">
 <link rel="preconnect" href="https://storage.vgen.co">
@@ -73,6 +77,7 @@ body:not(.ready) :is(.check,.ticker,.ticker~.wrap,main){visibility:hidden;animat
 .row{flex-direction:row;align-items:stretch}
 .row .im{flex:none;width:clamp(120px,37cqw,168px);border-radius:22px 0 0 22px;min-height:100%}
 .pr i,.size b i{font-style:normal;font-size:.62em}
+.im.bars{container-type:size}.im.bars>img{--cw:max(100cqw,var(--a)*100cqh);position:absolute;inset:auto;max-width:none;object-fit:fill;width:calc(var(--cw)/var(--a)*1.7778);height:calc(var(--cw)/var(--a));left:calc((100cqw - var(--cw))*var(--x) - (var(--cw)/var(--a)*1.7778 - var(--cw))/2);top:calc((100cqh - var(--cw)/var(--a))*var(--y))}
 .row .say{flex:1;min-width:0;align-self:center;padding:14px 16px}
 .row .pr{font-size:clamp(28px,8.6cqw,38px)}
 .row .nm{font-size:min(clamp(18px,5.2cqw,23px),90cqw/var(--n))}
@@ -253,9 +258,12 @@ const clean = n => n.replace(/[\u{10600}-\u{1077F}]/gu, "").replace(/[^\p{L}\p{N
 const short = n => { n = clean(n); return n.length < 60 ? n : n.slice(0, n.lastIndexOf(" ", 54)) + "…"; };
 const money = (v, cur = "USD") => (SYM[cur] || cur + " ") + (Math.round(v * 100) / 100).toFixed(v % 1 ? 2 : 0).replace(/\.00$/, "");
 const tiny = u => u.replace(/\.webp$/, "-service-thumbnail-default.webp");
-const light = u => D.full.includes(u) ? u : tiny(u);
+const BARS = {fd12fa7e: 1.1263, "14683c40": 1.382, "4e2fbef2": 1.1248, "7dc9e1c3": 1.0625, "55095649": 1.3636, "44f44228": 1.3636, de63162a: 1.0431, "80330db7": 1.6876, e2b42675: 0.8851, "622ffec9": 0.6667, bc4a4154: 0.6897};
+const barsOf = u => BARS[u.split("/").pop().slice(0, 8)];
+const light = u => D.full.includes(u) && !barsOf(u) ? u : tiny(u);
 const usd = (p, v = p.usd) => p.m.cur && p.m.cur !== "USD" ? "$" + Math.round(v) : money(v);
 const cents = s => s.replace(/\.\d\d$/, c => `<i>${c}</i>`);
+const spot = at => { const [x, y] = at.split(" ").map(v => parseFloat(v) / 100); return `--x:${x};--y:${y}`; };
 const cap = s => s[0].toUpperCase() + s.slice(1).toLowerCase();
 const date = d => new Date(d + "T12:00").toLocaleDateString("en-US", {month: "short", day: "numeric"});
 const today = new Date().toLocaleDateString("en-CA");
@@ -290,7 +298,7 @@ function card(p, {lazy = true, tag = "", kind = ""} = {}) {
   const t = m.sale && !shut ? m.sale + "% off" : tag, what = esc(p.size || m.what), star = `★ ${(a.rating || 0).toFixed(1)}`, n = a.menu.filter(x => !x.addon).length;
   const say = `<span class="what"><span>${what}</span><span>${shut && !kind ? price : star}</span></span>` + (kind ? `<span class="note">${esc(own ? a.why : short(m.name))}</span>${n > 1 ? `<span class="all">All ${n} prices</span>` : ""}` : "");
   return `<button class="card${kind ? " row" : ""}${shut ? " shut" : ""}" type="button" data-open="${esc(a.user)}" data-m="${a.menu.indexOf(m)}"${m.sale && !shut ? " data-sale" : ""} data-sfx="item" aria-label="${esc(a.name)}, ${what} ${from ? "from " : ""}${price}${shut ? ", " + state.toLowerCase() : ""}">
-    <span class="im${src ? "" : " none"}">${src ? `<img src="${esc(src)}" alt="" style="--at:${mine ? at : a.artAt || at}"${lazy ? ' loading="lazy"' : ""}>` : "Art on their VGen page"}${a.used && src ? `<span class="used">Ordered before</span>` : ""}</span>${t ? `<span class="off">${t}</span>` : ""}
+    <span class="im${src ? "" : " none"}${mine && barsOf(mine) ? " bars" : ""}">${src ? `<img src="${esc(src)}" alt="" style="--at:${mine ? at : a.artAt || at};${spot(mine ? at : a.artAt || at)};--a:${mine && barsOf(mine) || 1}"${lazy ? ' loading="lazy"' : ""}>` : "Art on their VGen page"}${a.used && src ? `<span class="used">Ordered before</span>` : ""}</span>${t ? `<span class="off">${t}</span>` : ""}
     <span class="say"><span class="pr">${shut ? cap(state) : `${from ? "<small>from</small>" : ""}<span>${cents(price)}</span>${side}`}</span><span class="nm" style="--n:${Math.max(8, [...a.name].length)}">${esc(a.name)}</span>
     ${say}</span></button>`;
 }
@@ -344,7 +352,7 @@ $("#sizes").onclick = e => { const b = e.target.closest(".size"); if (!b) return
 document.querySelector(".bar").onclick = e => { const b = e.target.closest(".chip"); if (!b) return; if (b.dataset.f) filt = b.dataset.f; else pickSize(""); redo(); };
 $("#sort").onchange = e => { sort = before = e.target.value; redo(); };
 
-const seen = new Set(), chib = D.artists.flatMap(a => a.menu.filter(m => m.chibi && !m.addon).map(m => ({named: /chibi|chonk/i.test(m.name), p: best(m.points.filter(p => p.sizes.includes("Chibi"))) || m.low})))
+const seen = new Set(), chib = D.artists.flatMap(a => a.menu.filter(m => (m.chibi || m.kind === "Chibi") && !m.addon).map(m => ({named: m.kind === "Chibi" || /chibi|chonk/i.test(m.name), p: best(m.points.filter(p => p.sizes.includes("Chibi"))) || m.low})))
   .sort((x, y) => x.p.usd - y.p.usd).filter(c => c.named || !seen.has(c.p.a.user) && seen.add(c.p.a.user)).map(c => ({...c.p, size: "Chibi"}));
 const chNow = chib.filter(p => stateOf(p) === "OPEN"), chLater = chib.filter(p => stateOf(p) !== "OPEN"), row = () => innerWidth > 640 ? 6 : 4;
 let wide = false;
@@ -385,11 +393,11 @@ function fill(a, m) {
 function reveal(user, mi, btn) {
   const a = D.artists.find(x => x.user === user); if (!a) return false;
   const go = () => { fill(a, a.menu[mi] || a.dealM); if (!big.open) big.showModal(); big.focus({preventScroll: true}); big.scrollTop = 0; document.documentElement.style.overflow = "hidden"; };
-  const im = btn && btn.querySelector("img");
+  const im = btn && btn.querySelector("img"), face = im && im.closest(".bars") || im;
   from = btn || null;
   if (!im || !im.complete || !document.startViewTransition || calm || document.hidden) { go(); return true; }
-  im.style.viewTransitionName = "face";
-  const t = document.startViewTransition(() => { im.style.viewTransitionName = ""; go(); $("#bigImg").style.viewTransitionName = "face"; });
+  face.style.viewTransitionName = "face";
+  const t = document.startViewTransition(() => { face.style.viewTransitionName = ""; go(); $("#bigImg").style.viewTransitionName = "face"; });
   t.finished.finally(() => { $("#bigImg").style.viewTransitionName = ""; });
   return true;
 }
@@ -408,6 +416,7 @@ let tx = 0, ty = 0;
 $("#bigImg").addEventListener("touchstart", e => { tx = e.touches[0].clientX; ty = e.touches[0].clientY; }, {passive: true});
 $("#bigImg").addEventListener("touchend", e => { const t = e.changedTouches[0], d = t.clientX - tx; if (Math.abs(d) > 45 && Math.abs(d) > Math.abs(t.clientY - ty) && pics.length > 1) look(at + (d < 0 ? 1 : -1)); });
 document.addEventListener("error", e => {
+  e.target.parentNode.classList && e.target.parentNode.classList.remove("bars");
   const now = e.target.src || "", full = now.replace("-service-thumbnail-default", ""); if (full !== now) { e.target.src = full; return; }
   const c = e.target.closest && e.target.closest("[data-open]"); if (!c || e.target.dataset.x) return;
   const a = D.artists.find(x => x.user === c.dataset.open), next = [...a.art || [], ...a.menu.flatMap(m => m.pics)].find(u => u !== e.target.src);

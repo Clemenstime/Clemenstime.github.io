@@ -48,6 +48,7 @@ h1 .word{position:relative;z-index:2}h1 .word span{display:inline-block}
 .door p b{font-weight:600;color:var(--moon)}
 .door svg{flex:none;width:1.5em;height:1.5em;fill:none;stroke:var(--c);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .35s var(--ease)}.door:hover svg{transform:translateX(.3em)}
 body{padding-bottom:0!important}
+.tiles i{position:absolute;inset:0;overflow:clip;border-radius:8px}.tiles i.bars{container-type:size}.tiles i.bars>img{--x:.5;--y:.5;background:none;border-radius:0;--cw:max(100cqw,var(--a)*100cqh);position:absolute;inset:auto;max-width:none;object-fit:fill;width:calc(var(--cw)/var(--a)*1.7778);height:calc(var(--cw)/var(--a));left:calc((100cqw - var(--cw))*var(--x) - (var(--cw)/var(--a)*1.7778 - var(--cw))/2);top:calc((100cqh - var(--cw)/var(--a))*var(--y))}
 body:not(.ready) main{visibility:hidden;animation:show 0s 4s forwards}@keyframes show{to{visibility:visible}}
 :root[data-sky=day] .saved em{color:#8a4400}
 .credit{padding:clamp(10px,1.5svh,22px) var(--pad) 0;color:var(--mist);font-size:clamp(14px,.82vw,21px);line-height:1.3;position:relative;z-index:4}@media(min-width:821px) and (min-aspect-ratio:4/5){.credit{margin-bottom:-1.7em}}
@@ -87,7 +88,7 @@ body:not(.ready) main{visibility:hidden;animation:show 0s 4s forwards}@keyframes
 </nav>
 <p class="credit">Art belongs to the artists credited on each page.</p>
 </main>
-<script src="/home/data.js?v=da01fd2e"></script><script src="/home/kit.js?v=f72b15b6"></script><script src="/home/stars.js?v=55c492c1"></script>
+<script src="/home/data.js?v=660ca23a"></script><script src="/home/kit.js?v=39a6aa2c"></script><script src="/home/stars.js?v=55c492c1"></script>
 <script>const { $, el, svg, calm } = Kit;
 $("h1 .word").append(...[..."Clemen"].map((c, i) => { const s = el("span", "", c); s.style.setProperty("--i", i); s.setAttribute("aria-hidden", "true"); return s }));
 for (const p of document.querySelectorAll(".door p")) p.append(svg("M4 12H20M14 6L20 12L14 18", "0 0 24 24"));
