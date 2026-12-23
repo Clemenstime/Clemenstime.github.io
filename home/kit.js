@@ -12,11 +12,11 @@
   const setSky = v => { root.dataset.sky = v; b.replaceChildren(svg(v === "day" ? SUN : MOON), el("span", "", v === "day" ? "Day" : "Night")); b.setAttribute("aria-label", v === "day" ? "It is day. Make it night" : "It is night. Make it day"); for (const f of skies) f(v) };
   setSky(root.dataset.sky || "night"); b.onclick = () => { const v = root.dataset.sky === "day" ? "night" : "day"; try { localStorage.setItem("sky", v) } catch { } setSky(v) };
   const WORD = { gaming: "Playing", busy: "Busy", video: "Watching", music: "Listening to", online: "Online", away: "Away", offline: "Offline" }, SAY = { gaming: "a game", busy: "with something", video: "something good, probably anime", music: "music", online: "and around. Say hi", away: "for a bit", offline: "" };
-  const subs = []; let last = null; const n1 = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`, ago = s => s < 3600 ? n1(Math.max(1, Math.round(s / 60)), "minute") : s < 86400 ? n1(Math.round(s / 3600), "hour") : n1(Math.round(s / 86400), "day");
-  function tell() { const t = Date.now() / 1000, d = last, s = d && t - d.t < 240 && WORD[d.s] ? d.s : "offline", what = (s === "gaming" || s === "music") && d.g ? d.g : SAY[s], o = { s, word: WORD[s], what: s === "offline" ? (d && d.t ? `Last here ${ago(t - d.t)} ago` : "Probably asleep") : what }; for (const f of subs) f(o) }
+  const subs = []; let last = null, deaf = false; const n1 = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`, ago = s => s < 3600 ? n1(Math.max(1, Math.round(s / 60)), "minute") : s < 86400 ? n1(Math.round(s / 3600), "hour") : n1(Math.round(s / 86400), "day");
+  function tell() { const t = Date.now() / 1000, d = last, s = d && t - d.t < 4200 && WORD[d.s] ? d.s : "offline", what = (s === "gaming" || s === "music") && d.g ? d.g : SAY[s], o = { s, word: WORD[s], what: s === "offline" ? (d && d.t ? `Last here ${ago(t - d.t)} ago` : "Probably asleep") : what }; if (s === "offline" && (deaf || !d)) Object.assign(o, { word: "", what: "Can't tell right now" }); for (const f of subs) f(o) }
   async function pull() {
-    const c = store.get("site.now"); if (c && Date.now() - c.at < 40000) { last = c.d; return tell() }
-    try { const r = await fetch("https://api.github.com/gists/8b3bc5efcff3fb8b73df0450a6bb5db8", { cache: "no-cache" }); if (r.ok) { last = JSON.parse((await r.json()).files["now.json"].content); store.set("site.now", { at: Date.now(), d: last }) } } catch { } tell();
+    const c = store.get("site.now"); if (c && Date.now() - c.at < 40000) { last = c.d; deaf = false; return tell() }
+    let ok = false; try { const r = await fetch("https://api.github.com/gists/43634b89a30c8896215a04283275ae68", { cache: "no-cache" }); if (r.ok) { ok = true; last = JSON.parse((await r.json()).files["now.json"].content); store.set("site.now", { at: Date.now(), d: last }) } } catch { } deaf = !ok; tell();
   }
   setInterval(() => { if (!document.hidden) pull() }, 45000); document.addEventListener("visibilitychange", () => { if (!document.hidden) pull() });
   const now = f => { subs.push(f); subs.length === 1 ? pull() : tell() };
