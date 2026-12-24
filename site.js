@@ -271,3 +271,19 @@
   };
   addEventListener("keydown", e => { if (e.key === "Escape" && box.classList.contains("open")) btn.click(); });
 })();
+
+(() => {
+  const page = document.currentScript && document.currentScript.dataset.page; if (page !== "home" && page !== "commissions") return;
+  if (matchMedia("(prefers-reduced-motion:reduce)").matches || !document.getAnimations) return;
+  let own = [], was = performance.now(), n = 0, used = was;
+  for (const e of ["pointermove", "pointerdown", "scroll", "keydown", "touchstart"]) addEventListener(e, () => used = performance.now(), {passive: true}); /* the front page untouched for 6 seconds: 30 times a second too */
+  const goes = a => { const e = a.effect; if (!e || !e.target || !e.target.isConnected) return false; return a.animationName ? getComputedStyle(e.target, e.pseudoElement).animationPlayState === "running" : !document.body.classList.contains("nap") }; /* nap: the front page asks its band to stand still */
+  const find = () => { own = own.filter(a => a.playState === "paused" && a.effect && a.effect.target && a.effect.target.isConnected); for (const a of document.getAnimations()) if (a.playState === "running" && a.effect.getTiming().iterations === Infinity && (a.animationName || a.effect.getTiming().duration > 5000)) /* the record turns fast, it keeps the full speed */ { a.pause(); own.push(a) } };
+  let due = []; window.pulse = f => due.push([f, n + 2]); /* the stars of the front page draw in the same step as its band, every second time: one new page instead of two */
+  const tick = () => {
+    const now = performance.now(), d = Math.min(200, now - was); was = now;
+    if (!document.hidden) { if (n++ % 30 === 0) find(); for (const a of own) if (goes(a)) a.currentTime += d; const go = due.filter(x => x[1] <= n); if (go.length) { due = due.filter(x => x[1] > n); for (const x of go) x[0]() } }
+    setTimeout(tick, page === "home" && now - used < 6000 ? 16 : 32);
+  };
+  tick();
+})();

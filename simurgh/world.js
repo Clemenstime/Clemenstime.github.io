@@ -279,7 +279,7 @@ function draw(dt) {
 
 let reelX = 0, dirty = true; if (reel) reel.addEventListener("scroll", () => reelX = reel.scrollLeft, {passive: true});
 const box = $("#lbx");
-let rr = 16.7, pt = 0, life = 0, asleep = false, beats = 0, nap = 0;
+let used = performance.now(), rr = 16.7, pt = 0, life = 0, asleep = false, beats = 0, nap = 0;
 const next = ms => { if (ms > 2) { pt = 0; nap = setTimeout(() => { nap = 0; requestAnimationFrame(loop); }, ms); } else requestAnimationFrame(loop); };
 let rolled = -1e9, n = 0, late = 0, sum = 0, since = 0, strikes = 0, awful = 0, best = 3, trial = 0, was = 0;
 function took(ms, limit) {
@@ -293,10 +293,10 @@ function took(ms, limit) {
 function down(l) { level = l; strikes = seen = 0; try { localStorage.setItem("night", l + " " + day); } catch (e) {} layout(); }
 function loop(t) {
   if (pt) { const d = clamp(t - pt, 2, 17); rr += (d - rr) * (d < rr ? .2 : .01); beats++; } pt = t;
-  const front = document.hasFocus(), moved = scrollY !== lastY, gap = max(front ? 16.7 : 33.4, level && t - rolled < 160 ? HOLD : LV[level].gap); if (front || moved) life = t;
+  const front = document.hasFocus(), moved = scrollY !== lastY, gap = max(front ? 16.7 : 33.4, level && t - rolled < 160 ? HOLD : LV[level].gap, t - max(used, rolled) > 6000 ? 41.7 : 0); /* untouched for a while: 24 a second, that costs half */ if (front || moved) life = t;
   if (t - max(life, mt) > 180000) { asleep = true; return; }
   if (box && box.open) { last = t; next(120); return; }
-  const dt = t - last, now = level ? edge() || slide > 0 : moved; if (!now && dt < (level ? gap - 8 : gap - rr * .8)) { requestAnimationFrame(loop); return; }
+  const dt = t - last, now = level ? edge() || slide > 0 : moved; if (!now && dt < (level ? gap - 8 : gap - rr * .8)) { next((level ? gap - 8 : gap - rr * .8) - dt - rr); return; }
   if (moved) way = scrollY - lastY; last = t; lastY = scrollY; seen++;
   if (level) {
     if (slide > 0) { slide = scrollY < 2 || scrollY > H * 1.2 ? 0 : max(0, slide - dt / 300); window.nightSlide = slide; bg.style.transform = slide ? `translate3d(0,${parallax()}px,0)` : ""; if (!slide) root.classList.add("calm"); }
@@ -304,7 +304,7 @@ function loop(t) {
   }
   draw(min(dt, 60) / 1000);
   if (level) { const t0 = performance.now(); requestAnimationFrame(() => took(performance.now() - t0, 42)); next(slide > 0 ? 0 : min(gap, 90) - 6); }
-  else { took(dt, 22); next(moved || beats < 60 ? 0 : gap - rr - 1); }
+  else { took(dt, max(22, gap * 1.3)); next(moved || beats < 60 ? 0 : gap - rr - 1); }
 }
 cv.addEventListener("webglcontextlost", plain);
 level = fixed >= 0 ? min(fixed, 3) : still ? 0 : max(kept(), weak ? 1 : 0); few = LV[level].few;
@@ -312,7 +312,7 @@ document.body.prepend(cv); root.classList.add("world"); layout();
 new ResizeObserver(() => { layout(); if (still) draw(0); }).observe(document.body); addEventListener("resize", () => { layout(); if (still) draw(0); });
 if (still) { ma = 0; draw(0); addEventListener("scroll", () => requestAnimationFrame(() => draw(0)), {passive: true}); }
 else {
-  const wake = () => { if (!asleep) return; asleep = false; requestAnimationFrame(t => { life = last = t; pt = 0; loop(t); }); };
+  const wake = () => { used = performance.now(); if (!asleep) return; asleep = false; requestAnimationFrame(t => { life = last = t; pt = 0; loop(t); }); };
   ["focus", "pointermove", "pointerdown", "touchstart", "scroll"].forEach(n => addEventListener(n, wake, {passive: true}));
   addEventListener("scroll", () => { rolled = performance.now(); if (nap && (!level || edge())) { clearTimeout(nap); nap = 0; requestAnimationFrame(loop); } }, {passive: true});
   requestAnimationFrame(t => { life = last = t; loop(t); });

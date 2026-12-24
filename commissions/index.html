@@ -29,16 +29,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-a
 h1,h2,h3{font-family:var(--hd);font-weight:800;line-height:1;letter-spacing:-.035em}
 
 .sky{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;contain:strict}
-.sky i{position:absolute;width:62vmax;height:62vmax;border-radius:50%;opacity:.55;will-change:transform}
-.sky i:nth-child(1){left:-18vmax;top:-20vmax;background:radial-gradient(closest-side,#ff5fa2,#ff5fa200);animation:b1 26s ease-in-out infinite alternate}
-.sky i:nth-child(2){right:-22vmax;top:-10vmax;background:radial-gradient(closest-side,#ffd23f,#ffd23f00);animation:b2 31s ease-in-out infinite alternate}
-.sky i:nth-child(3){left:10vw;bottom:-30vmax;background:radial-gradient(closest-side,#a78bfa,#a78bfa00);animation:b3 34s ease-in-out infinite alternate}
-.sky i:nth-child(4){right:-10vmax;bottom:-24vmax;opacity:.45;background:radial-gradient(closest-side,#4fe3c1,#4fe3c100);animation:b4 29s ease-in-out infinite alternate}
+.sky canvas{position:absolute;inset:0;width:100%;height:100%}
 .sky b{position:absolute;inset:0 0 -180px;will-change:transform;animation:up 9s linear infinite;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cg fill-opacity='.5'%3E%3Cpath fill='%23ff2d87' d='M30 20l2 6 6 2-6 2-2 6-2-6-6-2 6-2z'/%3E%3Ccircle fill='%238b5cf6' cx='130' cy='60' r='2.4'/%3E%3Cpath fill='%23ffb400' d='M110 130l1.6 4.8 4.8 1.6-4.8 1.6-1.6 4.8-1.6-4.8-4.8-1.6 4.8-1.6z'/%3E%3Ccircle fill='%2314c7a0' cx='50' cy='150' r='1.8'/%3E%3C/g%3E%3C/svg%3E")}
-@keyframes b1{to{transform:translate(28vw,22vh) scale(1.15)}}
-@keyframes b2{to{transform:translate(-30vw,30vh) scale(.9)}}
-@keyframes b3{to{transform:translate(32vw,-26vh) scale(1.2)}}
-@keyframes b4{to{transform:translate(-36vw,-18vh) scale(1.05)}}
 @keyframes up{to{transform:translateY(-180px)}}
 
 header{padding-top:clamp(18px,2vw,40px);overflow-x:clip}
@@ -183,6 +175,8 @@ footer p{max-width:44em}
   .card.tip{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));}
   [data-sale]:hover .im::after{opacity:1}
 }
+
+@media (min-width:2200px){.wrap{max-width:1900px}body{font-size:19px}.check,.used{font-size:15px}.big2 .what{font-size:18px}}
 @media (max-width:1000px){.rows{grid-template-columns:repeat(2,minmax(0,1fr))}.big2{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.sizes{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:640px){
   h1{font-size:15.3vw;line-height:.96;margin-top:.14em}
@@ -213,7 +207,7 @@ html.rest .sky *,html.rest .ticker div,html.rest h1 em{animation-play-state:paus
 <meta name="darkreader-lock">
 </head>
 <body>
-<div class="sky" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
+<div class="sky" aria-hidden="true"><canvas></canvas><b></b></div>
 <header>
   <div class="wrap"><p class="check" id="checked"></p><h1><em>Commissions</em></h1><p class="lede" id="lede"></p></div>
   <div class="ticker" aria-hidden="true"><div id="tick"></div></div>
@@ -439,6 +433,26 @@ if (mouse && !calm) {
   }, {passive: true});
 }
 
+{
+  const c = $(".sky canvas"), g = c.getContext("2d", {alpha: false}), still = document.documentElement.classList;
+  const spots = [["#ff5fa2", .55, 26, 1.15, [0, 0, .13], [0, 0, .11], .28, .22], ["#ffd23f", .55, 31, .9, [1, 0, -.09], [0, 0, .21], -.3, .3], ["#a78bfa", .55, 34, 1.2, [.1, 0, .31], [0, 1, -.01], .32, -.26], ["#4fe3c1", .45, 29, 1.05, [1, 0, -.21], [0, 1, -.07], -.36, -.18]];
+  const ease = x => { let t = x; for (let i = 0; i < 6; i++) t -= (3 * t * t * (1 - t) * .58 + 3 * t * (1 - t) * (1 - t) * .42 + t * t * t - x) / Math.max(.2, 3 * (1 - t) * (1 - t) * .42 + 6 * (1 - t) * t * .16 + 3 * t * t * .42); return t * t * (3 - 2 * t); };
+  let at = 0, was = performance.now(), W = 0, H = 0;
+  const paint = () => {
+    const w = innerWidth, h = innerHeight, m = Math.max(w, h), k = 360 / m; if (w !== W || h !== H) { W = w; H = h; c.width = Math.ceil(w * k); c.height = Math.ceil(h * k); }
+    const X = c.width / w, Y = c.height / h; g.setTransform(X, 0, 0, Y, 0, 0);
+    const L = (w * .342 + h * .9397) / 2, b = g.createLinearGradient(w / 2 - .342 * L, h / 2 - .9397 * L, w / 2 + .342 * L, h / 2 + .9397 * L);
+    b.addColorStop(0, "#fff0f7"); b.addColorStop(.55, "#fff4e0"); b.addColorStop(1, "#f3edff"); g.globalAlpha = 1; g.fillStyle = b; g.fillRect(0, 0, w, h);
+    for (const [col, op, sec, big, x, y, dx, dy] of spots) {
+      const n = at / sec, p = ease(n % 2 > 1 ? 2 - n % 2 : n % 2), cx = x[0] * w + x[1] * h + x[2] * m + dx * w * p, cy = y[0] * w + y[1] * h + y[2] * m + dy * h * p, r = .31 * m * (1 + (big - 1) * p), f = g.createRadialGradient(cx, cy, 0, cx, cy, r);
+      f.addColorStop(0, col); f.addColorStop(1, col + "00"); g.globalAlpha = op; g.fillStyle = f; g.fillRect(cx - r, cy - r, 2 * r, 2 * r);
+    }
+  };
+  const step = () => { const now = performance.now(), d = Math.min(300, now - was); was = now; if (!document.hidden && !still.contains("rest")) { at += d / 1000; paint(); } next(); };
+  const next = () => window.pulse && !document.hidden ? pulse(step) : setTimeout(step, 66);
+  paint(); addEventListener("resize", paint); if (!calm) next();
+  window.SPOTS = s => { at = s; paint(); };
+}
 draw(); chibis(); document.body.classList.add("ready");
 if (!calm && window.IntersectionObserver && !location.hash) {
   const up = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.remove("rv"); up.unobserve(e.target); } }), {rootMargin: "0px 0px -6% 0px"});
@@ -457,6 +471,6 @@ let woke = 0;
 for (const e of ["pointermove", "scroll", "keydown", "touchstart"]) addEventListener(e, () => { const t = performance.now(); if (t - woke > 1000) { woke = t; wake(); } }, {passive: true, capture: true});
 wake();
 </script>
-<script src="/site.js?v=bddbfe43" data-page="commissions" data-track="0VVjgdY-Fw8" data-song="A Dream With a Baseball Player" data-artist="Faye Webster" defer></script>
+<script src="/site.js?v=6fc85660" data-page="commissions" data-track="0VVjgdY-Fw8" data-song="A Dream With a Baseball Player" data-artist="Faye Webster" defer></script>
 </body>
 </html>

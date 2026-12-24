@@ -17,8 +17,13 @@
 <link rel="preload" as="font" type="font/woff2" href="/fonts/young-serif.woff2" crossorigin>
 <style>
 @font-face{font-family:"Young Serif";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/young-serif.woff2) format("woff2");unicode-range:U+0000-00FF}
+
+@font-face{font-family:"Fraunces Slim";font-style:normal;font-weight:400 800;font-display:swap;src:url(slim/fraunces.woff2) format("woff2");unicode-range:U+0-FF,U+2013,U+2014,U+2018,U+2019,U+201C,U+201D,U+2022,U+2026,U+2039,U+203A,U+20AC}
+@font-face{font-family:"Fraunces Slim";font-style:italic;font-weight:400;font-display:swap;src:url(slim/fraunces-italic.woff2) format("woff2");unicode-range:U+20,U+21,U+2C-2E,U+30-39,U+3F,U+41-5A,U+61-7A,U+2019}
+@font-face{font-family:"Fraunces Slim";font-style:italic;font-weight:600;font-display:swap;src:url(slim/fraunces-initial.woff2) format("woff2");unicode-range:U+20,U+41-5A,U+67-69,U+6D,U+72,U+75}
+@font-face{font-family:"Literata";font-style:normal;font-weight:400;font-display:swap;src:url(slim/literata.woff2) format("woff2");unicode-range:U+0-FF,U+2013,U+2014,U+2018,U+2019,U+201C,U+201D,U+2022,U+2026,U+2039,U+203A,U+20AC}
 @font-face{font-family:"Young Serif fallback";src:local("Georgia");size-adjust:104%;ascent-override:90%}
-:root{--col:clamp(1240px,64vw,1760px);--side:max(clamp(16px,4vw,40px),7vw);--dock-bg:rgba(16,23,54,.94);--dock-line:#3b4785;--dock-ink:#f7ece6;--dock-acc:#f6a5bd;--dock-on:#1a1030;--dock-font:"Manrope",system-ui,sans-serif;color-scheme:dark;--bg:#0b1026;--bg2:#121a3a;--card:#18214a;--ink:#f7ece6;--soft:#d4d5e0;--mute:#c3c4d0;--acc:#ee7fa5;--rose:#f6a5bd;--line:#2a3366;--hd:"Fraunces",Georgia,serif;--ease:cubic-bezier(.2,.7,.2,1);--out:cubic-bezier(.16,1,.3,1);--gap:clamp(8px,1.4vw,16px);--pop:linear(0, .122, .36, .611, .819, .964, 1.047, 1.081, 1.083, 1.067, 1.046, 1.025, 1.01, 1, .994, .993, .994, .996, .998, 1);--settle:linear(0, .068, .197, .342, .48, .6, .7, .779, .841, .887, .921, .946, .963, .976, .984, .99, .994, .996, .998, .999, 1);--name:"Young Serif","Young Serif fallback",Georgia,serif}
+:root{--col:clamp(1240px,64vw,1760px);--side:max(clamp(16px,4vw,40px),7vw);--dock-bg:rgba(16,23,54,.94);--dock-line:#3b4785;--dock-ink:#f7ece6;--dock-acc:#f6a5bd;--dock-on:#1a1030;--dock-font:"Manrope",system-ui,sans-serif;color-scheme:dark;--bg:#0b1026;--bg2:#121a3a;--card:#18214a;--ink:#f7ece6;--soft:#d4d5e0;--mute:#c3c4d0;--acc:#ee7fa5;--rose:#f6a5bd;--line:#2a3366;--hd:"Fraunces Slim",Fraunces,Georgia,serif;--ease:cubic-bezier(.2,.7,.2,1);--out:cubic-bezier(.16,1,.3,1);--gap:clamp(8px,1.4vw,16px);--pop:linear(0, .122, .36, .611, .819, .964, 1.047, 1.081, 1.083, 1.067, 1.046, 1.025, 1.01, 1, .994, .993, .994, .996, .998, 1);--settle:linear(0, .068, .197, .342, .48, .6, .7, .779, .841, .887, .921, .946, .963, .976, .984, .99, .994, .996, .998, .999, 1);--name:"Young Serif","Young Serif fallback",Georgia,serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:24px}
 body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.6 "Manrope",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -260,6 +265,8 @@ footer b{font:italic 600 24px/1 var(--hd);color:var(--ink);display:block;margin-
 
 #world{position:fixed;left:0;top:0;width:100vw;height:100vh;height:100lvh;z-index:-1;pointer-events:none}
 html.field{--grass:clamp(170px,30vh,330px)}
+
+@media (min-width:1000px){body{font-size:18px}.label{font-size:15px}.chips .chip,.credit,.sw span,.traits li::before,.it .cap span{font-size:14.5px}.sw code,.it .n,.refcap .full{font-size:14px}.am a,.am em,footer{font-size:15px}}
 @media (prefers-reduced-motion:no-preference){#world{animation:wake 1.4s ease-out backwards}}
 @keyframes wake{from{opacity:0}}
 html.world body::before,html.world .moon{opacity:0;visibility:hidden;animation:none;transition:opacity 1.4s,visibility 0s 1.4s}
@@ -392,7 +399,19 @@ dialog figcaption a.by:hover{background:var(--acc)}
   <button class="lb n" id="lbN" aria-label="Next" data-sfx>›</button>
 </dialog>
 
-<script src="world.js?v=f6582e3e" defer></script>
+<script src="world.js?v=03a87210" defer></script>
+<script>
+(() => {
+  if (!matchMedia("(hover:hover) and (pointer:fine)").matches) return;
+  const st = document.createElement("style"); st.textContent = "html.roll :is(.wrap,.it){pointer-events:none}"; document.head.append(st);
+  const root = document.documentElement; let t = 0, down = false, early = false;
+  const stop = () => { clearTimeout(t); t = 0; root.classList.remove("roll"); };
+  addEventListener("scroll", () => { if (down) return; if (!t) root.classList.add("roll"); clearTimeout(t); t = setTimeout(stop, 140); }, {passive: true, capture: true});
+  addEventListener("pointerdown", () => { down = true; early = !!t; stop(); }, true);
+  for (const n of ["pointerup", "pointercancel"]) addEventListener(n, () => { down = false; }, true);
+  addEventListener("click", e => { if (!early || !e.isTrusted) return; early = false; const hit = document.elementFromPoint(e.clientX, e.clientY); if (hit && hit !== e.target && e.target.contains(hit)) { e.preventDefault(); e.stopPropagation(); hit.click(); } }, true);
+})();
+</script>
 <script src="/sound.js?v=fa26db8f" data-page="simurgh" defer></script>
 <script>
 {
@@ -811,6 +830,6 @@ if ("IntersectionObserver" in window && !still) {
 }
 }
 </script>
-<script src="/site.js?v=bddbfe43" data-viewer="own" data-page="simurgh" data-track="DXuNJ267Vss" data-song="dreamy night" data-artist="LilyPichu" defer></script>
+<script src="/site.js?v=6fc85660" data-viewer="own" data-page="simurgh" data-track="DXuNJ267Vss" data-song="dreamy night" data-artist="LilyPichu" defer></script>
 </body>
 </html>

@@ -88,7 +88,7 @@ body:not(.ready) main{visibility:hidden;animation:show 0s 4s forwards}@keyframes
 </nav>
 <p class="credit">Art belongs to the artists credited on each page.</p>
 </main>
-<script src="/home/data.js?v=660ca23a"></script><script src="/home/kit.js?v=39a6aa2c"></script><script src="/home/stars.js?v=55c492c1"></script>
+<script src="/home/data.js?v=053001ad"></script><script src="/home/kit.js?v=7bf0ad8b"></script><script src="/home/stars.js?v=55c492c1"></script>
 <script>const { $, el, svg, calm } = Kit;
 $("h1 .word").append(...[..."Clemen"].map((c, i) => { const s = el("span", "", c); s.style.setProperty("--i", i); s.setAttribute("aria-hidden", "true"); return s }));
 for (const p of document.querySelectorAll(".door p")) p.append(svg("M4 12H20M14 6L20 12L14 18", "0 0 24 24"));
@@ -97,13 +97,13 @@ Kit.ribbon($("#ribbon")); const doors = [...document.querySelectorAll(".door")];
 (() => {
   const S = Stars($("#stars")); if (!S) return; const small = innerWidth < 821, tall = () => !small && innerWidth / innerHeight <= .8, night = () => document.documentElement.dataset.sky !== "day", TINT = { simurgh: [1, .55, .72], commissions: [1, .3, .48] };
   let nameAt = 0, ribbonAt = 0; const measure = () => { const n = $(".word").getBoundingClientRect(); nameAt = n.top + scrollY + n.height / 2; ribbonAt = $("#ribbon").getBoundingClientRect().top + scrollY }; measure();
-  let yaw = 2.3, mx = 0, my = 0, cx = 0, cy = 0, tint = [1, 1, 1, 0], to = [1, 1, 1, 0], t0 = 0, wait = 0, raf = 0;
+  let yaw = 2.3, mx = 0, my = 0, cx = 0, cy = 0, tint = [1, 1, 1, 0], to = [1, 1, 1, 0], t0 = 0, wait = 0, raf = 0, used = performance.now(); for (const e of ["pointermove", "pointerdown", "scroll", "keydown"]) addEventListener(e, () => used = performance.now(), { passive: true });
   function frame(t) {
     raf = 0; const dt = t0 ? Math.min(.1, (t - t0) / 1000) : 0; t0 = t; yaw += dt * .022; const e = calm ? 1 : 1 - Math.exp(-dt * 3.2); cx += (mx - cx) * e; cy += (my - cy) * e; for (let i = 0; i < 4; i++) tint[i] += (to[i] - tint[i]) * (calm ? 1 : 1 - Math.exp(-dt * 6));
     const n = night(); S.plain = !n; S.tint = n || tint[3] > .3 ? tint : [.86, .12, .45, .45]; S.alpha = n ? .86 : .8; S.fade = small ? [.1, .66, .16] : [-.42, .02, .2]; let dist = small ? 112 : 80, up = small ? .12 : .09; if (tall()) { const H = innerHeight, k = 1 - 2 * ribbonAt / H; up = .4 - nameAt / H; dist = 104; S.fade = [k - .2, k + .12, .2] }
     S.look({ x: 0, y: 2, z: 0, yaw: yaw + cx * .09, pitch: .15 + cy * .05, dist, sx: 0, sy: up }); S.draw(); if (!calm) next();
   }
-  const next = () => { if (!wait && !raf && !Kit.asleep) wait = setTimeout(() => { wait = 0; raf = requestAnimationFrame(frame) }, 38) }, once = () => { if (calm) { if (!raf) raf = requestAnimationFrame(frame) } else next() };
+  const next = () => { if (wait || raf || Kit.asleep) return; const go = () => { wait = 0; if (!raf) raf = requestAnimationFrame(frame) }, idle = performance.now() - used > 8000; wait = idle && window.pulse ? pulse(go) : setTimeout(go, idle ? 76 : 38) }, once = () => { if (calm) { if (!raf) raf = requestAnimationFrame(frame) } else next() };
   for (const d of doors) { d.addEventListener("pointerenter", e => { if (e.pointerType !== "mouse") return; const c = TINT[d.dataset.page]; if (tint[3] < .05) tint = [...c, tint[3]]; to = [...c, .8]; once() }); d.addEventListener("pointerleave", () => { to = [to[0], to[1], to[2], 0]; once() }) }
   if (!calm) addEventListener("pointermove", e => { if (e.pointerType === "mouse") { mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5 } }, { passive: true });
   addEventListener("resize", () => { S.size(); measure(); once() }); document.fonts.ready.then(measure); Kit.sky(once); Kit.nap(v => { document.body.classList.toggle("nap", v); if (!v) { t0 = 0; once() } }); document.addEventListener("visibilitychange", () => { if (!document.hidden) { t0 = 0; once() } }); window.sky2 = S; once();
@@ -113,6 +113,6 @@ setTimeout(() => document.body.classList.remove("go"), 2200);
 </script>
 <script>document.body.classList.add("ready")</script>
 <script src="/sound.js?v=fa26db8f" data-page="home" defer></script>
-<script src="/site.js?v=bddbfe43" data-page="home" defer></script>
+<script src="/site.js?v=6fc85660" data-page="home" defer></script>
 </body>
 </html>
