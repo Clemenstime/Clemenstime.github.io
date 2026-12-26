@@ -55,3 +55,11 @@ i,em{font-style:normal}
 .fan img{width:196px;height:250px;border-radius:8px}.fan b{display:block;padding:9px 4px 10px;color:#2a0f35;font-weight:600;font-size:17px;line-height:1.2;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media(max-width:820px){.peek{display:none}.bar p span:not(#now){display:none}#now{border:0;margin:0;padding:0}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@font-face{font-family:Shoulders;font-weight:900;font-display:swap;src:url(/home/big-shoulders-900.woff2) format("woff2")}
+.n-gaming{font:900 1em/1 Shoulders,Impact,sans-serif;text-transform:uppercase;color:var(--gam);letter-spacing:0;transform:skewX(-9deg);transform-origin:0 100%}
+:root[data-sky=day] .n-gaming{-webkit-text-stroke:.055em #3a1340;paint-order:stroke fill}
+.strips{display:flex;gap:5px;transform:skewX(-9deg)}.strips span{position:relative;flex:1;overflow:hidden}.strips img{position:absolute;left:-22%;top:0;width:144%;height:100%;transform:skewX(9deg);object-position:50% 22%}
+.band .strips{padding:0 .5em}.band .strips span:first-child{border-radius:8px 0 0 8px}.band .strips span:last-child{border-radius:0 8px 8px 0}
+.peek .strips{width:700px;height:320px;padding:0 26px;filter:drop-shadow(0 22px 30px #000b)}.peek .strips span{border-bottom:6px solid var(--gam)}.peek .strips span::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,#0a0710e0)}
+.peek .strips b{position:absolute;z-index:1;left:0;right:0;bottom:12px;text-align:center;white-space:nowrap;letter-spacing:-.01em;font:900 18px/1 Shoulders,Impact,sans-serif;text-transform:uppercase;color:#fff}
+.peek .strips.on span{animation:strip .42s calc(var(--k)*45ms) cubic-bezier(.16,1,.3,1) backwards}@keyframes strip{from{opacity:0;transform:translateY(26%)}}

@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive, noai, noimageai">
 <title>Clemen</title>
-<meta name="description" content="Clemen's place: Simurgh the trickster cat and Commission Picks.">
+<meta name="description" content="Clemen's place: Simurgh the trickster cat, Commission Picks and Gaming.">
 <meta property="og:title" content="Clemen">
-<meta property="og:description" content="Simurgh the trickster cat, and Commission Picks.">
+<meta property="og:description" content="Simurgh the trickster cat, Commission Picks and Gaming.">
 <meta property="og:image" content="https://clemenstime.github.io/simurgh/art/15-night-meadow.webp">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23160f20'/%3E%3Ccircle cx='16' cy='16' r='5.500' fill='%23ff7eb6'/%3E%3C/svg%3E">
 <script>document.documentElement.dataset.sky = (() => { try { const v = localStorage.getItem("sky"); if (v === "day" || v === "night") return v } catch { } const h = new Date().getHours(); return h >= 7 && h < 19 ? "day" : "night" })()</script>
-<link rel="stylesheet" href="/home/base.css?v=46a5b8b0">
+<link rel="stylesheet" href="/home/base.css?v=ea4f903c">
 <style>
 
 main{--band:clamp(52px,8.6svh,140px);--gap:clamp(10px,1.5svh,22px);min-height:100svh;display:grid;grid-template-rows:auto 1fr auto auto;padding-bottom:clamp(88px,11.5svh,150px)}
@@ -37,7 +37,7 @@ h1 .word{position:relative;z-index:2}h1 .word span{display:inline-block}
 .spk svg{animation:twinkle 4.8s calc(var(--i)*-1.9s) ease-in-out infinite}@keyframes twinkle{50%{transform:scale(.55);opacity:.55}}.nap .spk svg{animation-play-state:paused}
 .ribbon{transform:rotate(-1.1deg)}
 
-.doors{display:grid;grid-template-columns:.86fr 1.2fr;gap:0 clamp(24px,3.4vw,92px);padding:clamp(20px,3.2svh,46px) var(--pad) 0;position:relative;z-index:4}
+.doors{display:grid;grid-template-columns:.86fr 1.2fr .86fr;gap:0 clamp(24px,3.4vw,92px);padding:clamp(20px,3.2svh,46px) var(--pad) 0;position:relative;z-index:4}
 .door{position:relative;display:block;padding:clamp(8px,1.3svh,18px) 0 0;border-top:1px solid var(--line)}
 .door::before{content:"";position:absolute;left:0;top:-1px;width:100%;height:2px;background:var(--c);transform:scaleX(0);transform-origin:0 0;transition:transform .35s var(--ease)}
 .door:hover::before,.door:focus-visible::before{transform:none}
@@ -47,6 +47,7 @@ h1 .word{position:relative;z-index:2}h1 .word span{display:inline-block}
 .band>*{transition:filter .25s}.door:hover .band>*{filter:brightness(1.12)}
 .door p b{font-weight:600;color:var(--moon)}
 .door svg{flex:none;width:1.5em;height:1.5em;fill:none;stroke:var(--c);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .35s var(--ease)}.door:hover svg{transform:translateX(.3em)}
+:root[data-sky=day] .door:last-child{--c:#3a1340!important}
 body{padding-bottom:0!important}
 .tiles i{position:absolute;inset:0;overflow:clip;border-radius:8px}.tiles i.bars{container-type:size}.tiles i.bars>img{--x:.5;--y:.5;background:none;border-radius:0;--cw:max(100cqw,var(--a)*100cqh);position:absolute;inset:auto;max-width:none;object-fit:fill;width:calc(var(--cw)/var(--a)*1.7778);height:calc(var(--cw)/var(--a));left:calc((100cqw - var(--cw))*var(--x) - (var(--cw)/var(--a)*1.7778 - var(--cw))/2);top:calc((100cqh - var(--cw)/var(--a))*var(--y))}
 body:not(.ready) main{visibility:hidden;animation:show 0s 4s forwards}@keyframes show{to{visibility:visible}}
@@ -85,17 +86,18 @@ body:not(.ready) main{visibility:hidden;animation:show 0s 4s forwards}@keyframes
 <nav class="doors" aria-label="Projects">
   <a class="door" data-page="simurgh" style="--c:var(--sim)"><strong><span class="n-simurgh">Simurgh</span></strong><p><span>My trickster cat</span></p></a>
   <a class="door" data-page="commissions" style="--c:var(--com1)"><strong><span class="n-commissions">Commissions</span></strong><p><span><b data-n="commissions.open"></b> artists open, <b data-n="commissions.sale"></b> on sale</span></p></a>
+  <a class="door" data-page="gaming" style="--c:var(--gam)"><strong><span class="n-gaming">Gaming</span></strong><p><span><b data-n="gaming.hours"></b> hours so far</span></p></a>
 </nav>
 <p class="credit">Art belongs to the artists credited on each page.</p>
 </main>
-<script src="/home/data.js?v=053001ad"></script><script src="/home/kit.js?v=7bf0ad8b"></script><script src="/home/stars.js?v=55c492c1"></script>
+<script src="/home/data.js?v=976ad3cf"></script><script src="/home/kit.js?v=57e6ab08"></script><script src="/home/stars.js?v=55c492c1"></script>
 <script>const { $, el, svg, calm } = Kit;
 $("h1 .word").append(...[..."Clemen"].map((c, i) => { const s = el("span", "", c); s.style.setProperty("--i", i); s.setAttribute("aria-hidden", "true"); return s }));
 for (const p of document.querySelectorAll(".door p")) p.append(svg("M4 12H20M14 6L20 12L14 18", "0 0 24 24"));
 Kit.record($("#rec"), { id: "UNYqwpx7Cys", title: "Music", artist: "underscores" }, $("#song"));
 Kit.ribbon($("#ribbon")); const doors = [...document.querySelectorAll(".door")]; Kit.band(doors); Kit.peek(doors);
 (() => {
-  const S = Stars($("#stars")); if (!S) return; const small = innerWidth < 821, tall = () => !small && innerWidth / innerHeight <= .8, night = () => document.documentElement.dataset.sky !== "day", TINT = { simurgh: [1, .55, .72], commissions: [1, .3, .48] };
+  const S = Stars($("#stars")); if (!S) return; const small = innerWidth < 821, tall = () => !small && innerWidth / innerHeight <= .8, night = () => document.documentElement.dataset.sky !== "day", TINT = { simurgh: [1, .55, .72], commissions: [1, .3, .48], gaming: [1, .92, .1] };
   let nameAt = 0, ribbonAt = 0; const measure = () => { const n = $(".word").getBoundingClientRect(); nameAt = n.top + scrollY + n.height / 2; ribbonAt = $("#ribbon").getBoundingClientRect().top + scrollY }; measure();
   let yaw = 2.3, mx = 0, my = 0, cx = 0, cy = 0, tint = [1, 1, 1, 0], to = [1, 1, 1, 0], t0 = 0, wait = 0, raf = 0, used = performance.now(); for (const e of ["pointermove", "pointerdown", "scroll", "keydown"]) addEventListener(e, () => used = performance.now(), { passive: true });
   function frame(t) {
@@ -113,6 +115,6 @@ setTimeout(() => document.body.classList.remove("go"), 2200);
 </script>
 <script>document.body.classList.add("ready")</script>
 <script src="/sound.js?v=fa26db8f" data-page="home" defer></script>
-<script src="/site.js?v=6fc85660" data-page="home" defer></script>
+<script src="/site.js?v=58229cc1" data-page="home" defer></script>
 </body>
 </html>

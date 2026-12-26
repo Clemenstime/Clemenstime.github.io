@@ -13,7 +13,7 @@
   }
   if (/[?&]lite\b/.test(location.search) || softwareOnly()) root.classList.add("lite");
 
-  const pages = [["home", "/", "Home"], ["simurgh", "/simurgh/", "Simurgh"], ["commissions", "/commissions/", "Picks"]];
+  const pages = [["home", "/", "Home"], ["simurgh", "/simurgh/", "Simurgh"], ["commissions", "/commissions/", "Picks"], ["gaming", "/gaming/", "Gaming"]];
   if (P.page === "fics") pages.push(["fics", "/fics/", "My fics"]);
   const css = `
   .cdock{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:9999;display:flex;align-items:center;gap:4px;padding:6px;
