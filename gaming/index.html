@@ -633,7 +633,7 @@ function render(d){
     <div class="foot"><span>${fmt(T)} h all time</span><span>Tap to flip</span></div>`;
   $("sShare").hidden=false;
   $("recap").innerHTML=`One obsession: <em>${esc(top[0].name)}</em>.`;
-  $("note").textContent="All time is my main Steam account plus other launchers. Hours outside Steam, and everything by month, are close estimates."+" The parts add up to a little less than the total. Game art belongs to its makers and loads from their own pages.";
+  $("note").textContent="All time is my main Steam account plus other launchers. Hours outside Steam, and everything by month, are close estimates."+" A few games are left off on purpose, so the parts add up to a little less than the total. Game art belongs to its makers and loads from their own pages.";
   const JN={games:"Top games",sRanks:"Ranks",sRecent:"Last 2 weeks",sObs:"Obsessions",sBack:"Comebacks",sNiche:"Niche",sMonth:yr,sHabits:"Habits",sReplay:"Steam Replay",every:"All of them",sShare:"My card"};
   $("jump").innerHTML=Object.entries(JN).filter(([i])=>!$(i).hidden).map(([i,n])=>`<a href="#${i}" data-sfx>${n}</a>`).join("");
   let k=0;document.querySelectorAll("section").forEach(s=>{const t=s.querySelector(".tag[data-l]");if(t&&!s.hidden)t.textContent=String(++k).padStart(2,"0")+" · "+t.dataset.l});
